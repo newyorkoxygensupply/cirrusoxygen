@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Hamilton Medical ventilators nationwide?",
-    "Yes — CIRRUS ships these as institutional orders across the continental United States. As with every device on the site, CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — CIRRUS ships these as institutional orders to all 50 states. As with every device on the site, CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 

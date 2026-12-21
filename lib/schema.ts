@@ -31,7 +31,7 @@ function noReturnsPolicy() {
 }
 
 // Real /shipping page facts only: ships within 24 hours of Rx verification
-// (handling 0-1 days), continental US delivery the next business day. No
+// (handling 0-1 days), delivery the next business day in all 50 states. No
 // shippingRate — no page on the site discloses a shipping cost, and a
 // fabricated $0 or estimate would be a false claim. Google's shipping
 // rich-result badge wants a rate, so this is semantic value without the

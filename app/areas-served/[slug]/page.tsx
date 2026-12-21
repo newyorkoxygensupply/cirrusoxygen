@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { deliveryPromise, CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
+import { DELIVERY_PROMISE, CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
 import { PRODUCTS, formatPrice, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd, howToJsonLd } from "@/lib/schema";
@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!city) return {};
   return {
     title: `Oxygen & CPAP Shipping to ${city.city}, ${stateAbbr(city.state)}`,
-    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${deliveryPromise(city.state).toLowerCase()} Cash-pay, no insurance, no local office required.`,
+    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${DELIVERY_PROMISE.toLowerCase()} Cash-pay, no insurance, no local office required.`,
     alternates: { canonical: `/areas-served/${city.slug}` },
   };
 }
@@ -170,7 +170,7 @@ function faqFor(city: City): [string, string][] {
     ],
     [
       `How fast does an order ship to ${city.city}?`,
-      `Orders ship within 24 hours of prescription verification. ${deliveryPromise(city.state)}`,
+      `Orders ship within 24 hours of prescription verification. ${DELIVERY_PROMISE}`,
     ],
     [
       `Do I need a prescription to order oxygen or CPAP equipment?`,
@@ -345,7 +345,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="grid grid-cols-1 border-b border-border sm:grid-cols-3">
         {[
-          ["Ships Within 24 Hours", `${deliveryPromise(city.state)} The clock starts once your prescription is verified.`],
+          ["Ships Within 24 Hours", `${DELIVERY_PROMISE} The clock starts once your prescription is verified.`],
           ["No Local Office Needed", `We ship directly to ${city.city} addresses — no branch visit, no waiting room.`],
           ["Same Concierge Line", "One specialist handles your order end to end, wherever it ships."],
         ].map(([k, v]) => (

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PRODUCTS, formatPrice, productHref, getProduct, productsByBase, type Category, type Product } from "@/lib/products";
 import { pitchFor } from "@/lib/pitch";
-import { CITIES, isContinental } from "@/lib/cities";
+import { CITIES } from "@/lib/cities";
 import { ARTICLES } from "@/lib/journal";
 import { SUPPORT_PHONE, SUPPORT_PHONE_HREF } from "@/lib/nav";
 import { ShopAsk } from "@/components/ShopAsk";
@@ -23,14 +23,12 @@ const spotlightProducts = spotlightSlugs
   .filter((p): p is NonNullable<typeof p> => Boolean(p));
 const sampleCities = CITIES.slice(0, 10);
 
-const NEXT_DAY_CITIES = CITIES.filter((c) => isContinental(c.state)).length;
-
 // Derived from the live data files so the figures can never go stale.
 const BRANDS = Array.from(new Set(PRODUCTS.map((p) => p.brand))).sort();
 const NUMBERS: [number, string][] = [
   [PRODUCTS.length, "devices and accessories"],
   [BRANDS.length, "manufacturers"],
-  [NEXT_DAY_CITIES, "US cities with next-business-day delivery"],
+  [CITIES.length, "US cities with next-business-day delivery"],
   [ARTICLES.length, "journal articles, sourced and cited"],
 ];
 
@@ -398,7 +396,7 @@ export default function Home() {
 
       <section className="cx-light pb-[clamp(4.5rem,11vw,9rem)]">
         <div className="cx-in cx-center">
-          <h2 className="cx-h2 rv">{NEXT_DAY_CITIES} cities. Next business day.</h2>
+          <h2 className="cx-h2 rv">{CITIES.length} cities. Next business day.</h2>
           <p className="cx-lede rv">
             Big city or small town, you get the same selection, the same price and the same
             specialist on the line.

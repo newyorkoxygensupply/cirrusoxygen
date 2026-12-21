@@ -70,8 +70,8 @@ function faqForProduct(p: Product): [string, string][] {
   faqs.push([
     `How fast will the ${p.name} ship?`,
     p.rxRequired
-      ? `It ships within 24 hours of your prescription being verified, and arrives the next business day in the continental US.`
-      : `It ships within 24 hours, and arrives the next business day in the continental US.`,
+      ? `It ships within 24 hours of your prescription being verified, and arrives the next business day, in all 50 states.`
+      : `It ships within 24 hours, and arrives the next business day, in all 50 states.`,
   ]);
 
   return faqs;

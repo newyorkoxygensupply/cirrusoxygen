@@ -60,11 +60,11 @@ const FAQ_GROUPS: { heading: string; items: [string, string][] }[] = [
     items: [
       [
         "How fast does an order ship?",
-        "Everything ships within 24 hours and arrives the next business day in the continental US. If your item needs a prescription, the clock starts once it is verified.",
+        "Everything ships within 24 hours and arrives the next business day, in all 50 states. If your item needs a prescription, the clock starts once it is verified.",
       ],
       [
         "Does CIRRUS ship to all 50 states?",
-        "Yes. Alaska, Hawaii, and US territories may see extended transit windows of 5–8 business days. International shipping isn't currently available.",
+        "Yes. Alaska and Hawaii get the same next-business-day delivery as every other state. US territories may see extended transit windows of 5–8 business days. International shipping isn't currently available.",
       ],
       [
         "Is the packaging discreet?",
