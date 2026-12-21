@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Sleep"
       title="Sleep Accessories"
-      intro="Masks and sanitizers from ResMed, Philips, and Fisher & Paykel — fitted to your system, not guessed at."
+      headline="The right fit changes everything."
+      intro="Masks from 45 grams, soft memory-foam cushions and hoses that stay out of your way. Not sure of your size? A specialist will help you choose."
       base="/sleep/accessories"
       science={[
         {
@@ -50,9 +51,9 @@ export default function Page() {
           body: (
             <>
               <p>
-                The SoClean and Lumin sanitizers sold here work the same way: a sealed chamber, a
-                UV-C lamp, and a timed exposure cycle — no soaking, no soap, nothing left to
-                rinse off before the next use. UV-C sits outside visible light, so the glow shown
+                The Lumin sanitizer is a sealed chamber, a UV-C lamp and a five-minute cycle, with
+                no soaking and no soap. The SoClean 3 takes a different route: a seven-minute
+                activated-oxygen cycle. UV-C sits outside visible light, so the glow shown
                 here is a stand-in for a wavelength you wouldn&rsquo;t actually see.
               </p>
               <p className="mt-3 text-[13px] text-muted-2">

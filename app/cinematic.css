@@ -178,6 +178,7 @@ a.chip{text-decoration:none;display:inline-block}
 .cx-card .ph video{object-fit:cover;border-radius:18px}
 .cx-card .by{color:var(--g);font-size:.9rem;margin:0}
 .cx-card h3{font-size:clamp(1.3rem,2vw,1.7rem);font-weight:700;letter-spacing:-.035em;line-height:1.1;margin:.2rem 0 0}
+.cx-card .ln{color:var(--g);font-size:.98rem;line-height:1.35;margin:.5rem 0 0}
 .cx-card .pr{margin:auto 0 0;padding-top:1.2rem;font-weight:500;font-variant-numeric:tabular-nums}
 @media(max-width:52rem){.cx-cards{grid-template-columns:1fr}}
 

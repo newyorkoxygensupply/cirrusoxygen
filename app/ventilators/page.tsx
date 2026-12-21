@@ -15,7 +15,8 @@ export default function Page() {
       pillar={{ label: "Procuring for a facility? Read the guide", href: "/ventilators/guide" }}
       eyebrow="Institutional"
       title="Ventilators"
-      intro="ICU, transport, and MRI-compatible mechanical ventilators for clinical and institutional buyers — sourced through authorized channels from Hamilton Medical, Dräger, Getinge, Mindray, and Zoll. Procurement and service-contract support handled directly by your concierge specialist."
+      headline="Extraordinary capability. Ready for your team."
+      intro="ICU, transport and MRI-conditional ventilators from Hamilton Medical, Dräger, Getinge, Mindray and Zoll. One specialist handles your quote, procurement and service contract."
       base="/ventilators"
       science={[
         {

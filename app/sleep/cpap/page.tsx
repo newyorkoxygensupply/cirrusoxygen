@@ -7,7 +7,7 @@ import { AHITimelineShowcase } from "@/components/AHITimelineShowcase";
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/cpap" },
   title: "CPAP Machines — Ships in 48 Hours",
-  description: "Continuous positive airway pressure systems for standard sleep apnea therapy.",
+  description: "CPAP machines from ResMed, Philips and Fisher & Paykel, including travel models from 0.66 lbs. One self-pay price, 48-hour delivery once verified.",
 };
 
 export default function Page() {
@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Sleep"
       title="CPAP Machines"
-      intro="Continuous positive airway pressure systems for standard sleep apnea therapy — including compact travel CPAPs — from ResMed, Philips, and Fisher & Paykel."
+      headline="Remarkably smart. Surprisingly light."
+      intro="Auto-adjusting pressure. Built-in humidifiers. A travel CPAP that weighs just 0.66 pounds. Find the ResMed, Philips or Fisher & Paykel that fits your nights."
       base="/sleep/cpap"
       pillar={{ label: "Shop the ResMed lineup", href: "/brands/resmed" }}
       science={[

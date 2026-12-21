@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | CIRRUS",
   },
   description:
-    "Aviation-grade portable oxygen concentrators and CPAP/BiPAP systems. Self-pay only — no insurance, Medicaid, or Medicare. Prescription required.",
+    "Portable oxygen concentrators from 2.9 lbs, plus CPAP and BiPAP systems. One clear self-pay price and 48-hour delivery once your prescription is verified.",
   alternates: { canonical: SITE_URL },
   manifest: "/site.webmanifest",
   openGraph: {
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
     description:
-      "Aviation-grade portable oxygen concentrators and CPAP/BiPAP systems. Self-pay only.",
+      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price, delivered in 48 hours once your prescription is verified.",
   },
   twitter: {
     card: "summary_large_image",
     title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
     description:
-      "Aviation-grade portable oxygen concentrators and CPAP/BiPAP systems. Self-pay only.",
+      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price, delivered in 48 hours once your prescription is verified.",
   },
   robots: {
     index: true,

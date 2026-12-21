@@ -11,22 +11,22 @@ export function CartClient() {
     return (
       <div className="mx-auto max-w-[560px] px-8 py-28 text-center">
         <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Cart</p>
-        <h1 className="font-display mt-4 text-[clamp(28px,4vw,40px)] font-semibold">Your cart is empty.</h1>
+        <h1 className="font-display mt-4 text-[clamp(28px,4vw,40px)] font-semibold">Your cart is ready when you are.</h1>
         <p className="mx-auto mt-4 max-w-[44ch] text-[15px] text-muted">
-          Browse Oxygen or Sleep systems to add an item.
+          Find the one that fits your life. A specialist is one call away if you’d like a hand choosing.
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <Link
             href="/oxygen"
             className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
           >
-            Oxygen Systems
+            Shop Oxygen
           </Link>
           <Link
             href="/sleep"
             className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
           >
-            Sleep Systems
+            Shop Sleep
           </Link>
         </div>
       </div>
@@ -103,7 +103,7 @@ export function CartClient() {
           href="/checkout"
           className="mt-5 inline-flex cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
         >
-          Proceed to Checkout
+          Check Out
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
             <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
           </svg>

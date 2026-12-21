@@ -19,8 +19,8 @@ export const NAV_DROPDOWNS: Record<
   { label: string; href: string; desc: string }[]
 > = {
   "/oxygen": [
-    { label: "Portable Concentrators", href: "/oxygen/portable", desc: "Battery-powered, FAA-approved" },
-    { label: "Stationary Concentrators", href: "/oxygen/stationary", desc: "Continuous-flow home units" },
+    { label: "Portable Concentrators", href: "/oxygen/portable", desc: "From 2.9 lbs, up to 16 hours" },
+    { label: "Stationary Concentrators", href: "/oxygen/stationary", desc: "Continuous flow, up to 10 LPM" },
     { label: "Tanks & Cylinders", href: "/oxygen/tanks", desc: "Backup and supplemental supply" },
     { label: "Oxygen Accessories", href: "/oxygen/accessories", desc: "Batteries and carrying cases" },
     { label: "The Complete Guide", href: "/oxygen/guide", desc: "12 chapters, from PSA to Medicare" },

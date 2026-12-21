@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { PRODUCTS, formatPrice, productHref, getProduct, productsByBase, type Category, type Product } from "@/lib/products";
+import { pitchFor } from "@/lib/pitch";
 import { CITIES } from "@/lib/cities";
 import { ARTICLES } from "@/lib/journal";
 import { SUPPORT_PHONE, SUPPORT_PHONE_HREF } from "@/lib/nav";
@@ -38,7 +39,7 @@ const TILES = [
   {
     title: "Oxygen",
     href: "/oxygen",
-    tag: "Portable and home concentrators, tanks and the parts that go with them.",
+    tag: "Portables from 2.9 pounds. Home units up to 10 liters a minute.",
     theme: "dark",
     pop: "var(--pop-blue)",
     image: "/products/inogen-rove-6.png",
@@ -54,7 +55,7 @@ const TILES = [
   {
     title: "Sleep",
     href: "/sleep",
-    tag: "CPAP and BiPAP systems that adjust to you, not the other way round.",
+    tag: "Smart pressure that adjusts to you. Travel CPAP from 0.66 pounds.",
     theme: "lite",
     pop: "var(--pop-violet)",
     image: "/products/resmed-airsense-11-autoset.jpg",
@@ -69,20 +70,20 @@ const TILES = [
   {
     title: "Rentals",
     href: "/rentals",
-    tag: "By the week or month, for travel, recovery or a trial before you buy.",
+    tag: "All the power, none of the commitment. By the week or month.",
     theme: "vivid",
     pop: "var(--pop-orange)",
     image: "/products/caire-freestyle-comfort.png",
     alt: "Caire FreeStyle Comfort portable oxygen concentrator",
     chips: [
       ["Oxygen & CPAP rentals", "/rentals"],
-      ["Get a quote for your dates", "/rentals#book"],
+      ["See your price", "/rentals#book"],
     ],
   },
   {
     title: "Ventilators",
     href: "/ventilators",
-    tag: "ICU, transport and MRI-compatible, for biomed and procurement teams.",
+    tag: "Extraordinary capability for ICU, transport and MRI teams.",
     theme: "dark",
     pop: "var(--pop-indigo)",
     image: "/products/hamilton-c1.png",
@@ -96,16 +97,16 @@ const TILES = [
 ] as const;
 
 const STEPS = [
-  ["Choose.", "One price on the page, and the same price at checkout. No claims, no prior authorization."],
-  ["We verify.", "A valid prescription is required by law for these devices. Upload it, or your physician’s office confirms it with us."],
-  ["It ships.", "48-hour continental delivery once your prescription clears, in unmarked packaging, with a concierge line for three years."],
+  ["Choose.", "Find the one that fits your life. The price on the page is the price at checkout."],
+  ["We verify.", "Upload your prescription, or have your physician’s office confirm it with us. It’s required by law, and we make it simple."],
+  ["It ships.", "At your door in 48 hours once your prescription clears. Discreet packaging, and a concierge line for three years."],
 ];
 
 const SCIENCE = [
   {
     eyebrow: "What we actually deliver",
     title: "Two atoms. That’s the entire product.",
-    body: "Every concentrator on this site does one job: pull ambient air through a molecular sieve and hand you back O₂ at 87–96% purity. No proprietary chemistry, no trade secret. Just diatomic oxygen, delivered quietly and on schedule.",
+    body: "Every concentrator on this site does one job: pull ambient air through a molecular sieve and hand you back O₂ at 87–96% purity. No mystery. Just oxygen, made beautifully simple.",
     link: ["How oxygen concentrators work", "/journal/how-oxygen-concentrators-work-psa-sieve-beds"],
     visual: <OxygenMoleculeShowcase />,
   },
@@ -150,6 +151,7 @@ function ProductCard({ product: p }: { product: Product }) {
       </span>
       <p className="by">{p.brand}</p>
       <h3>{p.name}</h3>
+      <p className="ln">{pitchFor(p)?.headline}</p>
       <p className="pr">{p.price === null ? "Call for Pricing" : formatPrice(p.price)}</p>
     </Link>
   );
@@ -180,7 +182,7 @@ export default function Home() {
             </span>
           </h1>
           <p className="cx-sub">
-            Oxygen and sleep systems at one self-pay price. No insurance paperwork, no waiting rooms.
+            Powerful oxygen and sleep systems. One clear self-pay price. At your door in 48 hours once your prescription clears.
           </p>
           <ShopAsk />
           <p className="cx-link">
@@ -194,11 +196,10 @@ export default function Home() {
 
       <section className="cx-light cx-statement">
         <div className="cx-in">
-          <h2 className="cx-big rv">Just air, done properly.</h2>
+          <h2 className="cx-big rv">Freedom never felt so light.</h2>
           <p className="cx-lede rv">
-            A concentrator light enough for the overhead bin. A CPAP quiet enough to forget. A
-            prescription checked once, by one specialist who stays with your order from start to
-            finish.
+            A concentrator that weighs 2.9 pounds. A CPAP that weighs less than one. And one
+            specialist who stays with you from the first question to the front door.
           </p>
         </div>
         <div className="cx-marquee" aria-hidden="true">
@@ -220,7 +221,7 @@ export default function Home() {
 
       <section className="cx-tiles-wrap">
         <div className="cx-in">
-          <h2 className="cx-h2 rv">What we carry.</h2>
+          <h2 className="cx-h2 rv">Find the one made for you.</h2>
         </div>
         <div className="cx-tiles">
           {TILES.map((t) => (
@@ -273,12 +274,13 @@ export default function Home() {
               16 hours.
             </h2>
             <p className="cx-lede">
-              The {flagship.name} is FAA-approved for in-flight use and runs 8 to 16 hours on its
-              battery. {formatPrice(flagship.price!)}, prescription required.
+              Meet the {flagship.name}. It runs 8 to 16 hours on its battery, the longest of any
+              portable we carry, and it&rsquo;s FAA-approved to fly with you.{" "}
+              {formatPrice(flagship.price!)}, prescription required.
             </p>
             <div className="cx-row">
               <Link className="cx-cta" href={productHref(flagship)}>
-                See the {flagship.name.replace(`${flagship.brand} `, "")}
+                Shop the {flagship.name.replace(`${flagship.brand} `, "")}
               </Link>
             </div>
           </div>
@@ -300,10 +302,10 @@ export default function Home() {
       <section className="cx-light cx-sec">
         <div className="cx-in">
           <div className="cx-center">
-            <h2 className="cx-h2 rv">The three we recommend first.</h2>
+            <h2 className="cx-h2 rv">Three great places to start.</h2>
             <p className="cx-lede rv">
-              The lightest portable for daily errands, the higher-output portable for active travel,
-              and a home concentrator built for continuous overnight use.
+              Our lightest portable, for days that move fast. A six-setting powerhouse, for days that
+              go long. And steady, continuous flow for home.
             </p>
           </div>
           <div className="cx-cards">
@@ -345,8 +347,8 @@ export default function Home() {
         <div className="cx-in">
           <h2 className="cx-big rv">We don&rsquo;t bill insurance. On purpose.</h2>
           <p className="cx-lede rv">
-            No prior authorization queues. No claim denials three weeks after delivery. You see one
-            price, you pay it, your equipment ships.
+            No authorization queue. No claim denied three weeks later. Just one clear price, and your
+            equipment on its way.
           </p>
           <div className="cx-three">
             {REASONS.map(([k, v]) => (
@@ -371,10 +373,10 @@ export default function Home() {
       <section className="cx-light pb-[clamp(4.5rem,11vw,9rem)]">
         <div className="cx-in">
           <div className="cx-center">
-            <h2 className="cx-h2 rv">For clinical and institutional buyers.</h2>
+            <h2 className="cx-h2 rv">Powerful enough for the ICU.</h2>
             <p className="cx-lede rv">
-              Mechanical ventilators from Hamilton Medical, Dräger, Getinge, Mindray and Zoll, through
-              authorized channels with direct concierge support.
+              For hospitals and clinical teams: ventilators from Hamilton Medical, Dräger, Getinge,
+              Mindray and Zoll, with one specialist for the whole purchase.
             </p>
           </div>
           <div className="cx-cards">
@@ -385,7 +387,7 @@ export default function Home() {
           <div className="cx-center">
             <div className="cx-row">
               <Link className="cx-btn" href="/ventilators">
-                View all ventilators
+                Shop ventilators
               </Link>
             </div>
           </div>
@@ -396,8 +398,8 @@ export default function Home() {
         <div className="cx-in cx-center">
           <h2 className="cx-h2 rv">Shipped to {CITIES.length} cities in 48 hours.</h2>
           <p className="cx-lede rv">
-            We&rsquo;re a direct-ship retailer, not a chain of storefronts. Every order gets the same
-            inventory, prescription verification and concierge line, wherever it&rsquo;s going.
+            Big city or small town, you get the same selection, the same price and the same
+            specialist on the line.
           </p>
           <div className="cx-chips">
             {sampleCities.map((c) => (
@@ -414,7 +416,7 @@ export default function Home() {
         <div className="cx-aurora cx-aurora2" aria-hidden="true" />
         <div className="cx-in cx-center">
           <h2 className="cx-big">Breathe easy.</h2>
-          <p className="cx-lede">One specialist, from prescription to doorstep.</p>
+          <p className="cx-lede">Tell us what you need. One specialist takes it from prescription to doorstep.</p>
           <Link className="cx-cta" href="/concierge">
             Talk to Concierge
           </Link>

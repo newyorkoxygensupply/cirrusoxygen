@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { formatPrice, productAltText, productHref, productsByBase } from "@/lib/products";
+import { pitchFor } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { SpecComparisonTable } from "@/components/SpecComparisonTable";
 import { NebulizerShowcase } from "@/components/NebulizerShowcase";
@@ -32,12 +33,15 @@ export default function Page() {
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
           <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Shop</p>
-          <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
-            Respiratory Accessories
+          <h1 className="mt-4">
+            <span className="block text-[17px] font-semibold tracking-normal text-muted">Respiratory Accessories</span>{" "}
+            <span className="font-display mt-2 block text-[clamp(32px,5vw,56px)] leading-[1.05] font-semibold text-balance">
+              Small tools. Remarkable precision.
+            </span>
           </h1>
           <p className="mx-auto mt-5 max-w-[54ch] text-[15px] leading-relaxed text-muted">
-            Nebulizers, pulse oximeters, and suction units — plus quick links to oxygen- and
-            sleep-specific parts.
+            A nebulizer that fits in your hand. An oximeter that reads all night from one finger.
+            Find the everyday essential that makes your routine easier.
           </p>
         </div>
       </section>
@@ -49,7 +53,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Oxygen Accessories</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">Batteries and carrying cases.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Shop</span>
         </Link>
         <Link
           href="/oxygen/tanks"
@@ -57,7 +61,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Tanks & Cylinders</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">Backup and supplemental oxygen supply.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Shop</span>
         </Link>
         <Link
           href="/sleep/accessories"
@@ -65,7 +69,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Masks & Cleaners</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">CPAP masks and sanitizers.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Shop</span>
         </Link>
       </section>
 
@@ -158,6 +162,7 @@ export default function Page() {
                 <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                 <p className="font-mono text-[10px] tracking-[0.06em] text-muted-2 uppercase">{p.brand}</p>
                 <h3 className="mt-1 text-[15px] font-semibold">{p.name}</h3>
+                <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                 {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                 <p className="mt-4 font-mono text-[16px] tabular-nums">
                   {p.price === null ? (

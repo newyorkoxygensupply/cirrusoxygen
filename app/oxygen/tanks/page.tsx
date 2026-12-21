@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Oxygen"
       title="Oxygen Tanks & Cylinders"
-      intro="Medical-grade oxygen tanks and cylinders in all sizes — from portable M4/M6 to large H-tanks — with regulators and accessories, for backup or supplemental supply."
+      headline="No outlet. No problem."
+      intro="Backup and supplemental oxygen in every size, from an ultra-compact M4 to a 6,910-liter H tank. Add the regulator, cart or bag that makes it effortless."
       base="/oxygen/tanks"
       science={[
         {

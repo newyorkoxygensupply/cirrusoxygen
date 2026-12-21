@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { PRODUCTS, compatibleAccessories, formatPrice, productAltText, productHref, productSection, type Product } from "@/lib/products";
+import { highlightsFor, pitchFor } from "@/lib/pitch";
 import { productGraphJsonLd } from "@/lib/schema";
 import { useCart } from "@/lib/cart-context";
 import { ProductThumb } from "@/components/ProductThumb";
@@ -25,17 +26,22 @@ function faqForProduct(p: Product): [string, string][] {
         ]
   );
 
-  if (p.category.startsWith("oxygen")) {
+  if (["oxygen-portable", "oxygen-stationary", "oxygen-rental"].includes(p.category)) {
     faqs.push(
       p.faaApproved
         ? [
             `Is the ${p.name} approved for air travel?`,
             `Yes, the ${p.name} is FAA-approved for in-flight use — bring your approval documentation from your concierge specialist when you fly.`,
           ]
-        : [
-            `Can I bring the ${p.name} on a flight?`,
-            `No — this is a stationary, continuous-flow unit built for home use, not FAA-approved for air travel. See our portable lineup for travel-approved options.`,
-          ]
+        : p.category === "oxygen-portable"
+          ? [
+              `Can I bring the ${p.name} on a flight?`,
+              `We haven't confirmed FAA approval for this model. Ask your concierge specialist before you book, or choose one of our portables marked FAA travel-approved.`,
+            ]
+          : [
+              `Can I bring the ${p.name} on a flight?`,
+              `No — this is a stationary, continuous-flow unit built for home use, not FAA-approved for air travel. See our portable lineup for travel-approved options.`,
+            ]
     );
   }
 
@@ -85,6 +91,8 @@ export function ProductDetail({ product }: { product: Product }) {
   const faqs = faqForProduct(product);
   const graphLd = productGraphJsonLd(product, faqs, crumbs);
   const accessories = compatibleAccessories(product);
+  const pitch = pitchFor(product);
+  const highlights = highlightsFor(product);
 
   function handleAdd() {
     if (callForPricing || product.price === null) return;
@@ -156,7 +164,15 @@ export function ProductDetail({ product }: { product: Product }) {
           <h1 className="font-display mt-3 text-[clamp(26px,3.4vw,40px)] font-semibold text-balance">
             {product.name}
           </h1>
-          {product.spec && <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{product.spec}</p>}
+          {pitch && (
+            <>
+              <p className="mt-4 max-w-[24ch] text-[clamp(20px,2.2vw,27px)] leading-tight font-semibold tracking-[-0.02em] text-balance">
+                {pitch.headline}
+              </p>
+              <p className="mt-3 max-w-[42ch] text-[16px] leading-relaxed text-muted">{pitch.line}</p>
+            </>
+          )}
+          {!pitch && product.spec && <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{product.spec}</p>}
 
           <div className="mt-6 flex items-baseline gap-3 font-mono text-[26px] tabular-nums">
             <span className={product.compareAt ? "text-accent-warm" : ""}>
@@ -166,6 +182,8 @@ export function ProductDetail({ product }: { product: Product }) {
               <span className="text-[15px] text-muted-2 line-through">{formatPrice(product.compareAt)}</span>
             )}
           </div>
+
+          {pitch?.offer && <p className="mt-1.5 text-[14px] font-semibold text-accent-warm">{pitch.offer}</p>}
 
           {!callForPricing && (
             <p className="mt-2 text-[12px] text-muted-2">
@@ -187,7 +205,7 @@ export function ProductDetail({ product }: { product: Product }) {
               href="/concierge"
               className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
-              Talk to Concierge
+              Get your price
             </Link>
           ) : (
             <button
@@ -195,7 +213,7 @@ export function ProductDetail({ product }: { product: Product }) {
               onClick={handleAdd}
               className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
-              {added ? "Added to cart" : "Add to Cart"}
+              {added ? "It’s in your cart" : "Add to Cart"}
               {added && (
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
                   <path d="M20 6 9 17l-5-5" strokeLinecap="round" strokeLinejoin="round" />
@@ -262,6 +280,19 @@ export function ProductDetail({ product }: { product: Product }) {
         </div>
       </section>
 
+      {highlights.length > 1 && (
+        <section className="border-b border-border px-8 py-16" aria-label="Highlights">
+          <dl className="mx-auto flex max-w-[1080px] flex-wrap justify-center gap-x-16 gap-y-10 text-center">
+            {highlights.map((h) => (
+              <div key={h.label} className="flex flex-col-reverse">
+                <dt className="mt-1.5 text-[13px] text-muted">{h.label}</dt>
+                <dd className="text-[clamp(26px,3.4vw,42px)] leading-none font-bold tracking-[-0.04em]">{h.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       {product.specs && product.specs.length > 0 ? (
         <section className="border-b border-border px-8 py-16">
           <div className="mx-auto max-w-[640px]">
@@ -319,7 +350,7 @@ export function ProductDetail({ product }: { product: Product }) {
         <section className="border-b border-border px-8 py-16">
           <div className="mx-auto max-w-[1240px]">
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-              Frequently Bought With
+              Make it even better
             </h2>
             <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {accessories.map((p) => (
@@ -330,6 +361,7 @@ export function ProductDetail({ product }: { product: Product }) {
                   >
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <h3 className="text-[15px] font-semibold">{p.name}</h3>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (
@@ -353,7 +385,7 @@ export function ProductDetail({ product }: { product: Product }) {
         <section className="px-8 py-16">
           <div className="mx-auto max-w-[1240px]">
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-              Also in this line
+              Compare with these
             </h2>
             <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {related.map((p) => (
@@ -364,6 +396,7 @@ export function ProductDetail({ product }: { product: Product }) {
                   >
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <h3 className="text-[15px] font-semibold">{p.name}</h3>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (

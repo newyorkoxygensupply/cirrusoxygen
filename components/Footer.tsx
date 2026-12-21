@@ -64,8 +64,8 @@ export function Footer() {
             <div className="col-span-2 md:col-span-1">
               <Logo className="text-lg" iconSize={22} />
               <p className="mt-3.5 max-w-[32ch] text-[13px] leading-relaxed text-muted">
-                Precision respiratory equipment for self-pay buyers who&rsquo;d rather own the
-                decision than route it through a claims department.
+                Powerful oxygen and sleep equipment, one clear price, and a specialist who sees it
+                through.
               </p>
               <p className="mt-5 font-mono text-[11px] tracking-[0.02em] text-muted-2">
                 Concierge line

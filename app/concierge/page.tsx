@@ -17,7 +17,7 @@ export default function Page() {
         graphic={<ConciergeGraphic />}
         eyebrow="Support"
         title="One line. One person. No hold music."
-        intro="Every order is assigned a dedicated specialist at checkout — the same person handles setup help, travel questions, and anything that comes up after delivery."
+        intro="Tell us what you need and get a real answer. The same specialist helps you choose, set up, travel and get support after delivery."
       />
 
       <section className="grid grid-cols-1 gap-12 px-8 py-16 md:grid-cols-[1fr_1.2fr]">

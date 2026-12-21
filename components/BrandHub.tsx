@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PRODUCTS, CATEGORY_META, formatPrice, productAltText, productHref, type Category } from "@/lib/products";
+import { pitchFor } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { faqJsonLd, itemListJsonLd } from "@/lib/schema";
@@ -106,6 +107,7 @@ export function BrandHub({
                   <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="h-36 w-full" />
                   <p className="font-mono mt-4 text-[10px] tracking-[0.06em] text-muted-2 uppercase">{brand}</p>
                   <h3 className="mt-1 text-[14px] font-semibold">{p.name}</h3>
+                  <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                   {p.spec && <p className="mt-1 text-[12px] text-muted">{p.spec}</p>}
                   <p className="mt-2 text-[13px] font-medium tabular-nums">
                     {p.price === null ? (

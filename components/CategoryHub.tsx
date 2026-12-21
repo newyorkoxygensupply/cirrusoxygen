@@ -66,7 +66,7 @@ export function CategoryHub({
             <h2 className="text-[15px] font-semibold">{s.label}</h2>
             <p className="mt-2 text-[13px] text-muted">{s.desc}</p>
             <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">
-              Browse
+              Shop
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="transition-transform group-hover:translate-x-1">
                 <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -78,7 +78,7 @@ export function CategoryHub({
       <section className="px-8 py-16">
         <div className="mx-auto max-w-[1240px]">
           <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-            Available now
+            Great places to start
           </h2>
           <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {products.map((p) => (
@@ -89,7 +89,7 @@ export function CategoryHub({
                 >
                   <ProductThumb image={imageFor(p.href)} name={p.name} className="mb-5 h-40 w-full" />
                   <h3 className="text-[15px] font-semibold">{p.name}</h3>
-                  <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>
+                  <p className="mt-1.5 text-[13px] leading-snug text-muted">{p.spec}</p>
                   <p className="mt-4 font-mono text-[16px] tabular-nums">{p.price}</p>
                 </Link>
               </Tilt>

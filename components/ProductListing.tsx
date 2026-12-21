@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { formatPrice, productAltText, productHref, productsByBase } from "@/lib/products";
+import { pitchFor, priceFrom } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { SpecComparisonTable } from "@/components/SpecComparisonTable";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -10,6 +11,7 @@ import { itemListJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 export function ProductListing({
   eyebrow,
   title,
+  headline,
   intro,
   base,
   pillar,
@@ -17,6 +19,8 @@ export function ProductListing({
 }: {
   eyebrow: string;
   title: string;
+  /** The large selling line under the category name. */
+  headline: string;
   intro: string;
   base: string;
   /** Optional link to the section's pillar guide, shown under the intro. */
@@ -32,6 +36,7 @@ export function ProductListing({
 }) {
   const products = productsByBase(base);
   const listLd = itemListJsonLd(products.map((p) => ({ name: p.name, url: productHref(p) })));
+  const from = priceFrom(products);
   const crumbs = listingCrumbs(base, title);
   const crumbsLd = breadcrumbJsonLd(crumbs);
 
@@ -45,10 +50,14 @@ export function ProductListing({
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
           <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
-          <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
-            {title}
+          <h1 className="mt-4">
+            <span className="block text-[17px] font-semibold tracking-normal text-muted">{title}</span>{" "}
+            <span className="font-display mt-2 block text-[clamp(32px,5vw,56px)] leading-[1.05] font-semibold text-balance">
+              {headline}
+            </span>
           </h1>
           <p className="mx-auto mt-5 max-w-[54ch] text-[15px] leading-relaxed text-muted">{intro}</p>
+          {from && <p className="mt-4 text-[15px] font-semibold">From {from}</p>}
           {pillar && (
             <Link
               href={pillar.href}
@@ -108,6 +117,7 @@ export function ProductListing({
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <p className="font-mono text-[10px] tracking-[0.06em] text-muted-2 uppercase">{p.brand}</p>
                     <h2 className="mt-1 text-[15px] font-semibold">{p.name}</h2>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (
