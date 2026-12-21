@@ -65,7 +65,7 @@ function QuotePanel({
                       <span className="text-muted-2">
                         {count} &times; {formatUSD(rate)} ={" "}
                       </span>
-                      <span className={quote.bestTerm === term ? "font-semibold text-accent" : "font-semibold"}>
+                      <span className={quote.bestTerm === term ? "font-semibold text-link" : "font-semibold"}>
                         {formatUSD(total)}
                       </span>
                     </>

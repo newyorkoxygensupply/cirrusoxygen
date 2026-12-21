@@ -29,7 +29,7 @@ export function TopBar() {
           <Link href="/faq" className="hidden cursor-pointer transition-colors hover:text-text lg:inline">
             FAQ
           </Link>
-          <a href={SUPPORT_PHONE_HREF} className="cursor-pointer font-medium text-text transition-colors hover:text-accent">
+          <a href={SUPPORT_PHONE_HREF} className="cursor-pointer font-medium text-text transition-colors hover:text-link">
             {SUPPORT_PHONE}
           </a>
         </div>

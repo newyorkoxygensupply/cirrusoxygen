@@ -17,7 +17,7 @@ export function EditorialHero({
     <section className="border-b border-border px-8 py-20">
       <div className="mx-auto max-w-[720px] text-center">
         {graphic && <div data-reveal className="mb-7">{graphic}</div>}
-        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
         <h1 className="font-display mt-4 text-[clamp(28px,4vw,44px)] font-semibold text-balance">
           {title}
         </h1>

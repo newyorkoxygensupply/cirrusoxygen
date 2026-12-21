@@ -34,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 Why a seal that looked fine on day one can start leaking, in{" "}
-                <Link href="/journal/why-your-mask-doesnt-fit-yet" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/why-your-mask-doesnt-fit-yet" className="text-link underline underline-offset-2 hover:no-underline">
                   why your mask doesn&rsquo;t fit yet
                 </Link>
                 .
@@ -57,7 +57,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 The cleaning schedule this replaces, in{" "}
-                <Link href="/journal/how-to-clean-cpap-equipment-schedule" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/how-to-clean-cpap-equipment-schedule" className="text-link underline underline-offset-2 hover:no-underline">
                   how to clean CPAP equipment
                 </Link>
                 .

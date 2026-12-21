@@ -10,7 +10,7 @@ export function CartClient() {
   if (lines.length === 0) {
     return (
       <div className="mx-auto max-w-[560px] px-8 py-28 text-center">
-        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Cart</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Cart</p>
         <h1 className="font-display mt-4 text-[clamp(28px,4vw,40px)] font-semibold">Your cart is empty.</h1>
         <p className="mx-auto mt-4 max-w-[44ch] text-[15px] text-muted">
           Browse Oxygen or Sleep systems to add an item.
@@ -35,7 +35,7 @@ export function CartClient() {
 
   return (
     <div className="mx-auto max-w-[900px] px-8 py-16">
-      <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Cart</p>
+      <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Cart</p>
       <h1 className="font-display mt-3 text-[clamp(26px,3.6vw,38px)] font-semibold">
         {lines.reduce((n, l) => n + l.qty, 0)} item{lines.length === 1 && lines[0].qty === 1 ? "" : "s"}
       </h1>

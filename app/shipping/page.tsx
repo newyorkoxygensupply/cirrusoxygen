@@ -32,7 +32,7 @@ export default function Page() {
           Orders ship within 48 hours of prescription verification clearing — not 48 hours of order
           placement. Verification itself is typically finished within two hours during business
           hours (see{" "}
-          <a href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <a href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             prescription verification
           </a>
           ). Continental US delivery then runs 2–5 business days depending on destination.

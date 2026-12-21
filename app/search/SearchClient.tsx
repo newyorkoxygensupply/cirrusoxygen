@@ -111,7 +111,7 @@ export function SearchClient() {
           {quickResults.length === 0 ? (
             <p className="text-center text-[14px] text-muted">
               No results for &ldquo;{q}&rdquo;.{" "}
-              <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+              <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 Ask concierge
               </Link>{" "}
               instead.
@@ -136,7 +136,7 @@ export function SearchClient() {
               <button
                 type="button"
                 onClick={commit}
-                className="mt-2 flex cursor-pointer items-center justify-between rounded-[.4rem] border border-border-strong px-4 py-3 text-[13px] font-semibold text-accent transition-colors hover:border-accent"
+                className="mt-2 flex cursor-pointer items-center justify-between rounded-[.4rem] border border-border-strong px-4 py-3 text-[13px] font-semibold text-link transition-colors hover:border-accent"
               >
                 See all results for &ldquo;{query}&rdquo;
                 <span aria-hidden="true">⏎</span>
@@ -158,7 +158,7 @@ export function SearchClient() {
           {fullProducts.length === 0 && fullOther.length === 0 && (
             <p className="text-center text-[14px] text-muted">
               Nothing matched &ldquo;{committed}&rdquo;.{" "}
-              <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+              <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 Ask concierge
               </Link>{" "}
               — if it exists through authorized channels, they can source it.

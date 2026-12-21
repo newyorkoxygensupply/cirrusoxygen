@@ -18,7 +18,7 @@ export function StubPage({
 }) {
   return (
     <div className="mx-auto max-w-[720px] px-8 py-28 text-center">
-      <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
+      <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
       <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
         {title}
       </h1>
@@ -29,7 +29,7 @@ export function StubPage({
         {status}
       </span>
       <div className="mt-10">
-        <Link href="/" className="cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/" className="cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           ← Back home
         </Link>
       </div>

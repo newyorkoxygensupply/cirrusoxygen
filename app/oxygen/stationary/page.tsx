@@ -34,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 Which one your prescription actually calls for, in{" "}
-                <Link href="/journal/portable-vs-home-oxygen-concentrator" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-vs-home-oxygen-concentrator" className="text-link underline underline-offset-2 hover:no-underline">
                   portable vs. home oxygen concentrators
                 </Link>
                 .
@@ -56,7 +56,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How saturation and purity actually relate, in{" "}
-                <Link href="/journal/understanding-oxygen-saturation-spo2" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/understanding-oxygen-saturation-spo2" className="text-link underline underline-offset-2 hover:no-underline">
                   understanding oxygen saturation (SpO2)
                 </Link>
                 .

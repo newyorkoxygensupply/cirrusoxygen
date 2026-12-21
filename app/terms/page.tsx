@@ -46,7 +46,7 @@ export default function Page() {
       <EditorialSection heading="Returns & warranty">
         <p>
           All sales are final — we don&rsquo;t accept returns or exchanges on any order. See our{" "}
-          <a href="/returns" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <a href="/returns" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             Returns
           </a>{" "}
           page for details. Manufacturer warranties apply as stated on each product page and are

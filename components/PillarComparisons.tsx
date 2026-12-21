@@ -38,7 +38,7 @@ export function PillarComparisons({ guideKey }: { guideKey: keyof typeof SERIES 
                   className="group flex h-full cursor-pointer flex-col justify-between gap-5 bg-surface p-6 transition-colors hover:bg-surface-2"
                 >
                   <div>
-                    <h3 className="text-[14px] leading-snug font-semibold transition-colors group-hover:text-accent">
+                    <h3 className="text-[14px] leading-snug font-semibold transition-colors group-hover:text-link">
                       {a!.name} <span className="font-mono text-[11px] text-muted-2">vs.</span> {b!.name}
                     </h3>
                     <p className="mt-2 font-mono text-[12px] text-muted tabular-nums">
@@ -48,7 +48,7 @@ export function PillarComparisons({ guideKey }: { guideKey: keyof typeof SERIES 
                   </div>
                   <span className="flex items-center gap-1.5 font-mono text-[11px] text-muted-2 uppercase">
                     Read the verdict
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-accent transition-transform group-hover:translate-x-1">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-link transition-transform group-hover:translate-x-1">
                       <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </span>

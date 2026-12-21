@@ -44,7 +44,7 @@ export function ProductListing({
       <Breadcrumbs crumbs={crumbs} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             {title}
           </h1>
@@ -52,9 +52,9 @@ export function ProductListing({
           {pillar && (
             <Link
               href={pillar.href}
-              className="mt-7 inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong px-5 py-2 text-[13px] font-semibold transition-colors hover:border-accent hover:text-accent"
+              className="mt-7 inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong px-5 py-2 text-[13px] font-semibold transition-colors hover:border-accent hover:text-link"
             >
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true" className="text-accent">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true" className="text-link">
                 <path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h13" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               {pillar.label}
@@ -131,7 +131,7 @@ export function ProductListing({
               </p>
               <Link
                 href="/concierge"
-                className="mt-5 inline-block cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+                className="mt-5 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline"
               >
                 Talk to Concierge →
               </Link>

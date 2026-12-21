@@ -34,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 The mechanics, in full, in{" "}
-                <Link href="/journal/pulse-dose-vs-continuous-flow-oxygen" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/pulse-dose-vs-continuous-flow-oxygen" className="text-link underline underline-offset-2 hover:no-underline">
                   pulse dose vs. continuous flow
                 </Link>
                 .
@@ -56,7 +56,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 What actually determines runtime, in{" "}
-                <Link href="/journal/portable-oxygen-concentrator-battery-life" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-oxygen-concentrator-battery-life" className="text-link underline underline-offset-2 hover:no-underline">
                   portable battery life explained
                 </Link>
                 .

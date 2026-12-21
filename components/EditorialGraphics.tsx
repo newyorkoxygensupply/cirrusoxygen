@@ -15,7 +15,7 @@ function Dial({ children }: { children: React.ReactNode }) {
       <div className="dial-pulse-ring absolute h-[80px] w-[80px] rounded-full border-2 border-accent" />
       <div className="dial-bezel absolute h-[116px] w-[116px] rounded-full" />
       <div className="absolute h-[80px] w-[80px] rounded-full border border-accent/40" />
-      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="relative text-accent">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="relative text-link">
         {children}
       </svg>
     </div>

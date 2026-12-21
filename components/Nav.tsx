@@ -161,7 +161,7 @@ export function Nav() {
                       </ul>
                       <Link
                         href={item.href}
-                        className="flex cursor-pointer items-center justify-between border-t border-border bg-surface-2 px-5 py-3 text-[12px] font-semibold text-accent transition-colors hover:text-text"
+                        className="flex cursor-pointer items-center justify-between border-t border-border bg-surface-2 px-5 py-3 text-[12px] font-semibold text-link transition-colors hover:text-text"
                       >
                         View all {item.label}
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">

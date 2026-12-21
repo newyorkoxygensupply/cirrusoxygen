@@ -40,6 +40,7 @@ const TILES = [
     href: "/oxygen",
     tag: "Portable and home concentrators, tanks and the parts that go with them.",
     theme: "dark",
+    pop: "var(--pop-blue)",
     image: "/products/inogen-rove-6.png",
     alt: "Inogen Rove 6 portable oxygen concentrator",
     chips: [
@@ -55,6 +56,7 @@ const TILES = [
     href: "/sleep",
     tag: "CPAP and BiPAP systems that adjust to you, not the other way round.",
     theme: "lite",
+    pop: "var(--pop-violet)",
     image: "/products/resmed-airsense-11-autoset.jpg",
     alt: "ResMed AirSense 11 AutoSet CPAP machine",
     chips: [
@@ -68,7 +70,8 @@ const TILES = [
     title: "Rentals",
     href: "/rentals",
     tag: "By the week or month, for travel, recovery or a trial before you buy.",
-    theme: "lite",
+    theme: "vivid",
+    pop: "var(--pop-orange)",
     image: "/products/caire-freestyle-comfort.png",
     alt: "Caire FreeStyle Comfort portable oxygen concentrator",
     chips: [
@@ -81,6 +84,7 @@ const TILES = [
     href: "/ventilators",
     tag: "ICU, transport and MRI-compatible, for biomed and procurement teams.",
     theme: "dark",
+    pop: "var(--pop-indigo)",
     image: "/products/hamilton-c1.png",
     alt: "Hamilton-C1 ventilator",
     chips: [
@@ -220,7 +224,7 @@ export default function Home() {
         </div>
         <div className="cx-tiles">
           {TILES.map((t) => (
-            <div className={`tile ${t.theme}`} key={t.title}>
+            <div className={`tile ${t.theme}`} style={{ "--pop": t.pop } as React.CSSProperties} key={t.title}>
               <h3>
                 <Link href={t.href}>{t.title}</Link>
               </h3>

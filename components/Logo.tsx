@@ -2,7 +2,7 @@
  * The CIRRUS mark: three wisp strokes echoing actual cirrus clouds — thin,
  * high-altitude streaks that (unlike lower clouds) catch warm light first at
  * sunset while the sky around them stays cool. The two upper wisps take
- * the text colour; the lowest one alone carries the mint accent, like a cirrus
+ * the text colour; the lowest one alone carries the orange accent, like a cirrus
  * streak lit from below — a real, specific idea, not a decorative gradient.
  */
 export function LogoMark({ size = 24, className = "" }: { size?: number; className?: string }) {

@@ -66,11 +66,11 @@ function Valve({ paused }: { paused: boolean }) {
       </mesh>
       <mesh ref={sensorRef} position={[0, 0.75, 0]} rotation={[Math.PI / 2, 0, 0]}>
         <ringGeometry args={[0.18, 0.24, 32]} />
-        <meshStandardMaterial color="#6aa8ff" emissive="#2f6fd6" transparent opacity={0.5} />
+        <meshStandardMaterial color="#ff9f0a" emissive="#ff6a00" transparent opacity={0.5} />
       </mesh>
       <instancedMesh ref={particlesRef} args={[undefined, undefined, PARTICLES]}>
         <sphereGeometry args={[1, 16, 16]} />
-        <meshStandardMaterial color="#34f5c5" emissive="#34f5c5" emissiveIntensity={0.9} metalness={0.2} roughness={0.3} />
+        <meshStandardMaterial color="#2997ff" emissive="#2997ff" emissiveIntensity={0.9} metalness={0.2} roughness={0.3} />
       </instancedMesh>
     </group>
   );
@@ -98,11 +98,11 @@ export default function PulseDose3D({ paused = false }: { paused?: boolean }) {
     <Canvas camera={{ position: [0, 0.3, 4.6], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
       <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

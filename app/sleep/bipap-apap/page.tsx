@@ -32,7 +32,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How to tell which machine class you actually need, in{" "}
-                <Link href="/journal/cpap-vs-bipap-vs-apap-which-machine" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/cpap-vs-bipap-vs-apap-which-machine" className="text-link underline underline-offset-2 hover:no-underline">
                   CPAP vs. BiPAP vs. APAP
                 </Link>
                 .

@@ -43,7 +43,7 @@ export function OxygenMoleculeShowcase() {
       aria-label="Stylized diagram of an oxygen (O2) molecule — decorative, not required to understand this page."
       className="relative aspect-square w-full max-w-[520px] overflow-hidden rounded-full sm:aspect-4/3 sm:max-w-none sm:rounded-[.4rem]"
       style={{
-        background: "radial-gradient(circle at 50% 42%, #16201d 0%, #050706 70%, #000000 100%)",
+        background: "radial-gradient(circle at 50% 42%, #232326 0%, #050706 70%, #000000 100%)",
       }}
     >
       {shouldMount ? (

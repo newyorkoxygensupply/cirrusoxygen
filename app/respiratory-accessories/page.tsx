@@ -31,7 +31,7 @@ export default function Page() {
       <Breadcrumbs crumbs={crumbs} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Shop</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Shop</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Respiratory Accessories
           </h1>
@@ -49,7 +49,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Oxygen Accessories</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">Batteries and carrying cases.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
         </Link>
         <Link
           href="/oxygen/tanks"
@@ -57,7 +57,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Tanks & Cylinders</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">Backup and supplemental oxygen supply.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
         </Link>
         <Link
           href="/sleep/accessories"
@@ -65,7 +65,7 @@ export default function Page() {
         >
           <h2 className="text-[15px] font-semibold">Masks & Cleaners</h2>
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">CPAP masks and sanitizers.</p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
         </Link>
       </section>
 
@@ -130,7 +130,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 Where accuracy holds up and where it doesn&rsquo;t, in{" "}
-                <Link href="/journal/pulse-oximeters-how-they-work-accuracy-limits" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/pulse-oximeters-how-they-work-accuracy-limits" className="text-link underline underline-offset-2 hover:no-underline">
                   how pulse oximeters actually work
                 </Link>
                 .

@@ -33,7 +33,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How tanks compare to concentrators day-to-day, in{" "}
-                <Link href="/journal/portable-concentrators-vs-oxygen-tanks" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-concentrators-vs-oxygen-tanks" className="text-link underline underline-offset-2 hover:no-underline">
                   portable concentrators vs. oxygen tanks
                 </Link>
                 .

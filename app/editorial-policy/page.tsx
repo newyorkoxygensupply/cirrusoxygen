@@ -18,7 +18,7 @@ export default function Page() {
     <div className="px-8 py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbsLd) }} />
       <div className="mx-auto max-w-[680px]">
-        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">About Our Content</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">About Our Content</p>
         <h1 className="font-display mt-4 text-[clamp(26px,4vw,38px)] font-semibold text-balance">
           Editorial Policy
         </h1>

@@ -60,7 +60,7 @@ export function ConciergeWidget() {
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? "Close concierge panel" : "Open concierge panel"}
         aria-expanded={open}
-        className="flex h-11 w-11 cursor-pointer items-center justify-center gap-2 rounded-full bg-[var(--mint)] text-[13px] font-semibold text-[var(--mint-ink)] shadow-lg transition-opacity hover:opacity-80 sm:h-auto sm:w-auto sm:px-5 sm:py-3"
+        className="flex h-11 w-11 cursor-pointer items-center justify-center gap-2 rounded-full bg-[var(--accent)] text-[13px] font-semibold text-[var(--accent-ink)] shadow-lg transition-opacity hover:opacity-80 sm:h-auto sm:w-auto sm:px-5 sm:py-3"
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="shrink-0">
           <path d="M4 13v-1a8 8 0 0 1 16 0v1m-16 0v3a2 2 0 0 0 2 2h1v-6H5a1 1 0 0 0-1 1Zm16 0v3a2 2 0 0 1-2 2h-1v-6h1a1 1 0 0 1 1 1Zm-3 5a3 3 0 0 1-3 3h-2" strokeLinecap="round" strokeLinejoin="round" />

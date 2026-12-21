@@ -29,7 +29,7 @@ export function SpecComparisonTable({ products }: { products: Product[] }) {
                 <th scope="col" className="border-b border-border p-3 text-left text-muted-2"></th>
                 {withSpecs.map((p) => (
                   <th key={p.slug} scope="col" className="border-b border-border p-3 text-left font-semibold">
-                    <Link href={productHref(p)} className="cursor-pointer hover:text-accent">
+                    <Link href={productHref(p)} className="cursor-pointer hover:text-link">
                       {p.name}
                     </Link>
                     <div className="mt-1 font-mono text-[12px] font-normal text-muted">

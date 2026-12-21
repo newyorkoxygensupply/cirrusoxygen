@@ -97,10 +97,10 @@ export default function Page() {
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="text-center lg:text-left">
-            <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">
+            <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">
               The Complete Guide
             </p>
-            <VitalsWaveform className="mx-auto mt-3 max-w-[220px] text-accent opacity-70 lg:mx-0" height={28} />
+            <VitalsWaveform className="mx-auto mt-3 max-w-[220px] text-link opacity-70 lg:mx-0" height={28} />
             <h1 className="font-display mt-4 text-[clamp(30px,4.6vw,52px)] leading-[1.06] font-semibold text-balance">
               CPAP machines, explained — choosing, buying, and sleeping with one.
             </h1>
@@ -158,14 +158,14 @@ export default function Page() {
                         className="group flex h-full cursor-pointer flex-col justify-between gap-6 bg-surface p-6 transition-colors hover:bg-surface-2"
                       >
                         <div>
-                          <h3 className="text-[15px] leading-snug font-semibold transition-colors group-hover:text-accent">
+                          <h3 className="text-[15px] leading-snug font-semibold transition-colors group-hover:text-link">
                             {a.title}
                           </h3>
                           <p className="mt-2 text-[13px] leading-relaxed text-muted">{a.dek}</p>
                         </div>
                         <span className="flex items-center gap-1.5 font-mono text-[11px] text-muted-2 uppercase">
                           {a.readTime} read
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-accent transition-transform group-hover:translate-x-1">
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-link transition-transform group-hover:translate-x-1">
                             <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
                           </svg>
                         </span>
@@ -205,7 +205,7 @@ export default function Page() {
                   href={s.href}
                   className="group flex h-full cursor-pointer flex-col bg-surface p-7 transition-colors hover:bg-surface-2"
                 >
-                  <h3 className="text-[15px] font-semibold transition-colors group-hover:text-accent">{s.label}</h3>
+                  <h3 className="text-[15px] font-semibold transition-colors group-hover:text-link">{s.label}</h3>
                   <p className="mt-2 text-[13px] text-muted">{s.desc}</p>
                 </Link>
               </Tilt>
@@ -213,7 +213,7 @@ export default function Page() {
           </div>
           <p className="mt-8 text-[13px] text-muted">
             Or skip the reading entirely —{" "}
-            <Link href="/concierge" className="cursor-pointer font-semibold text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/concierge" className="cursor-pointer font-semibold text-link underline underline-offset-2 hover:no-underline">
               talk to a concierge specialist
             </Link>{" "}
             and they&rsquo;ll walk your prescription to the right machine directly.

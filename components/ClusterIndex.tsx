@@ -32,10 +32,10 @@ export function ClusterIndex({
             <li key={a.slug} className="mb-3 break-inside-avoid">
               <Link
                 href={`/journal/${a.slug}`}
-                className="group cursor-pointer text-[14px] leading-snug font-medium transition-colors hover:text-accent"
+                className="group cursor-pointer text-[14px] leading-snug font-medium transition-colors hover:text-link"
               >
                 {a.title}
-                <span className="ml-2 font-mono text-[10px] text-muted-2 uppercase group-hover:text-accent">
+                <span className="ml-2 font-mono text-[10px] text-muted-2 uppercase group-hover:text-link">
                   {a.readTime}
                 </span>
               </Link>

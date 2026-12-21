@@ -37,7 +37,7 @@ export function PulseDoseShowcase() {
       aria-label="Diagram of pulse-dose oxygen delivery timing — decorative, not required to understand this page."
       className="aspect-4/3 w-full overflow-hidden rounded-[.4rem]"
       style={{
-        background: "radial-gradient(circle at 50% 42%, #16201d 0%, #050706 70%, #000000 100%)",
+        background: "radial-gradient(circle at 50% 42%, #232326 0%, #050706 70%, #000000 100%)",
       }}
     >
       {shouldMount ? (

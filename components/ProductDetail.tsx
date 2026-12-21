@@ -174,7 +174,7 @@ export function ProductDetail({ product }: { product: Product }) {
                 href="https://www.affirm.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-accent underline underline-offset-2"
+                className="font-medium text-link underline underline-offset-2"
               >
                 Affirm
               </a>{' '}
@@ -207,7 +207,7 @@ export function ProductDetail({ product }: { product: Product }) {
           {(product.category === "oxygen-rental" || product.category === "cpap-rental") && (
             <Link
               href={`/rentals?device=${product.slug.replace(/-(weekly|monthly)-rental$/, "")}#book`}
-              className="mt-4 inline-flex w-fit cursor-pointer items-center gap-1.5 text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+              className="mt-4 inline-flex w-fit cursor-pointer items-center gap-1.5 text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline"
             >
               Get an instant quote for your dates
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
@@ -218,12 +218,12 @@ export function ProductDetail({ product }: { product: Product }) {
 
           {product.rxRequired ? (
             <div className="mt-5 flex items-start gap-2 text-[12px] text-muted">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-accent">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-link">
                 <path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               <span>
                 Prescription required by law for this device class. Verify at checkout &mdash;{" "}
-                <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                   see how it works
                 </Link>
                 .
@@ -279,7 +279,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <p className="mt-6 text-[12px] text-muted-2">
               Confirm exact configuration with your concierge specialist during prescription
               verification —{" "}
-              <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+              <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 ask a question about this device
               </Link>
               .
@@ -293,7 +293,7 @@ export function ProductDetail({ product }: { product: Product }) {
             specialist during prescription verification, so what you see reflects your exact unit
             configuration &mdash; not a generic sheet.
           </p>
-          <Link href="/concierge" className="mt-4 inline-block cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/concierge" className="mt-4 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
             Ask Concierge a question about this device →
           </Link>
         </section>

@@ -57,7 +57,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listLd) }} />
       )}
       <div className="mx-auto max-w-[760px]">
-        <Link href="/guides" className="cursor-pointer text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/guides" className="cursor-pointer text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           ← Buying Guides
         </Link>
         <h1 className="font-display mt-5 text-[clamp(26px,3.6vw,38px)] font-semibold text-balance">

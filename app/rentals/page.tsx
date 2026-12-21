@@ -73,7 +73,7 @@ export default function Page() {
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Rentals</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Rentals</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Oxygen & CPAP Rentals
           </h1>
@@ -83,7 +83,7 @@ export default function Page() {
           </p>
           <a
             href="#book"
-            className="mt-6 inline-flex cursor-pointer items-center gap-2 text-[13px] font-semibold text-accent underline underline-offset-4 hover:no-underline"
+            className="mt-6 inline-flex cursor-pointer items-center gap-2 text-[13px] font-semibold text-link underline underline-offset-4 hover:no-underline"
           >
             Get an instant quote &amp; request a booking
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
@@ -144,13 +144,13 @@ export default function Page() {
                 {rentVsBuyRows().map((r) => (
                   <tr key={r.rentalSlug} className="border-b border-border">
                     <td className="py-3 pr-4">
-                      <Link href={`/rentals/${r.rentalSlug}`} className="cursor-pointer font-semibold hover:text-accent">
+                      <Link href={`/rentals/${r.rentalSlug}`} className="cursor-pointer font-semibold hover:text-link">
                         {r.deviceName}
                       </Link>
                     </td>
                     <td className="py-3 pr-4 text-right font-mono tabular-nums">{formatPrice(r.purchasePrice)}</td>
                     <td className="py-3 pr-4 text-right font-mono tabular-nums">{formatPrice(r.monthlyRental)}</td>
-                    <td className="py-3 text-right font-mono font-semibold text-accent tabular-nums">
+                    <td className="py-3 text-right font-mono font-semibold text-link tabular-nums">
                       ~{r.breakevenMonths} mo
                     </td>
                   </tr>

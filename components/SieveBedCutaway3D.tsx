@@ -27,7 +27,7 @@ function Canister({ x, accent }: { x: number; accent: boolean }) {
       {[-0.7, 0, 0.7].map((y) => (
         <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
           <torusGeometry args={[CANISTER_RADIUS + 0.01, 0.025, 16, 48]} />
-          <meshStandardMaterial color={accent ? "#6aa8ff" : "#8a9089"} metalness={1} roughness={0.2} />
+          <meshStandardMaterial color={accent ? "#ff9f0a" : "#8a9089"} metalness={1} roughness={0.2} />
         </mesh>
       ))}
     </group>
@@ -83,7 +83,7 @@ function Scene({ paused }: { paused: boolean }) {
         <boxGeometry args={[2.7, 0.14, 0.5]} />
         <meshStandardMaterial color="#a7abad" metalness={1} roughness={0.3} />
       </mesh>
-      <ParticleStream x={-1.05} direction={1} color="#34f5c5" paused={paused} />
+      <ParticleStream x={-1.05} direction={1} color="#2997ff" paused={paused} />
       <ParticleStream x={1.05} direction={-1} color="#9aa39c" paused={paused} />
     </group>
   );
@@ -94,11 +94,11 @@ export default function SieveBedCutaway3D({ paused = false }: { paused?: boolean
     <Canvas camera={{ position: [0, 0.3, 5.4], fov: 36 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
       <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

@@ -33,7 +33,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 What the machine is actually reading, in{" "}
-                <Link href="/journal/cpap-pressure-what-auto-titrating-actually-adjusts" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/cpap-pressure-what-auto-titrating-actually-adjusts" className="text-link underline underline-offset-2 hover:no-underline">
                   what auto-titrating pressure actually adjusts
                 </Link>
                 .
@@ -55,7 +55,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How the score is graded mild to severe, in{" "}
-                <Link href="/journal/ahi-number-explained-mild-moderate-severe" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/ahi-number-explained-mild-moderate-severe" className="text-link underline underline-offset-2 hover:no-underline">
                   the AHI number explained
                 </Link>
                 .

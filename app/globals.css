@@ -1,60 +1,66 @@
 @import "tailwindcss";
 @import "./cinematic.css";
 
-/* ── Design tokens, shared with MegaMed ────────────────────────────────
- * Black on white with one hairline grey; mint and blue appear only on dark
- * surfaces (header, hero, dark sections). `--accent` is the solid button
- * colour and `--accent-warm` marks sale prices and badges.
+/* ── Color tokens ─────────────────────────────────────────────────────
+ * White, black and cool greys carry the site; color is kept for things that
+ * matter. Blue is the action color (buttons, links), orange marks sale prices
+ * and page eyebrows, and the spectrum below appears only in the home page's
+ * headline, tiles and glows. `--link` is blue tuned for text contrast.
  */
 :root {
-  --mint: #34f5c5;
-  --mint-ink: #00130e;
-  --blue: #6aa8ff;
+  --pop-blue: #2997ff;
+  --pop-violet: #bf5af2;
+  --pop-pink: #ff375f;
+  --pop-orange: #ff9f0a;
+  --pop-indigo: #7d7aff;
 }
 :root,
 :root[data-theme="light"] {
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f6f6f6;
-  --text: #111111;
-  --muted: #6b6b6b;
+  --surface-2: #f5f5f7;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
   --muted-2: #6e6e73;
-  --accent: #111111;
+  --accent: #0071e3;
   --accent-ink: #ffffff;
-  --accent-warm: #0a7a5f;
+  --link: #0066cc;
+  --accent-warm: #a63d00;
   --accent-warm-ink: #ffffff;
-  --border: #e6e6e6;
+  --border: #e8e8ed;
   --border-strong: #d2d2d7;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0d0d0d;
-    --surface: #0d0d0d;
-    --surface-2: #161616;
-    --text: #f2f2f2;
-    --muted: #9a9a9a;
-    --muted-2: #8e8e93;
-    --accent: #f2f2f2;
-    --accent-ink: #0d0d0d;
-    --accent-warm: #34f5c5;
-    --accent-warm-ink: #00130e;
-    --border: #262626;
-    --border-strong: #3a3a3c;
+    --bg: #101012;
+    --surface: #101012;
+    --surface-2: #1d1d1f;
+    --text: #f5f5f7;
+    --muted: #a1a1a6;
+    --muted-2: #98989d;
+    --accent: #0071e3;
+    --accent-ink: #ffffff;
+    --link: #2997ff;
+    --accent-warm: #ff9f0a;
+    --accent-warm-ink: #1d1d1f;
+    --border: #2a2a2d;
+    --border-strong: #424245;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0d0d0d;
-  --surface: #0d0d0d;
-  --surface-2: #161616;
-  --text: #f2f2f2;
-  --muted: #9a9a9a;
-  --muted-2: #8e8e93;
-  --accent: #f2f2f2;
-  --accent-ink: #0d0d0d;
-  --accent-warm: #34f5c5;
-  --accent-warm-ink: #00130e;
-  --border: #262626;
-  --border-strong: #3a3a3c;
+  --bg: #101012;
+  --surface: #101012;
+  --surface-2: #1d1d1f;
+  --text: #f5f5f7;
+  --muted: #a1a1a6;
+  --muted-2: #98989d;
+  --accent: #0071e3;
+  --accent-ink: #ffffff;
+  --link: #2997ff;
+  --accent-warm: #ff9f0a;
+  --accent-warm-ink: #1d1d1f;
+  --border: #2a2a2d;
+  --border-strong: #424245;
 }
 /* Any subtree that sits on black in both themes: header, footer, dark bands. */
 .on-dark {
@@ -64,12 +70,13 @@
   --text: #f5f5f7;
   --muted: #a1a1a6;
   --muted-2: #98989d;
-  --accent: var(--mint);
-  --accent-ink: var(--mint-ink);
-  --accent-warm: var(--mint);
-  --accent-warm-ink: var(--mint-ink);
+  --accent: #0071e3;
+  --accent-ink: #ffffff;
+  --link: #2997ff;
+  --accent-warm: #ff9f0a;
+  --accent-warm-ink: #1d1d1f;
   --border: #1d1d1f;
-  --border-strong: #3a3a3c;
+  --border-strong: #424245;
   color: var(--text);
 }
 
@@ -81,6 +88,7 @@
   --color-muted: var(--muted);
   --color-muted-2: var(--muted-2);
   --color-accent: var(--accent);
+  --color-link: var(--link);
   --color-accent-ink: var(--accent-ink);
   --color-accent-warm: var(--accent-warm);
   --color-accent-warm-ink: var(--accent-warm-ink);

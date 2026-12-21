@@ -67,7 +67,7 @@ export default function Page() {
           </p>
           <p className="mt-2">
             This is stated here, at checkout, and in our{" "}
-            <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
               prescription verification
             </Link>{" "}
             flow — no exceptions, no fine print. A valid prescription is still required by federal

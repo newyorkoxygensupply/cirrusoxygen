@@ -30,7 +30,7 @@ export default function Page() {
         <ol className="flex flex-col gap-6">
           {STEPS.map(([title, desc], i) => (
             <li key={title} className="flex gap-4">
-              <span className="font-mono text-[13px] text-accent">{String(i + 1).padStart(2, "0")}</span>
+              <span className="font-mono text-[13px] text-link">{String(i + 1).padStart(2, "0")}</span>
               <div>
                 <p className="font-semibold text-text">{title}</p>
                 <p className="mt-1">{desc}</p>
@@ -46,7 +46,7 @@ export default function Page() {
           with a telehealth physician for an evaluation. This is a separate clinical service — we
           never write or approve prescriptions ourselves.
         </p>
-        <Link href="/concierge" className="mt-2 w-fit cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/concierge" className="mt-2 w-fit cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           Talk to Concierge →
         </Link>
       </EditorialSection>

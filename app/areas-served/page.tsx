@@ -21,7 +21,7 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Coverage</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Coverage</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Areas Served
           </h1>
@@ -44,7 +44,7 @@ export default function Page() {
                   <Link
                     key={c.slug}
                     href={`/areas-served/${c.slug}`}
-                    className="cursor-pointer text-[13px] text-muted transition-colors hover:text-accent"
+                    className="cursor-pointer text-[13px] text-muted transition-colors hover:text-link"
                   >
                     {c.city}
                   </Link>

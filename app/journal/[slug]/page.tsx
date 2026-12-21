@@ -118,7 +118,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <ArticleCover slug={article.slug} title={article.title} category={article.category} className="h-56 w-full sm:h-72" sizes="100vw" />
       <div className="px-8 py-16">
         <div className="mx-auto max-w-[680px]">
-          <Link href="/journal" className="cursor-pointer text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/journal" className="cursor-pointer text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline">
             ← Journal
           </Link>
           <p className="mt-6 flex flex-wrap items-center gap-2 font-mono text-[11px] text-muted-2">
@@ -133,7 +133,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </p>
           <p className="mt-3 text-[12px] text-muted-2">
             By the CIRRUS Editorial Team —{" "}
-            <Link href="/editorial-policy" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/editorial-policy" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
               how we write and source this
             </Link>
           </p>
@@ -149,7 +149,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 Part of the series:{" "}
                 <span className="font-semibold text-text">{SERIES[article.series].title}</span>
               </span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="shrink-0 text-accent">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="shrink-0 text-link">
                 <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </Link>
@@ -175,7 +175,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                       href={s.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline"
+                      className="cursor-pointer text-link underline underline-offset-2 hover:no-underline"
                     >
                       {s.label}
                     </a>
@@ -195,7 +195,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   <Link
                     key={r.slug}
                     href={`/journal/${r.slug}`}
-                    className="group cursor-pointer text-[14px] font-semibold transition-colors hover:text-accent"
+                    className="group cursor-pointer text-[14px] font-semibold transition-colors hover:text-link"
                   >
                     {r.title}
                   </Link>

@@ -66,7 +66,7 @@ export function BrandHub({
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[760px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Brand</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Brand</p>
           <h1 className="font-display mt-4 text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">
             {heading}
           </h1>
@@ -146,7 +146,7 @@ export function BrandHub({
               <Link
                 key={b.slug}
                 href={`/brands/${b.slug}`}
-                className="text-[13px] text-accent underline underline-offset-2 hover:no-underline"
+                className="text-[13px] text-link underline underline-offset-2 hover:no-underline"
               >
                 {b.name}
               </Link>
@@ -159,11 +159,11 @@ export function BrandHub({
         <div className="mx-auto max-w-[720px] text-center">
           <p className="text-[14px] text-muted">
             Shipping to your area? See{" "}
-            <Link href="/areas-served" className="text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/areas-served" className="text-link underline underline-offset-2 hover:no-underline">
               nationwide shipping coverage
             </Link>{" "}
             or start with{" "}
-            <Link href="/prescription" className="text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/prescription" className="text-link underline underline-offset-2 hover:no-underline">
               prescription verification
             </Link>
             .

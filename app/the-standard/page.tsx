@@ -69,7 +69,7 @@ export default function Page() {
       </EditorialSection>
 
       <div className="px-8 py-16 text-center">
-        <Link href="/why-cash-pay" className="cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/why-cash-pay" className="cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           Read why we don&rsquo;t bill insurance →
         </Link>
       </div>

@@ -27,7 +27,7 @@ export default function Page() {
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">
             Wheelchairs, scooters, and walking aids.
           </p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
         </Link>
         <Link
           href="/equipment/beds"
@@ -37,11 +37,11 @@ export default function Page() {
           <p className="mt-2 max-w-[34ch] text-[13px] text-muted">
             Hospital beds, pressure-relief mattresses, and bedroom safety equipment.
           </p>
-          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">Browse</span>
+          <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">Browse</span>
         </Link>
       </section>
       <section className="px-8 py-16 text-center">
-        <Link href="/concierge" className="cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/concierge" className="cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           Request a sourcing quote →
         </Link>
       </section>

@@ -36,7 +36,7 @@ function Cell({ x, delay, paused }: { x: number; delay: number; paused: boolean 
       </mesh>
       <mesh ref={capRef} position={[0, 1.14, 0]} castShadow>
         <cylinderGeometry args={[0.3, 0.36, 0.14, 32]} />
-        <meshStandardMaterial color="#6aa8ff" metalness={1} roughness={0.15} emissive="#2f6fd6" emissiveIntensity={0.4} />
+        <meshStandardMaterial color="#ff9f0a" metalness={1} roughness={0.15} emissive="#ff6a00" emissiveIntensity={0.4} />
       </mesh>
     </group>
   );
@@ -66,11 +66,11 @@ export default function BatteryCell3D({ paused = false }: { paused?: boolean }) 
     <Canvas camera={{ position: [0, 0.3, 5.6], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
       <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

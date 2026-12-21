@@ -69,12 +69,12 @@ function Canister({ paused }: { paused: boolean }) {
       {/* fluid level */}
       <mesh ref={fluidRef} position={[0, -0.55, 0]} scale={[1, 0.02, 1]}>
         <cylinderGeometry args={[0.5, 0.5, 1, 32]} />
-        <meshStandardMaterial color="#6aa8ff" transparent opacity={0.55} />
+        <meshStandardMaterial color="#ff9f0a" transparent opacity={0.55} />
       </mesh>
       {/* float valve ball */}
       <mesh ref={floatRef} position={[0, -0.55, 0]}>
         <sphereGeometry args={[0.1, 20, 20]} />
-        <meshStandardMaterial color="#6aa8ff" metalness={1} roughness={0.15} />
+        <meshStandardMaterial color="#ff9f0a" metalness={1} roughness={0.15} />
       </mesh>
       {/* fill line marker */}
       <mesh position={[0, 0.5, 0.5]}>
@@ -89,12 +89,12 @@ function Canister({ paused }: { paused: boolean }) {
       {/* seal flap at canister neck */}
       <mesh ref={sealRef} position={[0.85, 0.5, 0]}>
         <cylinderGeometry args={[0.09, 0.09, 0.02, 16]} />
-        <meshStandardMaterial color="#34f5c5" emissive="#34f5c5" emissiveIntensity={0.2} />
+        <meshStandardMaterial color="#2997ff" emissive="#2997ff" emissiveIntensity={0.2} />
       </mesh>
       {/* inbound fluid droplets */}
       <instancedMesh ref={particlesRef} args={[undefined, undefined, PARTICLES]}>
         <sphereGeometry args={[1, 12, 12]} />
-        <meshStandardMaterial color="#6aa8ff" emissive="#a3542a" emissiveIntensity={0.4} />
+        <meshStandardMaterial color="#ff9f0a" emissive="#a3542a" emissiveIntensity={0.4} />
       </instancedMesh>
     </group>
   );
@@ -122,11 +122,11 @@ export default function SuctionUnit3D({ paused = false }: { paused?: boolean }) 
     <Canvas camera={{ position: [0, 0.1, 5.6], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
       <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

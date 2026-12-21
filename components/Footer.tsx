@@ -69,7 +69,7 @@ export function Footer() {
               </p>
               <p className="mt-5 font-mono text-[11px] tracking-[0.02em] text-muted-2">
                 Concierge line
-                <a href={SUPPORT_PHONE_HREF} className="mt-1 block cursor-pointer text-[13px] font-medium text-text transition-colors hover:text-accent">
+                <a href={SUPPORT_PHONE_HREF} className="mt-1 block cursor-pointer text-[13px] font-medium text-text transition-colors hover:text-link">
                   {SUPPORT_PHONE}
                 </a>
               </p>
@@ -104,7 +104,7 @@ export function Footer() {
             <p className="mt-3 flex flex-wrap gap-x-7 gap-y-2 font-mono text-[12px] tracking-[0.03em] text-muted">
               {BRANDS.map((b) =>
                 BRAND_PAGES[b] ? (
-                  <Link key={b} href={`/brands/${BRAND_PAGES[b]}`} className="cursor-pointer hover:text-accent hover:underline">
+                  <Link key={b} href={`/brands/${BRAND_PAGES[b]}`} className="cursor-pointer hover:text-link hover:underline">
                     {b}
                   </Link>
                 ) : (

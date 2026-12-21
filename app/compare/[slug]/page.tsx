@@ -74,7 +74,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <div className="px-8 py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbsLd) }} />
       <div className="mx-auto max-w-[780px]">
-        <Link href="/compare" className="cursor-pointer text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/compare" className="cursor-pointer text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           ← Compare
         </Link>
         <h1 className="font-display mt-5 text-[clamp(24px,3.4vw,34px)] font-semibold text-balance">
@@ -88,7 +88,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <span className="text-[12px] text-muted">
               Part of the series: <span className="font-semibold text-text">{guide.title}</span>
             </span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="shrink-0 text-accent">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="shrink-0 text-link">
               <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </Link>
@@ -100,10 +100,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <tr>
                 <th scope="col" className="border-b border-border p-3 text-left text-muted-2"></th>
                 <th scope="col" className="border-b border-border p-3 text-left font-semibold">
-                  <Link href={productHref(a)} className="cursor-pointer hover:text-accent">{a.name}</Link>
+                  <Link href={productHref(a)} className="cursor-pointer hover:text-link">{a.name}</Link>
                 </th>
                 <th scope="col" className="border-b border-border p-3 text-left font-semibold">
-                  <Link href={productHref(b)} className="cursor-pointer hover:text-accent">{b.name}</Link>
+                  <Link href={productHref(b)} className="cursor-pointer hover:text-link">{b.name}</Link>
                 </th>
               </tr>
             </thead>

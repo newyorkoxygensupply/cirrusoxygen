@@ -82,16 +82,16 @@ export function CheckoutClient() {
     return (
       <div className="mx-auto max-w-[680px] px-8 py-20">
         <div className="text-center">
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="mx-auto text-accent">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="mx-auto text-link">
             <path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Order Received</p>
+          <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Order Received</p>
           <h1 className="font-display mt-4 text-[clamp(24px,3.2vw,34px)] font-semibold text-balance">
             Your concierge specialist will call within one business day.
           </h1>
           {orderNumber && (
             <p className="mx-auto mt-5 inline-block rounded-[.4rem] border border-border-strong px-4 py-2 font-mono text-[13px] tracking-[0.06em]">
-              Order # <span className="font-semibold text-accent">{orderNumber}</span>
+              Order # <span className="font-semibold text-link">{orderNumber}</span>
             </p>
           )}
           <p className="mx-auto mt-5 max-w-[48ch] text-[15px] leading-relaxed text-muted">
@@ -140,7 +140,7 @@ export function CheckoutClient() {
           A confirmation with these details was also sent to {order.email}.
         </p>
         <div className="mt-6 text-center">
-          <Link href="/" className="cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/" className="cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
             ← Back home
           </Link>
         </div>
@@ -151,7 +151,7 @@ export function CheckoutClient() {
   if (lines.length === 0) {
     return (
       <div className="mx-auto max-w-[560px] px-8 py-28 text-center">
-        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Checkout</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Checkout</p>
         <h1 className="font-display mt-4 text-[clamp(26px,3.6vw,38px)] font-semibold">Your cart is empty.</h1>
         <div className="mt-9">
           <Link
@@ -168,7 +168,7 @@ export function CheckoutClient() {
   return (
     <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-12 px-8 py-16 md:grid-cols-[1.3fr_1fr]">
       <div>
-        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Checkout</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Checkout</p>
         <h1 className="font-display mt-3 text-[clamp(24px,3vw,32px)] font-semibold">
           Request your order
         </h1>
@@ -296,7 +296,7 @@ function Field({
     <div className="flex flex-col gap-1.5">
       <label htmlFor={id} className="text-[12px] font-medium text-muted">
         {label}
-        {required && <span className="text-accent"> *</span>}
+        {required && <span className="text-link"> *</span>}
       </label>
       <input
         id={id}

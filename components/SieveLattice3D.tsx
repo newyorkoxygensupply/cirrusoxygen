@@ -58,7 +58,7 @@ function Lattice({ paused }: { paused: boolean }) {
         {edges.map((e, i) => (
           <mesh key={i} position={e.position} quaternion={e.quaternion} castShadow>
             <cylinderGeometry args={[0.035, 0.035, e.length, 16]} />
-            <meshStandardMaterial color="#6aa8ff" metalness={1} roughness={0.14} emissive="#2f6fd6" emissiveIntensity={0.12} />
+            <meshStandardMaterial color="#ff9f0a" metalness={1} roughness={0.14} emissive="#ff6a00" emissiveIntensity={0.12} />
           </mesh>
         ))}
       </Float>
@@ -71,11 +71,11 @@ export default function SieveLattice3D({ paused = false }: { paused?: boolean })
     <Canvas camera={{ position: [0, 0.4, 5.2], fov: 36 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.35} />
       <directionalLight position={[3, 3, 4]} intensity={1.6} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2.2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1.1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.4} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1.1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.4} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Lattice paused={paused} />
     </Canvas>

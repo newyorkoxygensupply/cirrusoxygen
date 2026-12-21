@@ -229,7 +229,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">
             {city.state} &middot; Pop. {city.population.toLocaleString()}
           </p>
           <h1 className="font-display mt-4 text-[clamp(26px,4vw,40px)] font-semibold text-balance">
@@ -269,7 +269,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           >
             <h2 className="text-[14px] font-semibold">{block.title}</h2>
             <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{block.copy(city)}</p>
-            <span className="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-accent">Browse →</span>
+            <span className="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-link">Browse →</span>
           </Link>
         ))}
       </section>
@@ -286,7 +286,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <p className="mt-4 max-w-[52ch] text-[14px] leading-relaxed text-muted">{mod.body(city)}</p>
               <Link
                 href={mod.href}
-                className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+                className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline"
               >
                 {mod.linkLabel} →
               </Link>
@@ -294,7 +294,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <ul className="grid grid-cols-1 gap-3 border-t border-border pt-6 md:border-t-0 md:border-l md:border-border md:pt-0 md:pl-8">
               {mod.points.map((point) => (
                 <li key={point} className="flex items-start gap-2.5 text-[13px] text-muted">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="mt-0.5 shrink-0 text-accent">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="mt-0.5 shrink-0 text-link">
                     <path d="M20 6 9 17l-5-5" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                   <span>{point}</span>
@@ -362,11 +362,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <strong className="text-text">A note on how this works:</strong> we don&rsquo;t bill
           insurance, Medicaid, or Medicare — every {city.city} order is self-pay, with the same
           prescription verification required by law regardless of payment method. See{" "}
-          <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             how verification works
           </Link>{" "}
           or{" "}
-          <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             talk to concierge
           </Link>{" "}
           before you order.
@@ -381,7 +381,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {HOW_IT_WORKS.map((s) => (
               <div key={s.step}>
-                <p className="font-mono text-[24px] font-semibold text-accent tabular-nums">{s.step}</p>
+                <p className="font-mono text-[24px] font-semibold text-link tabular-nums">{s.step}</p>
                 <h3 className="mt-2 text-[14px] font-semibold">{s.title}</h3>
                 <p className="mt-1.5 text-[13px] leading-relaxed text-muted">{s.body}</p>
               </div>
@@ -417,7 +417,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <Link
                   key={c.slug}
                   href={`/areas-served/${c.slug}`}
-                  className="cursor-pointer text-[13px] text-muted hover:text-accent underline underline-offset-2 hover:no-underline"
+                  className="cursor-pointer text-[13px] text-muted hover:text-link underline underline-offset-2 hover:no-underline"
                 >
                   {c.city}
                 </Link>

@@ -33,7 +33,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How the classes actually differ in capability and price, in{" "}
-                <Link href="/journal/ventilator-classes-icu-transport-mri-explained" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/ventilator-classes-icu-transport-mri-explained" className="text-link underline underline-offset-2 hover:no-underline">
                   ICU, transport, and MRI-conditional ventilators explained
                 </Link>
                 .

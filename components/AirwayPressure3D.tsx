@@ -44,7 +44,7 @@ function AirwayTube({ x, collapsed, paused }: { x: number; collapsed: boolean; p
       <mesh castShadow>
         <latheGeometry args={[points, 48]} />
         <meshPhysicalMaterial
-          color={collapsed ? "#8a9089" : "#34f5c5"}
+          color={collapsed ? "#8a9089" : "#2997ff"}
           metalness={0.3}
           roughness={0.25}
           transmission={0.35}
@@ -55,7 +55,7 @@ function AirwayTube({ x, collapsed, paused }: { x: number; collapsed: boolean; p
       {!collapsed && (
         <mesh ref={ringRef} rotation={[Math.PI / 2, 0, 0]}>
           <ringGeometry args={[0.44, 0.5, 48]} />
-          <meshBasicMaterial color="#2f6fd6" transparent opacity={0.4} />
+          <meshBasicMaterial color="#ff6a00" transparent opacity={0.4} />
         </mesh>
       )}
     </group>
@@ -86,11 +86,11 @@ export default function AirwayPressure3D({ paused = false }: { paused?: boolean 
     <Canvas camera={{ position: [0, 0.2, 5], fov: 36 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.45} />
       <directionalLight position={[3, 3, 4]} intensity={1.4} color="#ffffff" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#34f5c5" />
+      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#2997ff" />
       <Environment resolution={256}>
         <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1.1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={1.1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>
