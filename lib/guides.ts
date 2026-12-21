@@ -15,14 +15,14 @@ export const GUIDES: Guide[] = [
   {
     slug: "best-portable-oxygen-concentrator-for-air-travel",
     title: "Best Portable Oxygen Concentrator for Air Travel",
-    dek: "Every unit we carry is FAA-approved — the real differentiator for travel is battery life and weight.",
+    dek: "Start with an FAA-approved model. Then battery life and weight decide it.",
     intro: [
-      "All portable concentrators in our catalog ship with FAA travel documentation, so \"FAA-approved\" itself doesn't narrow the field much. What actually matters for a long travel day is battery runtime relative to weight, since airlines require the device (and its documentation) with you, not checked.",
+      "Each pick below is marked FAA-approved in our catalog. After that, what matters for a long travel day is battery runtime relative to weight, since airlines require the device (and its documentation) with you, not checked.",
     ],
     products: [
-      { category: "oxygen-portable", slug: "oxygo-next-ng", note: "Longest documented battery runtime in our catalog with a double battery installed — the strongest pick for long-haul or multi-leg travel days." },
+      { category: "oxygen-portable", slug: "caire-freestyle-comfort", note: "Up to 16 hours on battery, the longest of any portable in our catalog — the strongest pick for long-haul or multi-leg travel days." },
       { category: "oxygen-portable", slug: "inogen-rove-6", note: "A well-established, widely prescribed choice for ambulatory travel use, with broad airline familiarity." },
-      { category: "oxygen-portable", slug: "oxygo-fit-plus", note: "The lightest option if your prescription fits within its 4 pulse settings and you're prioritizing carry weight over maximum runtime." },
+      { category: "oxygen-portable", slug: "inogen-rove-4", note: "The lightest option, at 2.9 lbs, if your prescription fits within its 4 pulse settings and you're prioritizing carry weight over maximum runtime." },
     ],
     closing: "Confirm your specific prescription's pulse-dose setting fits the unit you're considering before booking travel, and call your airline 48 hours ahead regardless of which unit you choose.",
   },

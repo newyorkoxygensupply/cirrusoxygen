@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/resmed" },
   title: "ResMed CPAP, BiPAP & Masks",
   description:
-    "The full ResMed lineup CIRRUS carries: AirSense 10/11 CPAP, AirCurve/Lumis/Astral/Stellar BiPAP, AirMini travel CPAP, AirFit/AirTouch masks, and the Mobi portable concentrator. Cash-pay, ships in 48 hours.",
+    "The full ResMed lineup CIRRUS carries: AirSense 10/11 CPAP, AirCurve/Lumis/Astral/Stellar BiPAP, AirMini travel CPAP, AirFit/AirTouch masks, and the Mobi portable concentrator. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -37,7 +37,7 @@ export default function Page() {
       brand="ResMed"
       slug="resmed"
       heading="ResMed CPAP, BiPAP & Sleep Systems"
-      intro="ResMed is the largest CPAP/BiPAP catalog CIRRUS carries — AirSense auto-adjusting CPAP, the AirCurve/Lumis/Astral/Stellar bilevel and ventilator lines, the AirMini travel CPAP, a full AirFit/AirTouch mask lineup, and the Mobi portable oxygen concentrator. Cash-pay, shipped nationwide in 48 hours."
+      intro="ResMed is the largest CPAP/BiPAP catalog CIRRUS carries — AirSense auto-adjusting CPAP, the AirCurve/Lumis/Astral/Stellar bilevel and ventilator lines, the AirMini travel CPAP, a full AirFit/AirTouch mask lineup, and the Mobi portable oxygen concentrator. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["sleep-cpap", "sleep-bipap", "sleep-travel", "sleep-mask", "oxygen-portable", "cpap-rental"]}
       faqs={FAQS}
     />

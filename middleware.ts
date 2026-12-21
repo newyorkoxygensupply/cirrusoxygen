@@ -1,10 +1,8 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-// Vercel Edge Middleware — runs at the edge, before the app, on every
-// request. This site has no Cloudflare layer (DNS resolves straight to
-// Vercel), so this is the real equivalent of a Cloudflare Worker for this
-// stack: canonical-form enforcement, header governance for pages that must
+// Runs inside the Cloudflare Worker, before the app, on every request:
+// canonical-form enforcement, header governance for pages that must
 // never be indexed, and lightweight bot-hit tagging for log analysis.
 // Deliberately does NOT vary served content by user-agent — the whole site
 // is statically prerendered HTML already, so there's nothing to

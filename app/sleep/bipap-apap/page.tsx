@@ -14,7 +14,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Sleep"
       title="BiPAP & APAP Systems"
-      intro="Bi-level and auto-titrating systems for prescriptions standard CPAP therapy can't cover."
+      headline="Easy in. Easier out."
+      intro="More support when you inhale, less when you exhale. Advanced bilevel systems for prescriptions that standard CPAP can’t cover."
       base="/sleep/bipap-apap"
       science={[
         {
@@ -32,7 +33,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How to tell which machine class you actually need, in{" "}
-                <Link href="/journal/cpap-vs-bipap-vs-apap-which-machine" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/cpap-vs-bipap-vs-apap-which-machine" className="text-link underline underline-offset-2 hover:no-underline">
                   CPAP vs. BiPAP vs. APAP
                 </Link>
                 .

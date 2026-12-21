@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { formatPrice, productAltText, productHref, productsByCategory, rentVsBuyRows } from "@/lib/products";
+import { pitchFor } from "@/lib/pitch";
 import { RENTAL_DEVICES } from "@/lib/rentals";
 import { RentalBooking } from "@/components/RentalBooking";
 import { ProductThumb } from "@/components/ProductThumb";
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 
 function ProductGrid({ products }: { products: ReturnType<typeof productsByCategory> }) {
   return (
-    <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+    <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
       {products.map((p) => (
         <Tilt key={p.slug}>
           <Link
@@ -39,6 +40,7 @@ function ProductGrid({ products }: { products: ReturnType<typeof productsByCateg
             <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
             <p className="font-mono text-[10px] tracking-[0.06em] text-muted-2 uppercase">{p.brand}</p>
             <h3 className="mt-1 text-[15px] font-semibold">{p.name}</h3>
+            <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
             {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
             <p className="mt-4 font-mono text-[16px] tabular-nums">
               {p.price === null ? (
@@ -73,19 +75,22 @@ export default function Page() {
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Rentals</p>
-          <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
-            Oxygen & CPAP Rentals
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Rentals</p>
+          <h1 className="mt-4">
+            <span className="block text-[17px] font-semibold tracking-normal text-muted">Oxygen & CPAP Rentals</span>{" "}
+            <span className="font-display mt-2 block text-[clamp(32px,5vw,56px)] leading-[1.05] font-semibold text-balance">
+              All the power. None of the commitment.
+            </span>
           </h1>
           <p className="mx-auto mt-5 max-w-[54ch] text-[15px] leading-relaxed text-muted">
-            Weekly and monthly rentals of the same instruments we sell — for travel, post-surgery
-            recovery, or trying a machine before you commit to buying one.
+            The same machines we sell, by the week or month. Take one on vacation, bring one home
+            for recovery, or fall in love with it before you buy.
           </p>
           <a
             href="#book"
-            className="mt-6 inline-flex cursor-pointer items-center gap-2 text-[13px] font-semibold text-accent underline underline-offset-4 hover:no-underline"
+            className="mt-6 inline-flex cursor-pointer items-center gap-2 text-[13px] font-semibold text-link underline underline-offset-4 hover:no-underline"
           >
-            Get an instant quote &amp; request a booking
+            See your price in seconds
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
               <path d="M12 5v14m7-7-7 7-7-7" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
@@ -96,14 +101,14 @@ export default function Page() {
       <section className="border-b border-border px-8 py-16">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 gap-10 sm:grid-cols-3">
           <div>
-            <h2 className="text-[14px] font-semibold">When renting makes sense</h2>
+            <h2 className="text-[14px] font-semibold">Perfect for</h2>
             <p className="mt-2 text-[13px] leading-relaxed text-muted">
               Travel, cruises, post-surgical recovery, or a trial run before buying. Past
               4&ndash;6 months of continuous use, purchasing is usually the better value.
             </p>
           </div>
           <div>
-            <h2 className="text-[14px] font-semibold">What's included</h2>
+            <h2 className="text-[14px] font-semibold">What’s in the box</h2>
             <p className="mt-2 text-[13px] leading-relaxed text-muted">
               Oxygen rentals ship with the concentrator, battery, AC/DC chargers, carrying case,
               and cannula. CPAP and BiPAP rentals ship with the machine, tubing, and power supply
@@ -124,7 +129,7 @@ export default function Page() {
       <section className="border-b border-border px-8 py-16">
         <div className="mx-auto max-w-[900px]">
           <h2 className="font-display text-[clamp(20px,2.4vw,28px)] font-semibold text-balance">
-            Rent or buy? The crossover math.
+            Rent or buy? We did the math for you.
           </h2>
           <p className="mt-3 max-w-[64ch] text-[14px] leading-relaxed text-muted">
             Computed from our own live purchase and rental prices — the month count where renting
@@ -144,13 +149,13 @@ export default function Page() {
                 {rentVsBuyRows().map((r) => (
                   <tr key={r.rentalSlug} className="border-b border-border">
                     <td className="py-3 pr-4">
-                      <Link href={`/rentals/${r.rentalSlug}`} className="cursor-pointer font-semibold hover:text-accent">
+                      <Link href={`/rentals/${r.rentalSlug}`} className="cursor-pointer font-semibold hover:text-link">
                         {r.deviceName}
                       </Link>
                     </td>
                     <td className="py-3 pr-4 text-right font-mono tabular-nums">{formatPrice(r.purchasePrice)}</td>
                     <td className="py-3 pr-4 text-right font-mono tabular-nums">{formatPrice(r.monthlyRental)}</td>
-                    <td className="py-3 text-right font-mono font-semibold text-accent tabular-nums">
+                    <td className="py-3 text-right font-mono font-semibold text-link tabular-nums">
                       ~{r.breakevenMonths} mo
                     </td>
                   </tr>
@@ -170,10 +175,10 @@ export default function Page() {
         <div className="mx-auto max-w-[1160px]">
           <div className="mb-10 max-w-[56ch]">
             <h2 className="font-display text-[clamp(20px,2.4vw,28px)] font-semibold text-balance">
-              Instant quote &amp; booking request
+              Pick your dates. See your price.
             </h2>
             <p className="mt-3 text-[14px] leading-relaxed text-muted">
-              Pick a device and your dates to see weekly and monthly totals from our live rates,
+              Choose a device to see weekly and monthly totals from our live rates,
               then send the request &mdash; a specialist confirms availability, verifies your
               prescription, and finalizes everything by phone or email.
             </p>

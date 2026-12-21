@@ -68,7 +68,7 @@ export const PRODUCTS: Product[] = [
   // ── Manufacturer-discontinued — final inventory only ─────────────────
   // These are no longer manufactured (Philips exited the US sleep/respiratory
   // device market in Jan 2024; Precision Medical's EasyPulse line is fully
-  // discontinued). Sold as final inventory, not authorized-new stock — the
+  // discontinued). Sold as final inventory — the
   // "Discontinued" badge and PDP notice make that distinction explicit.
   { slug: "precision-medical-easypulse-5", name: "Precision Medical EasyPulse POC 5", brand: "Precision Medical", category: "oxygen-portable", price: 1895, compareAt: 2295, spec: "USA-made · manufacturer-discontinued", faaApproved: true, badge: "Discontinued", rxRequired: true , image: "/products/precision-medical-easypulse-5.png" , specs: [["Weight", "5.5 lbs (with battery)"], ["Dimensions", "9.8\" x 4.3\" x 7.5\""], ["Flow Settings", "1-5 Pulse Dose"], ["Battery Life", "5-10 hours"], ["Noise Level", "40 dBA"], ["Oxygen Purity", "87-96%"], ["Warranty", "3 Years (5 Years Sieve Bed)"]] },
   { slug: "philips-simplygo", name: "Philips Respironics SimplyGo", brand: "Philips Respironics", category: "oxygen-portable", price: null, spec: "10 lbs · continuous 0.5–2 LPM / pulse to 6 · manufacturer-discontinued", faaApproved: true, badge: "Discontinued", rxRequired: true , image: "/products/philips-simplygo.jpg" , specs: [["Weight", "10 lbs"], ["Continuous Flow", "0.5-2 LPM"], ["Pulse Dose", "Settings 1-6"], ["Battery Life", "0.9-3.7 hours (setting-dependent)"], ["Warranty", "2, 3, or 5 Years (buyer's choice)"]] },

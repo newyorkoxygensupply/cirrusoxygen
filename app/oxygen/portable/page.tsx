@@ -7,7 +7,7 @@ import { BatteryCellShowcase } from "@/components/BatteryCellShowcase";
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/portable" },
   title: "FAA-Approved Portable Oxygen Concentrators",
-  description: "Battery-powered concentrators under 5 lbs, every one FAA-approved for in-flight use.",
+  description: "Lightweight portable oxygen concentrators from 2.9 lbs, with up to 16 hours of battery and FAA-approved models. One self-pay price. Ships within 24 hours once verified, delivered next business day.",
 };
 
 export default function Page() {
@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Oxygen"
       title="Portable Oxygen Concentrators"
-      intro="Battery-powered concentrators, FAA-approved for in-flight use, from Inogen, Caire, OxyGo, and Drive DeVilbiss — including refurbished units at a discount."
+      headline="Incredible freedom. From 2.9 pounds."
+      intro="Take your oxygen to the airport, the lake or lunch with friends. Choose from Inogen, Caire, OxyGo and more, with models that run up to 16 hours on battery and refurbished units for less."
       pillar={{ label: "Shop the Inogen lineup", href: "/brands/inogen" }}
       base="/oxygen/portable"
       science={[
@@ -34,7 +35,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 The mechanics, in full, in{" "}
-                <Link href="/journal/pulse-dose-vs-continuous-flow-oxygen" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/pulse-dose-vs-continuous-flow-oxygen" className="text-link underline underline-offset-2 hover:no-underline">
                   pulse dose vs. continuous flow
                 </Link>
                 .
@@ -56,7 +57,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 What actually determines runtime, in{" "}
-                <Link href="/journal/portable-oxygen-concentrator-battery-life" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-oxygen-concentrator-battery-life" className="text-link underline underline-offset-2 hover:no-underline">
                   portable battery life explained
                 </Link>
                 .

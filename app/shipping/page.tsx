@@ -15,35 +15,33 @@ export default function Page() {
         graphic={<DispatchGraphic />}
         eyebrow="Support"
         title="Shipping"
-        intro="Every order ships in unmarked packaging with signature confirmation, and every Rx-gated device is fully charged and setup-tested before it leaves our facility."
+        intro="Every order ships in unmarked packaging with signature confirmation, once your prescription is verified."
       />
 
       <StatRow
         items={[
-          ["48 hr", "Ship after Rx verification"],
-          ["2–5 day", "Continental US transit"],
+          ["24 hr", "To ship, once verified"],
+          ["Next day", "Business-day delivery, continental US"],
           ["100%", "Signature required"],
-          ["50 states", "Continental coverage"],
+          ["50 states", "Nationwide coverage"],
         ]}
       />
 
       <EditorialSection heading="Timeline">
         <p>
-          Orders ship within 48 hours of prescription verification clearing — not 48 hours of order
-          placement. Verification itself is typically finished within two hours during business
+          Everything ships within 24 hours and arrives the next business day in the continental US. If your item needs a prescription, the clock starts once it&rsquo;s verified. Verification itself is typically finished within two hours during business
           hours (see{" "}
-          <a href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <a href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             prescription verification
           </a>
-          ). Continental US delivery then runs 2–5 business days depending on destination.
+          ).
         </p>
       </EditorialSection>
 
       <EditorialSection heading="Packaging & discretion">
         <p>
           All packaging ships unmarked — no manufacturer logos, no medical-supply branding on the
-          exterior box. Devices arrive charged, powered on, and setup-tested at the facility before
-          they leave, so the first thing you do on delivery is use it, not troubleshoot it.
+          exterior box. Need a hand setting up? Your concierge specialist is a call away.
         </p>
       </EditorialSection>
 

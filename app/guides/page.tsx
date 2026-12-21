@@ -14,7 +14,7 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Guides</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Guides</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Buying Guides
           </h1>
@@ -28,14 +28,14 @@ export default function Page() {
       <section className="px-8 py-16">
         <div className="mx-auto grid max-w-[1000px] grid-cols-1 gap-6 sm:grid-cols-2">
           {GUIDES.map((g) => (
-            <Tilt key={g.slug} className="rounded-[3px]">
+            <Tilt key={g.slug} className="rounded-[.4rem]">
               <Link
                 href={`/guides/${g.slug}`}
-                className="group flex h-full cursor-pointer flex-col rounded-[3px] border border-border p-6 transition-colors hover:bg-surface-2"
+                className="group flex h-full cursor-pointer flex-col rounded-[.4rem] border border-border p-6 transition-colors hover:bg-surface-2"
               >
                 <h2 className="text-[16px] font-semibold text-balance">{g.title}</h2>
                 <p className="mt-2 text-[13px] text-muted">{g.dek}</p>
-                <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-accent">
+                <span className="mt-4 flex items-center gap-1.5 text-[12px] font-semibold text-link">
                   Read guide
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="transition-transform group-hover:translate-x-1">
                     <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />

@@ -6,8 +6,8 @@ import { AHITimelineShowcase } from "@/components/AHITimelineShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/cpap" },
-  title: "CPAP Machines — Ships in 48 Hours",
-  description: "Continuous positive airway pressure systems for standard sleep apnea therapy.",
+  title: "CPAP Machines — Ships in 24 Hours",
+  description: "CPAP machines from ResMed, Philips and Fisher & Paykel, including travel models from 0.66 lbs. One self-pay price. Ships within 24 hours once verified, delivered next business day.",
 };
 
 export default function Page() {
@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Sleep"
       title="CPAP Machines"
-      intro="Continuous positive airway pressure systems for standard sleep apnea therapy — including compact travel CPAPs — from ResMed, Philips, and Fisher & Paykel."
+      headline="Remarkably smart. Surprisingly light."
+      intro="Auto-adjusting pressure. Built-in humidifiers. A travel CPAP that weighs just 0.66 pounds. Find the ResMed, Philips or Fisher & Paykel that fits your nights."
       base="/sleep/cpap"
       pillar={{ label: "Shop the ResMed lineup", href: "/brands/resmed" }}
       science={[
@@ -33,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 What the machine is actually reading, in{" "}
-                <Link href="/journal/cpap-pressure-what-auto-titrating-actually-adjusts" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/cpap-pressure-what-auto-titrating-actually-adjusts" className="text-link underline underline-offset-2 hover:no-underline">
                   what auto-titrating pressure actually adjusts
                 </Link>
                 .
@@ -55,7 +56,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How the score is graded mild to severe, in{" "}
-                <Link href="/journal/ahi-number-explained-mild-moderate-severe" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/ahi-number-explained-mild-moderate-severe" className="text-link underline underline-offset-2 hover:no-underline">
                   the AHI number explained
                 </Link>
                 .

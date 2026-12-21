@@ -85,7 +85,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "FAA-Approved (Portable Oxygen)",
     definition: [
       "Documentation from a device manufacturer confirming a specific portable oxygen concentrator model meets DO-160 environmental and safety testing, which airlines accept as clearance for in-flight use.",
-      "Every portable oxygen concentrator we carry ships with this documentation included — see our Journal article on what the label actually certifies for the specifics airlines check at the gate.",
+      "Models with FAA approval on record are marked \"FAA travel-approved\" on their CIRRUS product page. Ask your concierge specialist about any model that isn't marked.",
     ],
     relatedHref: "/journal/faa-approved-oxygen-what-it-actually-means",
     relatedLabel: "FAA-Approved Oxygen: What It Actually Means",

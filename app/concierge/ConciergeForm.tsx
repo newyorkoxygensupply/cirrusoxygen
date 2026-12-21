@@ -8,7 +8,7 @@ export function ConciergeForm() {
 
   if (status === "sent") {
     return (
-      <div className="rounded-[3px] border border-border-strong p-8 text-center">
+      <div className="rounded-[.4rem] border border-border-strong p-8 text-center">
         <p className="text-[14px] font-semibold text-text">Message received.</p>
         <p className="mt-2 text-[13px] text-muted">
           A specialist will follow up within one business day.
@@ -62,7 +62,7 @@ export function ConciergeForm() {
             id="c-name"
             name="name"
             required
-            className="rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
+            className="rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
           />
         </div>
         <div className="flex flex-col gap-1.5">
@@ -74,7 +74,7 @@ export function ConciergeForm() {
             name="email"
             type="email"
             required
-            className="rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
+            className="rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
           />
         </div>
       </div>
@@ -85,7 +85,7 @@ export function ConciergeForm() {
         <select
           id="c-topic"
           name="topic"
-          className="rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
+          className="rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
         >
           <option>Order status</option>
           <option>Prescription verification</option>
@@ -103,7 +103,7 @@ export function ConciergeForm() {
           name="message"
           rows={5}
           required
-          className="rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
+          className="rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
         />
       </div>
       {/* Honeypot: hidden from real users, only bots fill it in. */}
@@ -119,7 +119,7 @@ export function ConciergeForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-2 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+        className="mt-2 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {status === "sending" ? "Sending…" : "Send to Concierge"}
       </button>

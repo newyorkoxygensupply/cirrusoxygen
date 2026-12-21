@@ -55,7 +55,7 @@ function Molecule({ paused }: { paused: boolean }) {
         </mesh>
         <mesh position={bond.position} quaternion={bond.quaternion} castShadow>
           <cylinderGeometry args={[0.13, 0.13, bond.length, 32]} />
-          <meshStandardMaterial color="#d4a256" metalness={1} roughness={0.12} emissive="#a35a26" emissiveIntensity={0.15} />
+          <meshStandardMaterial color="#ff9f0a" metalness={1} roughness={0.12} emissive="#ff6a00" emissiveIntensity={0.15} />
         </mesh>
       </Float>
     </group>
@@ -70,16 +70,16 @@ export default function OxygenMolecule3D({ paused = false }: { paused?: boolean 
       gl={{ antialias: true, alpha: true }}
     >
       <ambientLight intensity={0.35} />
-      <directionalLight position={[3, 3, 4]} intensity={1.6} color="#fff3e2" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#5cae8c" />
-      <directionalLight position={[0, -2, -3]} intensity={0.5} color="#e08a4d" />
+      <directionalLight position={[3, 3, 4]} intensity={1.6} color="#ffffff" castShadow />
+      <directionalLight position={[-4, 1, -2]} intensity={0.7} color="#2997ff" />
+      <directionalLight position={[0, -2, -3]} intensity={0.5} color="#ff9f0a" />
       {/* Procedural studio softbox rig — built from local Lightformer
           primitives rather than a fetched HDRI, so the CSP's connect-src
           'self' never has to be loosened for a decorative reflection map. */}
       <Environment resolution={256}>
-        <Lightformer form="rect" intensity={2.2} color="#fff3e2" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1.1} color="#5cae8c" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.4} color="#e08a4d" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={2.2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
+        <Lightformer form="rect" intensity={1.1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.4} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Molecule paused={paused} />
     </Canvas>

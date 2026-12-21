@@ -18,7 +18,7 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Reading</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Reading</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Journal
           </h1>
@@ -33,7 +33,7 @@ export default function Page() {
             <a
               key={c}
               href={`#${c.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-              className="cursor-pointer rounded-full border border-border-strong px-3.5 py-1.5 text-[12px] font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+              className="cursor-pointer rounded-full border border-border-strong px-3.5 py-1.5 text-[12px] font-medium text-muted transition-colors hover:border-accent hover:text-link"
             >
               {c}
             </a>
@@ -54,7 +54,7 @@ export default function Page() {
               </h2>
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {articles.map((a) => (
-                  <Tilt key={a.slug} className="overflow-hidden rounded-[3px]">
+                  <Tilt key={a.slug} className="overflow-hidden rounded-[.4rem]">
                     <Link
                       href={`/journal/${a.slug}`}
                       className="group flex h-full cursor-pointer flex-col border border-border transition-colors hover:bg-surface-2"

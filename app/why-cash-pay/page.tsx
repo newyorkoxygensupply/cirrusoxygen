@@ -16,13 +16,13 @@ export default function Page() {
         graphic={<DirectPriceGraphic />}
         eyebrow="Company"
         title="We don't bill insurance. On purpose."
-        intro="This isn't a limitation we're working around — it's the design. Cutting the claims process out entirely is what makes a 48-hour ship time and a single fixed price possible."
+        intro="This isn't a limitation we're working around — it's the design. Cutting the claims process out entirely is what makes shipping within 24 hours and a single fixed price possible."
       />
 
       <StatRow
         items={[
           ["0", "Claims filed, ever"],
-          ["48 hr", "Order to ship"],
+          ["24 hr", "To ship, once verified"],
           ["1", "Price shown, price paid"],
           ["100%", "Self-pay, no exceptions"],
         ]}
@@ -46,7 +46,7 @@ export default function Page() {
       <EditorialSection heading="What you get in exchange">
         <ul className="flex flex-col gap-3">
           {[
-            ["Speed", "Orders ship in 48 hours once prescription verification clears — no authorization queue to wait behind."],
+            ["Speed", "Orders ship within 24 hours once prescription verification clears and arrive the next business day — no authorization queue to wait behind."],
             ["Privacy", "No claim is filed, which means no record with your insurance carrier of what you purchased or why."],
             ["Price clarity", "The number on the product page is the number at checkout. No adjudication, no balance bill weeks later."],
             ["Model access", "We aren't limited to whatever a payer's formulary covers — you get the model that fits, not the one that's reimbursable."],
@@ -60,14 +60,14 @@ export default function Page() {
       </EditorialSection>
 
       <EditorialSection heading="The policy, stated plainly">
-        <div className="rounded-[3px] border border-border-strong p-5 text-[14px]">
+        <div className="rounded-[.4rem] border border-border-strong p-5 text-[14px]">
           <p className="font-medium text-text">
             Currently we don&rsquo;t accept Insurance, Medicaid, or Medicare. All orders are
             self-pay.
           </p>
           <p className="mt-2">
             This is stated here, at checkout, and in our{" "}
-            <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
               prescription verification
             </Link>{" "}
             flow — no exceptions, no fine print. A valid prescription is still required by federal

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/fisher-paykel" },
   title: "Fisher & Paykel CPAP & Masks",
   description:
-    "The Fisher & Paykel lineup CIRRUS carries: SleepStyle Auto CPAP, the Vitera full face mask, and the Brevida nasal pillow mask, plus SleepStyle rentals. Cash-pay, ships in 48 hours.",
+    "The Fisher & Paykel lineup CIRRUS carries: SleepStyle Auto CPAP, the Vitera full face mask, and the Brevida nasal pillow mask, plus SleepStyle rentals. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Fisher & Paykel equipment nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification where one is required. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification where one is required, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Fisher & Paykel"
       slug="fisher-paykel"
       heading="Fisher & Paykel CPAP & Masks"
-      intro="Fisher & Paykel's SleepStyle Auto CPAP — one of the quietest machines CIRRUS carries — plus the Vitera full-face and Brevida nasal pillow masks, with SleepStyle available to rent or buy. Cash-pay, shipped nationwide in 48 hours."
+      intro="Fisher & Paykel's SleepStyle Auto CPAP — one of the quietest machines CIRRUS carries — plus the Vitera full-face and Brevida nasal pillow masks, with SleepStyle available to rent or buy. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["sleep-cpap", "sleep-mask", "cpap-rental"]}
       faqs={FAQS}
     />

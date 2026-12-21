@@ -7,7 +7,7 @@ export default function Error({ reset }: { error: Error & { digest?: string }; r
   return (
     <div className="mx-auto flex max-w-[560px] flex-col items-center px-8 py-32 text-center">
       <ScatteredWisps />
-      <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Something went wrong</p>
+      <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Something went wrong</p>
       <h1 className="font-display mt-4 text-[clamp(26px,4vw,38px)] font-semibold">
         This page hit a snag.
       </h1>
@@ -18,13 +18,13 @@ export default function Error({ reset }: { error: Error & { digest?: string }; r
         <button
           type="button"
           onClick={reset}
-          className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+          className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
         >
           Try again
         </button>
         <Link
           href="/"
-          className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold"
+          className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
         >
           Go home
         </Link>

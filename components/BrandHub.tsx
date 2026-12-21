@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PRODUCTS, CATEGORY_META, formatPrice, productAltText, productHref, type Category } from "@/lib/products";
+import { pitchFor } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { faqJsonLd, itemListJsonLd } from "@/lib/schema";
@@ -66,7 +67,7 @@ export function BrandHub({
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[760px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Brand</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Brand</p>
           <h1 className="font-display mt-4 text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">
             {heading}
           </h1>
@@ -81,7 +82,7 @@ export function BrandHub({
               <h2 className="font-display text-[22px] font-semibold">
                 {brand} {group.label}
               </h2>
-              <Link href={group.base} className="font-mono text-[11px] tracking-[0.06em] text-accent uppercase hover:underline">
+              <Link href={group.base} className="font-mono text-[11px] tracking-[0.06em] text-muted uppercase hover:underline">
                 See all {group.label.toLowerCase()} →
               </Link>
             </div>
@@ -90,7 +91,7 @@ export function BrandHub({
                 <Link
                   key={p.slug}
                   href={productHref(p)}
-                  className="group relative block rounded-[2px] border border-border p-4 transition-colors hover:border-accent"
+                  className="group relative block rounded-[.4rem] border border-border p-4 transition-colors hover:border-accent"
                 >
                   {p.badge && (
                     <span
@@ -106,6 +107,7 @@ export function BrandHub({
                   <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="h-36 w-full" />
                   <p className="font-mono mt-4 text-[10px] tracking-[0.06em] text-muted-2 uppercase">{brand}</p>
                   <h3 className="mt-1 text-[14px] font-semibold">{p.name}</h3>
+                  <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                   {p.spec && <p className="mt-1 text-[12px] text-muted">{p.spec}</p>}
                   <p className="mt-2 text-[13px] font-medium tabular-nums">
                     {p.price === null ? (
@@ -146,7 +148,7 @@ export function BrandHub({
               <Link
                 key={b.slug}
                 href={`/brands/${b.slug}`}
-                className="text-[13px] text-accent underline underline-offset-2 hover:no-underline"
+                className="text-[13px] text-link underline underline-offset-2 hover:no-underline"
               >
                 {b.name}
               </Link>
@@ -159,11 +161,11 @@ export function BrandHub({
         <div className="mx-auto max-w-[720px] text-center">
           <p className="text-[14px] text-muted">
             Shipping to your area? See{" "}
-            <Link href="/areas-served" className="text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/areas-served" className="text-link underline underline-offset-2 hover:no-underline">
               nationwide shipping coverage
             </Link>{" "}
             or start with{" "}
-            <Link href="/prescription" className="text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/prescription" className="text-link underline underline-offset-2 hover:no-underline">
               prescription verification
             </Link>
             .

@@ -15,7 +15,7 @@
 
 function DiagramFrame({ children, caption }: { children: React.ReactNode; caption: string }) {
   return (
-    <div className="overflow-hidden rounded-[3px] border border-border bg-surface">
+    <div className="overflow-hidden rounded-[.4rem] border border-border bg-surface">
       <div className="flex items-center justify-center p-8">{children}</div>
       <p className="border-t border-border px-5 py-3 text-center font-mono text-[11px] text-muted-2">
         {caption}

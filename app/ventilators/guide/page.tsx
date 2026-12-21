@@ -80,10 +80,10 @@ export default function Page() {
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="text-center lg:text-left">
-            <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">
+            <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">
               For Clinical &amp; Institutional Buyers
             </p>
-            <VitalsWaveform className="mx-auto mt-3 max-w-[220px] text-accent opacity-70 lg:mx-0" height={28} />
+            <VitalsWaveform className="mx-auto mt-3 max-w-[220px] text-link opacity-70 lg:mx-0" height={28} />
             <h1 className="font-display mt-4 text-[clamp(30px,4.6vw,52px)] leading-[1.06] font-semibold text-balance">
               The ventilator procurement guide — segments, provenance, and total cost.
             </h1>
@@ -96,13 +96,13 @@ export default function Page() {
             <div className="mt-8 flex flex-wrap justify-center gap-3.5 lg:justify-start">
               <Link
                 href="#chapters"
-                className="inline-flex cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
               >
                 Start reading
               </Link>
               <Link
                 href="/ventilators"
-                className="inline-flex cursor-pointer items-center rounded-[3px] border border-border-strong px-7 py-3.5 text-[13px] font-semibold transition-colors hover:border-text"
+                className="inline-flex cursor-pointer items-center rounded-[.4rem] border border-border-strong px-7 py-3.5 text-[13px] font-semibold transition-colors hover:border-text"
               >
                 View Ventilators
               </Link>
@@ -128,7 +128,7 @@ export default function Page() {
                   <p className="mt-1 text-[14px] text-muted">{g.groupDesc}</p>
                 </div>
               </div>
-              <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {g.articles.map((a, i) => (
                   <div
                     key={a.slug}
@@ -141,14 +141,14 @@ export default function Page() {
                         className="group flex h-full cursor-pointer flex-col justify-between gap-6 bg-surface p-6 transition-colors hover:bg-surface-2"
                       >
                         <div>
-                          <h3 className="text-[15px] leading-snug font-semibold transition-colors group-hover:text-accent">
+                          <h3 className="text-[15px] leading-snug font-semibold transition-colors group-hover:text-link">
                             {a.title}
                           </h3>
                           <p className="mt-2 text-[13px] leading-relaxed text-muted">{a.dek}</p>
                         </div>
                         <span className="flex items-center gap-1.5 font-mono text-[11px] text-muted-2 uppercase">
                           {a.readTime} read
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-accent transition-transform group-hover:translate-x-1">
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="text-link transition-transform group-hover:translate-x-1">
                             <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
                           </svg>
                         </span>
@@ -174,17 +174,17 @@ export default function Page() {
       <section className="border-t border-border bg-surface-2 px-8 py-16">
         <div className="mx-auto max-w-[1240px]">
           <div data-reveal className="mb-8 max-w-[52ch]">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">
               When you&rsquo;re ready
             </p>
             <h2 className="font-display mt-2 text-[clamp(20px,2.6vw,28px)] font-semibold">
               Quotes, service terms, and consumables — one conversation
             </h2>
           </div>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+          <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {[
               { label: "All Ventilators", href: "/ventilators", desc: "21 units across ICU, transport, MRI, and neonatal — Hamilton, Dräger, Getinge, Mindray, Zoll." },
-              { label: "The Standard", href: "/the-standard", desc: "Our sourcing policy: authorized channels only, at every price point." },
+              { label: "The Standard", href: "/the-standard", desc: "Published specs, clear prices and one specialist for your order." },
               { label: "Institutional Concierge", href: "/concierge", desc: "Fleet quotes, service arrangements, and consumables planning, brand by brand." },
             ].map((s) => (
               <Tilt key={s.href}>
@@ -192,7 +192,7 @@ export default function Page() {
                   href={s.href}
                   className="group flex h-full cursor-pointer flex-col bg-surface p-7 transition-colors hover:bg-surface-2"
                 >
-                  <h3 className="text-[15px] font-semibold transition-colors group-hover:text-accent">{s.label}</h3>
+                  <h3 className="text-[15px] font-semibold transition-colors group-hover:text-link">{s.label}</h3>
                   <p className="mt-2 text-[13px] text-muted">{s.desc}</p>
                 </Link>
               </Tilt>

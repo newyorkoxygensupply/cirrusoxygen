@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Oxygen"
       title="Oxygen Tanks & Cylinders"
-      intro="Medical-grade oxygen tanks and cylinders in all sizes — from portable M4/M6 to large H-tanks — with regulators and accessories, for backup or supplemental supply."
+      headline="No outlet. No problem."
+      intro="Backup and supplemental oxygen in every size, from an ultra-compact M4 to a 6,910-liter H tank. Add the regulator, cart or bag that makes it effortless."
       base="/oxygen/tanks"
       science={[
         {
@@ -33,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How tanks compare to concentrators day-to-day, in{" "}
-                <Link href="/journal/portable-concentrators-vs-oxygen-tanks" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-concentrators-vs-oxygen-tanks" className="text-link underline underline-offset-2 hover:no-underline">
                   portable concentrators vs. oxygen tanks
                 </Link>
                 .

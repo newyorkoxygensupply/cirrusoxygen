@@ -85,10 +85,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbsLd) }} />
       <div className="mx-auto max-w-[680px]">
-        <Link href="/glossary" className="cursor-pointer text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+        <Link href="/glossary" className="cursor-pointer text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline">
           ← Glossary
         </Link>
-        <p className="mt-6 font-mono text-[11px] tracking-[0.1em] text-accent uppercase">Definition</p>
+        <p className="mt-6 font-mono text-[11px] tracking-[0.1em] text-muted uppercase">Definition</p>
         <h1 className="font-display mt-3 text-[clamp(24px,3.4vw,34px)] font-semibold text-balance">
           {g.term}
         </h1>
@@ -100,7 +100,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         {g.relatedHref && (
           <Link
             href={g.relatedHref}
-            className="mt-8 inline-block cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+            className="mt-8 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline"
           >
             {g.relatedLabel} →
           </Link>

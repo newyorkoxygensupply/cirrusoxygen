@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/invacare" },
   title: "Invacare Stationary Oxygen Concentrators",
   description:
-    "The Invacare lineup CIRRUS carries: Platinum 10 and Perfecto2 V stationary oxygen concentrators, new and refurbished. Cash-pay, ships in 48 hours.",
+    "The Invacare lineup CIRRUS carries: Platinum 10 and Perfecto2 V stationary oxygen concentrators, new and refurbished. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Invacare concentrators nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Invacare"
       slug="invacare"
       heading="Invacare Oxygen Concentrators"
-      intro="Invacare's stationary concentrator line — the higher-output Platinum 10 and the quieter Perfecto2 V — covers home continuous-flow prescriptions from 0.5 up to 10 LPM, new and refurbished. Cash-pay, shipped nationwide in 48 hours."
+      intro="Invacare's stationary concentrator line — the higher-output Platinum 10 and the quieter Perfecto2 V — covers home continuous-flow prescriptions from 0.5 up to 10 LPM, new and refurbished. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["oxygen-stationary"]}
       faqs={FAQS}
     />

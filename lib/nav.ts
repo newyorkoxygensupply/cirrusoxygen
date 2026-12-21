@@ -1,10 +1,5 @@
 /** Shared navigation + sitemap data — single source of truth for header, footer, and the IA. */
 
-/** NYOS's free respiratory equipment recycling program — ?ref tags the
- *  visit so the recycling site can show Cirrus-specific messaging. */
-export const RECYCLE_PROGRAM_URL =
-  (process.env.NEXT_PUBLIC_RECYCLE_URL ?? "https://nyos-recycle.vercel.app") + "?ref=cirrus";
-
 export const PRIMARY_NAV = [
   { label: "Oxygen", href: "/oxygen" },
   { label: "Sleep", href: "/sleep" },
@@ -13,7 +8,7 @@ export const PRIMARY_NAV = [
   { label: "Nebulizers & Oximeters", href: "/respiratory-accessories" },
   { label: "The Standard", href: "/the-standard" },
   { label: "Journal", href: "/journal" },
-  { label: "Recycle", href: RECYCLE_PROGRAM_URL },
+  { label: "Recycle", href: "/recycle" },
   { label: "Concierge", href: "/concierge" },
 ] as const;
 
@@ -24,8 +19,8 @@ export const NAV_DROPDOWNS: Record<
   { label: string; href: string; desc: string }[]
 > = {
   "/oxygen": [
-    { label: "Portable Concentrators", href: "/oxygen/portable", desc: "Battery-powered, FAA-approved" },
-    { label: "Stationary Concentrators", href: "/oxygen/stationary", desc: "Continuous-flow home units" },
+    { label: "Portable Concentrators", href: "/oxygen/portable", desc: "From 2.9 lbs, up to 16 hours" },
+    { label: "Stationary Concentrators", href: "/oxygen/stationary", desc: "Continuous flow, up to 10 LPM" },
     { label: "Tanks & Cylinders", href: "/oxygen/tanks", desc: "Backup and supplemental supply" },
     { label: "Oxygen Accessories", href: "/oxygen/accessories", desc: "Batteries and carrying cases" },
     { label: "The Complete Guide", href: "/oxygen/guide", desc: "12 chapters, from PSA to Medicare" },
@@ -75,7 +70,7 @@ export const FOOTER_NAV = {
     { label: "Areas Served", href: "/areas-served" },
     { label: "Returns", href: "/returns" },
     { label: "Other Equipment", href: "/equipment" },
-    { label: "Recycle Your Equipment", href: RECYCLE_PROGRAM_URL },
+    { label: "Recycle Your Equipment", href: "/recycle" },
   ],
   Legal: [
     { label: "Privacy Policy", href: "/privacy" },

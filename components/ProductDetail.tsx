@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { PRODUCTS, compatibleAccessories, formatPrice, productAltText, productHref, productSection, type Product } from "@/lib/products";
+import { highlightsFor, pitchFor } from "@/lib/pitch";
 import { productGraphJsonLd } from "@/lib/schema";
 import { useCart } from "@/lib/cart-context";
 import { ProductThumb } from "@/components/ProductThumb";
@@ -25,17 +26,22 @@ function faqForProduct(p: Product): [string, string][] {
         ]
   );
 
-  if (p.category.startsWith("oxygen")) {
+  if (["oxygen-portable", "oxygen-stationary", "oxygen-rental"].includes(p.category)) {
     faqs.push(
       p.faaApproved
         ? [
             `Is the ${p.name} approved for air travel?`,
             `Yes, the ${p.name} is FAA-approved for in-flight use — bring your approval documentation from your concierge specialist when you fly.`,
           ]
-        : [
-            `Can I bring the ${p.name} on a flight?`,
-            `No — this is a stationary, continuous-flow unit built for home use, not FAA-approved for air travel. See our portable lineup for travel-approved options.`,
-          ]
+        : p.category === "oxygen-portable"
+          ? [
+              `Can I bring the ${p.name} on a flight?`,
+              `We haven't confirmed FAA approval for this model. Ask your concierge specialist before you book, or choose one of our portables marked FAA travel-approved.`,
+            ]
+          : [
+              `Can I bring the ${p.name} on a flight?`,
+              `No — this is a stationary, continuous-flow unit built for home use, not FAA-approved for air travel. See our portable lineup for travel-approved options.`,
+            ]
     );
   }
 
@@ -47,7 +53,7 @@ function faqForProduct(p: Product): [string, string][] {
   } else if (p.badge === "Discontinued") {
     faqs.push([
       `Is the ${p.name} still in production?`,
-      `No — this model is manufacturer-discontinued. What's listed is final inventory, not authorized-new stock, and manufacturer warranty support may be shorter or unavailable. Ask your concierge specialist for this unit's exact terms.`,
+      `No — this model is manufacturer-discontinued. What's listed is final inventory, and manufacturer warranty support may be shorter or unavailable. Ask your concierge specialist for this unit's exact terms.`,
     ]);
   }
 
@@ -63,7 +69,9 @@ function faqForProduct(p: Product): [string, string][] {
 
   faqs.push([
     `How fast will the ${p.name} ship?`,
-    `Standard continental delivery is 48 hours from the time prescription verification clears.`,
+    p.rxRequired
+      ? `It ships within 24 hours of your prescription being verified, and arrives the next business day in the continental US.`
+      : `It ships within 24 hours, and arrives the next business day in the continental US.`,
   ]);
 
   return faqs;
@@ -85,6 +93,8 @@ export function ProductDetail({ product }: { product: Product }) {
   const faqs = faqForProduct(product);
   const graphLd = productGraphJsonLd(product, faqs, crumbs);
   const accessories = compatibleAccessories(product);
+  const pitch = pitchFor(product);
+  const highlights = highlightsFor(product);
 
   function handleAdd() {
     if (callForPricing || product.price === null) return;
@@ -140,7 +150,7 @@ export function ProductDetail({ product }: { product: Product }) {
 
         <div className="flex flex-col justify-center p-10 md:p-14">
           <div className="flex flex-wrap items-center gap-2">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{product.brand}</p>
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{product.brand}</p>
             {product.badge && (
               <span
                 className={`rounded-full border px-2.5 py-0.5 font-mono text-[10px] tracking-[0.06em] uppercase ${
@@ -156,7 +166,15 @@ export function ProductDetail({ product }: { product: Product }) {
           <h1 className="font-display mt-3 text-[clamp(26px,3.4vw,40px)] font-semibold text-balance">
             {product.name}
           </h1>
-          {product.spec && <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{product.spec}</p>}
+          {pitch && (
+            <>
+              <p className="mt-4 max-w-[24ch] text-[clamp(20px,2.2vw,27px)] leading-tight font-semibold tracking-[-0.02em] text-balance">
+                {pitch.headline}
+              </p>
+              <p className="mt-3 max-w-[42ch] text-[16px] leading-relaxed text-muted">{pitch.line}</p>
+            </>
+          )}
+          {!pitch && product.spec && <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{product.spec}</p>}
 
           <div className="mt-6 flex items-baseline gap-3 font-mono text-[26px] tabular-nums">
             <span className={product.compareAt ? "text-accent-warm" : ""}>
@@ -167,6 +185,8 @@ export function ProductDetail({ product }: { product: Product }) {
             )}
           </div>
 
+          {pitch?.offer && <p className="mt-1.5 text-[14px] font-semibold text-accent-warm">{pitch.offer}</p>}
+
           {!callForPricing && (
             <p className="mt-2 text-[12px] text-muted-2">
               Monthly payment options available through{' '}
@@ -174,7 +194,7 @@ export function ProductDetail({ product }: { product: Product }) {
                 href="https://www.affirm.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-accent underline underline-offset-2"
+                className="font-medium text-link underline underline-offset-2"
               >
                 Affirm
               </a>{' '}
@@ -185,17 +205,17 @@ export function ProductDetail({ product }: { product: Product }) {
           {callForPricing ? (
             <Link
               href="/concierge"
-              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
-              Talk to Concierge
+              Get your price
             </Link>
           ) : (
             <button
               type="button"
               onClick={handleAdd}
-              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
-              {added ? "Added to cart" : "Add to Cart"}
+              {added ? "It’s in your cart" : "Add to Cart"}
               {added && (
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
                   <path d="M20 6 9 17l-5-5" strokeLinecap="round" strokeLinejoin="round" />
@@ -207,7 +227,7 @@ export function ProductDetail({ product }: { product: Product }) {
           {(product.category === "oxygen-rental" || product.category === "cpap-rental") && (
             <Link
               href={`/rentals?device=${product.slug.replace(/-(weekly|monthly)-rental$/, "")}#book`}
-              className="mt-4 inline-flex w-fit cursor-pointer items-center gap-1.5 text-[12px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+              className="mt-4 inline-flex w-fit cursor-pointer items-center gap-1.5 text-[12px] font-semibold text-link underline underline-offset-2 hover:no-underline"
             >
               Get an instant quote for your dates
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
@@ -218,12 +238,12 @@ export function ProductDetail({ product }: { product: Product }) {
 
           {product.rxRequired ? (
             <div className="mt-5 flex items-start gap-2 text-[12px] text-muted">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-accent">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-link">
                 <path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               <span>
                 Prescription required by law for this device class. Verify at checkout &mdash;{" "}
-                <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                   see how it works
                 </Link>
                 .
@@ -237,13 +257,13 @@ export function ProductDetail({ product }: { product: Product }) {
           )}
 
           {product.badge === "Discontinued" && (
-            <div className="mt-5 flex items-start gap-2 rounded-[3px] border border-border-strong p-3.5 text-[12px] text-muted">
+            <div className="mt-5 flex items-start gap-2 rounded-[.4rem] border border-border-strong p-3.5 text-[12px] text-muted">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-muted-2">
                 <path d="M12 9v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               <span>
                 <strong className="text-text">Manufacturer-discontinued.</strong> This model is no
-                longer produced — what you see is final inventory, not authorized-new stock.
+                longer produced — what you see is final inventory.
                 Manufacturer warranty support may be shorter or unavailable; ask your concierge
                 specialist for this unit&rsquo;s exact warranty terms before ordering.
               </span>
@@ -251,7 +271,8 @@ export function ProductDetail({ product }: { product: Product }) {
           )}
 
           <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-6 font-mono text-[11px] text-muted-2 uppercase">
-            <span>48-hr shipping</span>
+            <span>Ships in 24 hours</span>
+            <span>Next-business-day delivery</span>
             <span>3-yr concierge line</span>
             <span>Unmarked packaging</span>
             <span>HSA/FSA eligible</span>
@@ -261,6 +282,19 @@ export function ProductDetail({ product }: { product: Product }) {
           </p>
         </div>
       </section>
+
+      {highlights.length > 1 && (
+        <section className="border-b border-border px-8 py-16" aria-label="Highlights">
+          <dl className="mx-auto flex max-w-[1080px] flex-wrap justify-center gap-x-16 gap-y-10 text-center">
+            {highlights.map((h) => (
+              <div key={h.label} className="flex flex-col-reverse">
+                <dt className="mt-1.5 text-[13px] text-muted">{h.label}</dt>
+                <dd className="text-[clamp(26px,3.4vw,42px)] leading-none font-bold tracking-[-0.04em]">{h.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       {product.specs && product.specs.length > 0 ? (
         <section className="border-b border-border px-8 py-16">
@@ -279,7 +313,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <p className="mt-6 text-[12px] text-muted-2">
               Confirm exact configuration with your concierge specialist during prescription
               verification —{" "}
-              <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+              <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 ask a question about this device
               </Link>
               .
@@ -293,7 +327,7 @@ export function ProductDetail({ product }: { product: Product }) {
             specialist during prescription verification, so what you see reflects your exact unit
             configuration &mdash; not a generic sheet.
           </p>
-          <Link href="/concierge" className="mt-4 inline-block cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/concierge" className="mt-4 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
             Ask Concierge a question about this device →
           </Link>
         </section>
@@ -319,9 +353,9 @@ export function ProductDetail({ product }: { product: Product }) {
         <section className="border-b border-border px-8 py-16">
           <div className="mx-auto max-w-[1240px]">
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-              Frequently Bought With
+              Make it even better
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {accessories.map((p) => (
                 <Tilt key={p.slug}>
                   <Link
@@ -330,6 +364,7 @@ export function ProductDetail({ product }: { product: Product }) {
                   >
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <h3 className="text-[15px] font-semibold">{p.name}</h3>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (
@@ -353,9 +388,9 @@ export function ProductDetail({ product }: { product: Product }) {
         <section className="px-8 py-16">
           <div className="mx-auto max-w-[1240px]">
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-              Also in this line
+              Compare with these
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {related.map((p) => (
                 <Tilt key={p.slug}>
                   <Link
@@ -364,6 +399,7 @@ export function ProductDetail({ product }: { product: Product }) {
                   >
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <h3 className="text-[15px] font-semibold">{p.name}</h3>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (

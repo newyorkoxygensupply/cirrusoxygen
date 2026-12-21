@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
+import { deliveryPromise, CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
 import { PRODUCTS, formatPrice, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd, howToJsonLd } from "@/lib/schema";
@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!city) return {};
   return {
     title: `Oxygen & CPAP Shipping to ${city.city}, ${stateAbbr(city.state)}`,
-    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state} in 48 hours — cash-pay, no insurance, no local office required.`,
+    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${deliveryPromise(city.state).toLowerCase()} Cash-pay, no insurance, no local office required.`,
     alternates: { canonical: `/areas-served/${city.slug}` },
   };
 }
@@ -49,14 +49,14 @@ const CATEGORY_BLOCKS = [
     title: "Portable & Stationary Oxygen",
     href: "/oxygen",
     copy: (c: City) =>
-      `FAA-approved portable concentrators and high-flow stationary units, verified for prescription and shipped directly to ${c.city} addresses.`,
+      `Portable concentrators, including FAA-approved models, and high-flow stationary units, verified for prescription and shipped directly to ${c.city} addresses.`,
   },
   {
     key: "sleep",
     title: "CPAP & BiPAP Therapy",
     href: "/sleep",
     copy: (c: City) =>
-      `Auto-adjusting CPAP, BiPAP/APAP, and full mask fittings — the same authorized-channel units, shipped to ${c.city} with concierge setup support.`,
+      `Auto-adjusting CPAP, BiPAP/APAP, and full mask fittings — shipped to ${c.city} with concierge setup support.`,
   },
   {
     key: "ventilators",
@@ -84,9 +84,9 @@ const CATEGORY_MODULES = [
     href: "/oxygen",
     linkLabel: "Shop Oxygen Concentrators",
     body: (c: City) =>
-      `Patients in ${c.city} order oxygen from CIRRUS for the same reason patients everywhere do: authorized-channel inventory, real prescription verification, and a concierge line that doesn't disappear after checkout. Portable units ship for travel and daily mobility; stationary units ship for overnight and high-flow needs.`,
+      `Patients in ${c.city} order oxygen from CIRRUS for the same reason patients everywhere do: one clear price, real prescription verification, and a concierge line that doesn't disappear after checkout. Portable units ship for travel and daily mobility; stationary units ship for overnight and high-flow needs.`,
     points: [
-      "FAA-approved portable concentrators, cleared for air travel",
+      "Portable concentrators, including FAA-approved models for air travel",
       "High-flow stationary units for continuous overnight use",
       "Battery, cannula, and filter accessories shipped alongside the unit",
       "Prescription verified once — reorders don't repeat the process",
@@ -117,7 +117,7 @@ const CATEGORY_MODULES = [
       "For clinicians and home-care patients who need equipment outside a hospital procurement network, CIRRUS carries invasive and non-invasive ventilators from the industry's leading manufacturers — the same units used in ICUs and long-term care, available direct.",
     points: [
       "Invasive and non-invasive ventilator models",
-      "Manufacturer-authorized inventory, not gray-market imports",
+      "Models from Hamilton Medical, Dräger, Getinge, Mindray and Zoll",
       "Clinical specification sheets available before you order",
       "Concierge support for institutional and home-care setup questions",
     ],
@@ -129,7 +129,7 @@ const CATEGORY_MODULES = [
     href: "/respiratory-accessories",
     linkLabel: "Shop Accessories",
     body: (c: City) =>
-      `The parts that run out between deliveries — nebulizer sets, pulse oximeters, batteries, mask cushions — ship to ${c.city} on the same 48-hour timeline as a full device order, so a worn part doesn't become a delay in therapy.`,
+      `The parts that run out between deliveries — nebulizer sets, pulse oximeters, batteries, mask cushions — ship to ${c.city} on the same fast timeline as a full device order, so a worn part doesn't become a delay in therapy.`,
     points: [
       "Nebulizers and pulse oximeters",
       "Replacement batteries and carrying cases",
@@ -152,7 +152,7 @@ const HOW_IT_WORKS = [
   },
   {
     step: "03",
-    title: "Shipped in 48 hours",
+    title: "Shipped within 24 hours",
     body: "Once verification clears, your order ships by carrier in unmarked packaging — no local warehouse needed.",
   },
   {
@@ -166,11 +166,11 @@ function faqFor(city: City): [string, string][] {
   return [
     [
       `Does CIRRUS have a physical location in ${city.city}?`,
-      `No. CIRRUS ships nationwide from authorized-channel inventory rather than operating local branches. What reaches ${city.city} is the same equipment, prescription verification, and concierge support every order gets — delivered by carrier instead of a storefront.`,
+      `No. CIRRUS ships nationwide rather than operating local branches. What reaches ${city.city} is the same equipment, prescription verification, and concierge support every order gets — delivered by carrier instead of a storefront.`,
     ],
     [
       `How fast does an order ship to ${city.city}?`,
-      `Standard continental delivery is 48 hours from the time prescription verification clears, using the same carrier network that serves the rest of ${city.state}.`,
+      `Orders ship within 24 hours of prescription verification. ${deliveryPromise(city.state)}`,
     ],
     [
       `Do I need a prescription to order oxygen or CPAP equipment?`,
@@ -229,7 +229,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">
             {city.state} &middot; Pop. {city.population.toLocaleString()}
           </p>
           <h1 className="font-display mt-4 text-[clamp(26px,4vw,40px)] font-semibold text-balance">
@@ -237,20 +237,19 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </h1>
           <p className="mx-auto mt-5 max-w-[58ch] text-[15px] leading-relaxed text-muted">
             CIRRUS doesn&rsquo;t have a local office in {city.city} — nobody does this well by
-            having a storefront on every block. What reaches {city.city} in 48 hours is the same
-            authorized-channel inventory, the same prescription verification, and the same
+            having a storefront on every block. What reaches {city.city} is the same equipment, the same prescription verification, and the same
             concierge line every other order gets, shipped by carrier rather than a local branch.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/oxygen"
-              className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
               Shop Oxygen
             </Link>
             <Link
               href="/concierge"
-              className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold transition-colors hover:bg-surface-2"
+              className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold transition-colors hover:bg-surface-2"
             >
               Talk to Concierge
             </Link>
@@ -269,7 +268,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           >
             <h2 className="text-[14px] font-semibold">{block.title}</h2>
             <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{block.copy(city)}</p>
-            <span className="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-accent">Browse →</span>
+            <span className="mt-4 flex items-center gap-1.5 text-[11px] font-semibold text-link">Browse →</span>
           </Link>
         ))}
       </section>
@@ -281,12 +280,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         >
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 items-start gap-10 md:grid-cols-[1.1fr_1fr]">
             <div>
-              <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{mod.eyebrow}</p>
+              <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{mod.eyebrow}</p>
               <h2 className="font-display mt-2 text-[22px] font-semibold text-balance">{mod.title(city)}</h2>
               <p className="mt-4 max-w-[52ch] text-[14px] leading-relaxed text-muted">{mod.body(city)}</p>
               <Link
                 href={mod.href}
-                className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+                className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline"
               >
                 {mod.linkLabel} →
               </Link>
@@ -294,7 +293,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <ul className="grid grid-cols-1 gap-3 border-t border-border pt-6 md:border-t-0 md:border-l md:border-border md:pt-0 md:pl-8">
               {mod.points.map((point) => (
                 <li key={point} className="flex items-start gap-2.5 text-[13px] text-muted">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="mt-0.5 shrink-0 text-accent">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="mt-0.5 shrink-0 text-link">
                     <path d="M20 6 9 17l-5-5" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                   <span>{point}</span>
@@ -311,7 +310,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
               Frequently shipped to {city.city}
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {featured.map((p) => (
                 <Link
                   key={p.slug}
@@ -346,12 +345,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="grid grid-cols-1 border-b border-border sm:grid-cols-3">
         {[
-          ["48-Hour Shipping", `Standard continental delivery to ${city.state}, once prescription verification clears.`],
+          ["Ships Within 24 Hours", `${deliveryPromise(city.state)} The clock starts once your prescription is verified.`],
           ["No Local Office Needed", `We ship directly to ${city.city} addresses — no branch visit, no waiting room.`],
           ["Same Concierge Line", "One specialist handles your order end to end, wherever it ships."],
         ].map(([k, v]) => (
           <div key={k} className="border-b border-border p-8 last:border-b-0 sm:border-r sm:border-b-0 last:sm:border-r-0">
-            <p className="font-mono text-[11px] tracking-[0.08em] text-accent uppercase">{k}</p>
+            <p className="font-mono text-[11px] tracking-[0.08em] text-muted uppercase">{k}</p>
             <p className="mt-2 text-[13px] text-muted">{v}</p>
           </div>
         ))}
@@ -362,11 +361,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <strong className="text-text">A note on how this works:</strong> we don&rsquo;t bill
           insurance, Medicaid, or Medicare — every {city.city} order is self-pay, with the same
           prescription verification required by law regardless of payment method. See{" "}
-          <Link href="/prescription" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             how verification works
           </Link>{" "}
           or{" "}
-          <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+          <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             talk to concierge
           </Link>{" "}
           before you order.
@@ -381,7 +380,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {HOW_IT_WORKS.map((s) => (
               <div key={s.step}>
-                <p className="font-mono text-[24px] font-semibold text-accent tabular-nums">{s.step}</p>
+                <p className="font-mono text-[24px] font-semibold text-link tabular-nums">{s.step}</p>
                 <h3 className="mt-2 text-[14px] font-semibold">{s.title}</h3>
                 <p className="mt-1.5 text-[13px] leading-relaxed text-muted">{s.body}</p>
               </div>
@@ -417,7 +416,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <Link
                   key={c.slug}
                   href={`/areas-served/${c.slug}`}
-                  className="cursor-pointer text-[13px] text-muted hover:text-accent underline underline-offset-2 hover:no-underline"
+                  className="cursor-pointer text-[13px] text-muted hover:text-link underline underline-offset-2 hover:no-underline"
                 >
                   {c.city}
                 </Link>

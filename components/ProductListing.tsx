@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { formatPrice, productAltText, productHref, productsByBase } from "@/lib/products";
+import { pitchFor, priceFrom } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { SpecComparisonTable } from "@/components/SpecComparisonTable";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -10,6 +11,7 @@ import { itemListJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 export function ProductListing({
   eyebrow,
   title,
+  headline,
   intro,
   base,
   pillar,
@@ -17,6 +19,8 @@ export function ProductListing({
 }: {
   eyebrow: string;
   title: string;
+  /** The large selling line under the category name. */
+  headline: string;
   intro: string;
   base: string;
   /** Optional link to the section's pillar guide, shown under the intro. */
@@ -32,6 +36,7 @@ export function ProductListing({
 }) {
   const products = productsByBase(base);
   const listLd = itemListJsonLd(products.map((p) => ({ name: p.name, url: productHref(p) })));
+  const from = priceFrom(products);
   const crumbs = listingCrumbs(base, title);
   const crumbsLd = breadcrumbJsonLd(crumbs);
 
@@ -44,17 +49,21 @@ export function ProductListing({
       <Breadcrumbs crumbs={crumbs} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">{eyebrow}</p>
-          <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
-            {title}
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
+          <h1 className="mt-4">
+            <span className="block text-[17px] font-semibold tracking-normal text-muted">{title}</span>{" "}
+            <span className="font-display mt-2 block text-[clamp(32px,5vw,56px)] leading-[1.05] font-semibold text-balance">
+              {headline}
+            </span>
           </h1>
           <p className="mx-auto mt-5 max-w-[54ch] text-[15px] leading-relaxed text-muted">{intro}</p>
+          {from && <p className="mt-4 text-[15px] font-semibold">From {from}</p>}
           {pillar && (
             <Link
               href={pillar.href}
-              className="mt-7 inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong px-5 py-2 text-[13px] font-semibold transition-colors hover:border-accent hover:text-accent"
+              className="mt-7 inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong px-5 py-2 text-[13px] font-semibold transition-colors hover:border-accent hover:text-link"
             >
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true" className="text-accent">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true" className="text-link">
                 <path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h13" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               {pillar.label}
@@ -67,7 +76,7 @@ export function ProductListing({
         <section key={s.heading} className="border-b border-border px-8 py-24">
           <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 sm:grid-cols-2 sm:gap-20">
             <div data-reveal className={s.imageSide === "left" ? "order-2 sm:order-2" : "order-2 sm:order-1"}>
-              <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{s.eyebrow}</p>
+              <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{s.eyebrow}</p>
               <h2 className="font-display mt-2 text-[clamp(24px,3vw,36px)] font-semibold text-balance">
                 {s.heading}
               </h2>
@@ -87,7 +96,7 @@ export function ProductListing({
       <section className="px-8 py-16">
         <div className="mx-auto max-w-[1240px]">
           {products.length > 0 ? (
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {products.map((p) => (
                 <Tilt key={p.slug}>
                   <Link
@@ -108,6 +117,7 @@ export function ProductListing({
                     <ProductThumb image={p.image} name={p.name} alt={productAltText(p)} className="mb-5 h-40 w-full" />
                     <p className="font-mono text-[10px] tracking-[0.06em] text-muted-2 uppercase">{p.brand}</p>
                     <h2 className="mt-1 text-[15px] font-semibold">{p.name}</h2>
+                    <p className="mt-1.5 text-[13px] leading-snug text-muted">{pitchFor(p)?.headline ?? p.spec}</p>
                     {p.spec && <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>}
                     <p className="mt-4 font-mono text-[16px] tabular-nums">
                       {p.price === null ? (
@@ -124,14 +134,14 @@ export function ProductListing({
               ))}
             </div>
           ) : (
-            <div className="mx-auto max-w-[480px] rounded-[3px] border border-dashed border-border-strong px-8 py-16 text-center">
+            <div className="mx-auto max-w-[480px] rounded-[.4rem] border border-dashed border-border-strong px-8 py-16 text-center">
               <p className="text-[14px] text-muted">
                 This line is being fitted for the catalog now. In the meantime, our concierge team
                 can source a matching prescription order directly.
               </p>
               <Link
                 href="/concierge"
-                className="mt-5 inline-block cursor-pointer text-[13px] font-semibold text-accent underline underline-offset-2 hover:no-underline"
+                className="mt-5 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline"
               >
                 Talk to Concierge →
               </Link>

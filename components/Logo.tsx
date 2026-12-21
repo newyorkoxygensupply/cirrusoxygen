@@ -1,8 +1,8 @@
 /**
  * The CIRRUS mark: three wisp strokes echoing actual cirrus clouds — thin,
  * high-altitude streaks that (unlike lower clouds) catch warm light first at
- * sunset while the sky around them stays cool. The two upper wisps stay in
- * brand green; the lowest one alone carries the warm accent, like a cirrus
+ * sunset while the sky around them stays cool. The two upper wisps take
+ * the text colour; the lowest one alone carries the orange accent, like a cirrus
  * streak lit from below — a real, specific idea, not a decorative gradient.
  */
 export function LogoMark({ size = 24, className = "" }: { size?: number; className?: string }) {
@@ -18,14 +18,14 @@ export function LogoMark({ size = 24, className = "" }: { size?: number; classNa
       <path
         d="M3 7.5C9 2.5 19 2.5 31 7"
         stroke="currentColor"
-        className="text-accent"
+        className="text-text"
         strokeWidth="3.1"
         strokeLinecap="round"
       />
       <path
         d="M6.5 14.5C11.5 11 19.5 11 26.5 14"
         stroke="currentColor"
-        className="text-accent"
+        className="text-text"
         strokeWidth="2.5"
         strokeLinecap="round"
         opacity="0.62"

@@ -43,10 +43,10 @@ function Scene({ paused }: { paused: boolean }) {
           <mesh castShadow>
             <sphereGeometry args={[n.r, 48, 48]} />
             <meshStandardMaterial
-              color={n.flagship ? "#d4a256" : "#5cae8c"}
+              color={n.flagship ? "#ff9f0a" : "#2997ff"}
               metalness={1}
               roughness={n.flagship ? 0.12 : 0.3}
-              emissive={n.flagship ? "#a35a26" : "#000000"}
+              emissive={n.flagship ? "#ff6a00" : "#000000"}
               emissiveIntensity={n.flagship ? 0.15 : 0}
             />
           </mesh>
@@ -65,12 +65,12 @@ export default function SegmentAxis3D({ paused = false }: { paused?: boolean }) 
   return (
     <Canvas camera={{ position: [0, 0.6, 5.2], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
-      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#fff3e2" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#5cae8c" />
+      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#2997ff" />
       <Environment resolution={256}>
-        <Lightformer form="rect" intensity={2} color="#fff3e2" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#5cae8c" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#e08a4d" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
+        <Lightformer form="rect" intensity={1} color="#2997ff" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#ff9f0a" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

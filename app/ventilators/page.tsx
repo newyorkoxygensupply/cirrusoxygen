@@ -5,7 +5,7 @@ import { BreathCycleShowcase } from "@/components/BreathCycleShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ventilators" },
-  title: "ICU & Home Ventilators, Authorized Channel",
+  title: "ICU, Transport & Home Ventilators",
   description: "ICU, transport, and MRI-compatible mechanical ventilators from Hamilton Medical, Dräger, Getinge, Mindray, and Zoll.",
 };
 
@@ -15,7 +15,8 @@ export default function Page() {
       pillar={{ label: "Procuring for a facility? Read the guide", href: "/ventilators/guide" }}
       eyebrow="Institutional"
       title="Ventilators"
-      intro="ICU, transport, and MRI-compatible mechanical ventilators for clinical and institutional buyers — sourced through authorized channels from Hamilton Medical, Dräger, Getinge, Mindray, and Zoll. Procurement and service-contract support handled directly by your concierge specialist."
+      headline="Extraordinary capability. Ready for your team."
+      intro="ICU, transport and MRI-conditional ventilators from Hamilton Medical, Dräger, Getinge, Mindray and Zoll. One specialist handles your quote, procurement and service contract."
       base="/ventilators"
       science={[
         {
@@ -33,7 +34,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How the classes actually differ in capability and price, in{" "}
-                <Link href="/journal/ventilator-classes-icu-transport-mri-explained" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/ventilator-classes-icu-transport-mri-explained" className="text-link underline underline-offset-2 hover:no-underline">
                   ICU, transport, and MRI-conditional ventilators explained
                 </Link>
                 .

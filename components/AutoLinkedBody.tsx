@@ -22,7 +22,7 @@ export function AutoLinkedBody({
         >
           {segments.map((seg, j) =>
             seg.href ? (
-              <Link key={j} href={seg.href} className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+              <Link key={j} href={seg.href} className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 {seg.text}
               </Link>
             ) : (

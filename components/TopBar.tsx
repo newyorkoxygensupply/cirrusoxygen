@@ -9,11 +9,11 @@ import { SUPPORT_PHONE, SUPPORT_PHONE_HREF } from "@/lib/nav";
  */
 export function TopBar() {
   return (
-    <div className="border-b border-border bg-surface-2">
-      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-4 px-8 py-2 font-mono text-[11px] tracking-[0.02em] text-muted">
+    <div className="on-dark border-b border-white/10 bg-black">
+      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-4 px-5 py-2 sm:px-8 font-mono text-[11px] tracking-[0.02em] text-muted">
         <p className="hidden items-center gap-2 sm:flex">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
-          FDA-registered devices · Self-pay only · 48-hour continental dispatch
+          FDA-registered devices · Self-pay only · Ships in 24 hours
         </p>
         <p className="flex items-center gap-2 sm:hidden">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
@@ -29,7 +29,7 @@ export function TopBar() {
           <Link href="/faq" className="hidden cursor-pointer transition-colors hover:text-text lg:inline">
             FAQ
           </Link>
-          <a href={SUPPORT_PHONE_HREF} className="cursor-pointer font-medium text-text transition-colors hover:text-accent">
+          <a href={SUPPORT_PHONE_HREF} className="cursor-pointer font-medium text-text transition-colors hover:text-link">
             {SUPPORT_PHONE}
           </a>
         </div>

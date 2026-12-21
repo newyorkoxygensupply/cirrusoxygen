@@ -14,7 +14,7 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Compare</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Compare</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Compare
           </h1>
@@ -27,7 +27,7 @@ export default function Page() {
       </section>
 
       <section className="px-8 py-16">
-        <div className="mx-auto grid max-w-[900px] grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
+        <div className="mx-auto grid max-w-[900px] grid-cols-1 card-grid gap-3 sm:grid-cols-2">
           {COMPARISONS.map((c) => {
             const { a, b } = resolveComparison(c);
             if (!a || !b) return null;

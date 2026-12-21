@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/caire" },
   title: "Caire Portable & Stationary Oxygen Concentrators",
   description:
-    "The Caire lineup CIRRUS carries: FreeStyle Comfort and Eclipse 5 portable concentrators, stationary units, refurbished options, and rentals. FAA-approved, cash-pay, ships in 48 hours.",
+    "The Caire lineup CIRRUS carries: FreeStyle Comfort and Eclipse 5 portable concentrators, stationary units, refurbished options, and rentals. FAA-approved, cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Caire concentrators nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Caire"
       slug="caire"
       heading="Caire Oxygen Concentrators"
-      intro="Caire makes the FreeStyle Comfort — one of the lightest FAA-approved portable concentrators on the market — and the Eclipse 5, a hybrid continuous-flow and pulse-dose unit for prescriptions a pulse-only device can't cover. CIRRUS carries both new, with rentals available on the Eclipse 5. Cash-pay, shipped nationwide in 48 hours."
+      intro="Caire makes the FreeStyle Comfort — one of the lightest FAA-approved portable concentrators on the market — and the Eclipse 5, a hybrid continuous-flow and pulse-dose unit for prescriptions a pulse-only device can't cover. CIRRUS carries both new, with rentals available on the Eclipse 5. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["oxygen-portable", "oxygen-stationary", "oxygen-rental"]}
       faqs={FAQS}
     />

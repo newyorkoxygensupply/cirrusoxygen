@@ -8,6 +8,12 @@ export type City = {
 /** Real US city data (top 935 by population), sourced from a public census-derived
  * dataset — used only for honest nationwide-shipping-coverage pages, never to imply
  * a local office or physical presence CIRRUS doesn't have. */
+/** Alaska and Hawaii have a longer transit window (see /shipping). */
+export const isContinental = (state: string) => state !== "Alaska" && state !== "Hawaii";
+
+export const deliveryPromise = (state: string) =>
+  isContinental(state) ? "Delivered the next business day." : "Delivered in 5–8 business days.";
+
 export const CITIES: City[] = [
   { slug: "new-york-new-york", city: "New York", state: "New York", population: 8405837 },
   { slug: "los-angeles-california", city: "Los Angeles", state: "California", population: 3884307 },

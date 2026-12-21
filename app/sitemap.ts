@@ -48,6 +48,7 @@ const PATHS: { path: string; priority: number; changeFrequency: "daily" | "weekl
   { path: "why-cash-pay", priority: 0.6, changeFrequency: "monthly" },
   { path: "prescription", priority: 0.5, changeFrequency: "monthly" },
   { path: "concierge", priority: 0.5, changeFrequency: "monthly" },
+  { path: "recycle", priority: 0.4, changeFrequency: "monthly" },
   { path: "journal", priority: 0.6, changeFrequency: "weekly" },
   { path: "equipment", priority: 0.3, changeFrequency: "monthly" },
   { path: "equipment/mobility", priority: 0.2, changeFrequency: "monthly" },

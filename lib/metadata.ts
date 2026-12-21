@@ -9,7 +9,7 @@ export function productTitle(p: Product): string {
 
 export function productDescription(p: Product): string {
   const faa = p.faaApproved ? "FAA-approved for air travel. " : "";
-  const ship = "Ships in 48 hours. ";
+  const ship = "Ships within 24 hours. ";
   const cash = "Cash-pay pricing — no insurance, Medicaid, or Medicare, no authorization wait.";
   const price = p.price !== null ? `${formatPrice(p.price)}. ` : "Call for pricing. ";
   return `${p.name} from ${p.brand}. ${faa}${price}${ship}${cash}`.slice(0, 158);

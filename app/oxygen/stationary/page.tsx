@@ -7,7 +7,7 @@ import { PuritySpectrumShowcase } from "@/components/PuritySpectrumShowcase";
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/stationary" },
   title: "Home Stationary Oxygen Concentrators",
-  description: "Home-base oxygen concentrators for continuous, higher-flow therapy.",
+  description: "Home oxygen concentrators with continuous flow up to 10 LPM, from 8.5 lbs. New and refurbished, one self-pay price. Ships within 24 hours once verified, delivered next business day.",
 };
 
 export default function Page() {
@@ -15,7 +15,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Oxygen"
       title="Stationary Oxygen Concentrators"
-      intro="Continuous-flow units built for the bedroom or living room, not the runway — for prescriptions above what a portable unit can deliver."
+      headline="Steady power. Day and night."
+      intro="Continuous flow for the place you love most. Choose easy 5-liter units, powerful 10-liter machines, or one that weighs just 8.5 pounds."
       base="/oxygen/stationary"
       pillar={{ label: "Shop Philips Respironics", href: "/brands/philips-respironics" }}
       science={[
@@ -34,7 +35,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 Which one your prescription actually calls for, in{" "}
-                <Link href="/journal/portable-vs-home-oxygen-concentrator" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/portable-vs-home-oxygen-concentrator" className="text-link underline underline-offset-2 hover:no-underline">
                   portable vs. home oxygen concentrators
                 </Link>
                 .
@@ -56,7 +57,7 @@ export default function Page() {
               </p>
               <p className="mt-3 text-[13px] text-muted-2">
                 How saturation and purity actually relate, in{" "}
-                <Link href="/journal/understanding-oxygen-saturation-spo2" className="text-accent underline underline-offset-2 hover:no-underline">
+                <Link href="/journal/understanding-oxygen-saturation-spo2" className="text-link underline underline-offset-2 hover:no-underline">
                   understanding oxygen saturation (SpO2)
                 </Link>
                 .

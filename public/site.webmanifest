@@ -4,8 +4,8 @@
   "description": "Aviation-grade portable oxygen concentrators and CPAP/BiPAP systems. Self-pay only.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#eff1ee",
-  "theme_color": "#eff1ee",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
       "src": "/favicon.ico",

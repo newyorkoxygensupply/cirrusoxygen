@@ -5,7 +5,7 @@ import { CITIES } from "@/lib/cities";
 export const metadata: Metadata = {
   alternates: { canonical: "/areas-served" },
   title: "Areas Served",
-  description: "CIRRUS ships oxygen concentrators, CPAP, and BiPAP systems nationwide — 48-hour delivery to all 50 states, no local office required.",
+  description: "CIRRUS ships oxygen concentrators, CPAP, and BiPAP systems nationwide. Orders ship within 24 hours of verification and arrive the next business day in the continental US, no local office required.",
 };
 
 export default function Page() {
@@ -21,14 +21,13 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Coverage</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Coverage</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Areas Served
           </h1>
           <p className="mx-auto mt-5 max-w-[58ch] text-[15px] leading-relaxed text-muted">
             CIRRUS is a direct-ship retailer, not a chain of local offices — we don&rsquo;t have a
-            branch in any of the cities listed below. What we do have is 48-hour continental
-            shipping to every one of them, the same prescription verification process, and the
+            branch in any of the cities listed below. What we do have is shipping within 24 hours to every one of them, next-business-day delivery across the continental US, the same prescription verification process, and the
             same concierge line, regardless of where your order ships.
           </p>
         </div>
@@ -44,7 +43,7 @@ export default function Page() {
                   <Link
                     key={c.slug}
                     href={`/areas-served/${c.slug}`}
-                    className="cursor-pointer text-[13px] text-muted transition-colors hover:text-accent"
+                    className="cursor-pointer text-[13px] text-muted transition-colors hover:text-link"
                   >
                     {c.city}
                   </Link>

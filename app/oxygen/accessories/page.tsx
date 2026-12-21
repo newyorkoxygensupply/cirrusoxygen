@@ -5,7 +5,7 @@ import { BatteryArchitectureShowcase } from "@/components/BatteryArchitectureSho
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/accessories" },
   title: "Oxygen Accessories",
-  description: "Batteries, carrying cases, carts, and cannulas for every concentrator we carry.",
+  description: "Inogen batteries with up to 13 hours of run time, plus carrying cases for portable oxygen concentrators.",
 };
 
 export default function Page() {
@@ -13,7 +13,8 @@ export default function Page() {
     <ProductListing
       eyebrow="Oxygen"
       title="Oxygen Accessories"
-      intro="Batteries, carrying cases, and cannulas for every concentrator we carry."
+      headline="More power. More hours. More out there."
+      intro="Add a spare battery and stay out longer, with packs that run up to 13 hours. Match your model and go."
       base="/oxygen/accessories"
       science={[
         {

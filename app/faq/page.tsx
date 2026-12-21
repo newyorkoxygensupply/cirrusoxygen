@@ -60,7 +60,7 @@ const FAQ_GROUPS: { heading: string; items: [string, string][] }[] = [
     items: [
       [
         "How fast does an order ship?",
-        "Orders ship within 48 hours of prescription verification clearing, not 48 hours of order placement. Continental US delivery then typically runs 2–5 business days.",
+        "Everything ships within 24 hours and arrives the next business day in the continental US. If your item needs a prescription, the clock starts once it is verified.",
       ],
       [
         "Does CIRRUS ship to all 50 states?",
@@ -98,7 +98,7 @@ const FAQ_GROUPS: { heading: string; items: [string, string][] }[] = [
       ],
       [
         "Are your portable concentrators approved for air travel?",
-        "Every portable oxygen concentrator we carry ships with FAA travel documentation. See our glossary entry on FAA-approved oxygen for exactly what that documentation covers.",
+        "Many are. Look for \"FAA travel-approved\" on the product page, and ask your concierge specialist about any model that doesn't show it. Our glossary entry on FAA-approved oxygen explains what approval covers.",
       ],
       [
         "What's the difference between CPAP, BiPAP, and APAP?",
@@ -121,7 +121,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Support</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">Support</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Frequently Asked Questions
           </h1>
@@ -151,7 +151,7 @@ export default function Page() {
           ))}
           <p className="mt-4 text-[13px] text-muted">
             Question not answered here?{" "}
-            <Link href="/concierge" className="cursor-pointer text-accent underline underline-offset-2 hover:no-underline">
+            <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
               Talk to concierge
             </Link>
             .
