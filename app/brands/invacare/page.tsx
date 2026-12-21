@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "What's the difference between the Invacare Platinum 10 and Perfecto2 V?",
-    "The Platinum 10 delivers a higher continuous-flow range (2–10 LPM) for prescriptions that need more oxygen output. The Perfecto2 V covers a lower range (0.5–5 LPM) at 40 lbs with a quieter 40 dBA rating — the right fit depends entirely on what flow rate your prescription specifies.",
+    "The Platinum 10 delivers a higher continuous-flow range (2–10 LPM) for prescriptions that need more oxygen output. The Perfecto2 V covers a lower range (0.5–5 LPM) at 40 lbs with a quieter 40 dBA rating (the Platinum 10 is rated under 58 dBA) — the right fit depends entirely on what flow rate your prescription specifies.",
   ],
   [
     "Does CIRRUS sell refurbished Invacare concentrators?",

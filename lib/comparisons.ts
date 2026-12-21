@@ -57,9 +57,9 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "oxygen-stationary",
     slugB: "philips-everflo-q",
     verdict: [
-      "Both are budget-tier 5L continuous-flow home concentrators with nearly identical flow ranges (0.5–5 LPM and 1–5 LPM respectively). The meaningful difference here is price: Companion 5 is currently $995 (on sale from $1,095), EverFlo Q is $749.",
-      "Neither has a documented spec advantage over the other in the data we can confirm — this is genuinely a price-driven decision between two comparable units rather than one being a clear technical upgrade.",
-      "If price is the deciding factor and your prescription is within the 1–5 LPM range both units cover, EverFlo Q is the lower-cost option; Companion 5's narrower low-end range (starting at 0.5 LPM) may matter if your prescription calls for a lower minimum flow setting.",
+      "Both are budget-tier 5L continuous-flow home concentrators with the same 0.5–5 LPM flow range. The most visible difference here is price: Companion 5 is currently $995 (on sale from $1,095), EverFlo Q is $749.",
+      "On paper the EverFlo Q has a small edge: it is rated at 40 dBA and weighs 31 lbs, compared with 43.7 dBA at 3 LPM and 36 lbs for the Companion 5. Both carry a 3-year warranty.",
+      "If price, weight or noise is the deciding factor, EverFlo Q is the stronger option. Philips has exited new US retail sales of most of its respiratory line, so Companion 5 may suit you better if ongoing manufacturer production matters to you.",
     ],
   },
   {
@@ -70,8 +70,8 @@ export const COMPARISONS: Comparison[] = [
     slugB: "invacare-platinum-10",
     verdict: [
       "Both are 10L continuous-flow units built for higher-LPM prescriptions, with an identical 2–10 LPM range. The clearest difference is price: NewLife Intensity 10 is $1,995, Platinum 10 is currently $1,595 (on sale from $1,895).",
-      "With matching flow ranges and no other documented spec differences between them, this comparison is largely a price decision — Platinum 10 is the lower-cost option for the same prescribed flow range.",
-      "As with any 10L unit, confirm noise level and footprint fit your specific room setup directly with your concierge specialist, since neither manufacturer publishes that data on the general listing.",
+      "The other published specs are close. The Platinum 10 weighs 53 lbs and the NewLife Intensity 10 weighs 58 lbs, both draw just under 600 watts, and both carry a 3-year warranty. That makes this largely a price decision, and Platinum 10 is the lower-cost option for the same flow range.",
+      "As with any 10L unit, check that the sound and footprint fit your room. The NewLife Intensity 10 is rated at 55 dBA and the Platinum 10 at under 58 dBA, both noticeably louder than a 5L unit.",
     ],
   },
   {
@@ -105,9 +105,9 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "sleep-travel",
     slugB: "transcend-365-auto",
     verdict: [
-      "Both are purpose-built travel CPAPs, and both are FAA-approved for air travel. AirMini is priced higher ($849 vs. $599) and is marketed around being the smallest full-featured CPAP available; Transcend 365 differentiates on its integrated battery, letting it run untethered from wall power for a stretch without an external battery pack.",
+      "Both are purpose-built travel CPAPs, and both are FAA-approved for air travel. AirMini is priced higher ($849 vs. $599) and is marketed around being the smallest full-featured CPAP available; Transcend 365 differentiates on its built-in heated humidifier, and an optional battery (sold separately) lets it run away from wall power.",
       "If minimizing size and weight in a carry-on is the top priority, AirMini is the more established choice with a larger accessory and mask-compatibility ecosystem.",
-      "If off-grid or camping-style use without reliable outlet access matters more than absolute minimum size, Transcend 365's built-in battery is the more specifically useful feature for that scenario.",
+      "If off-grid or camping-style use without reliable outlet access matters more than absolute minimum size, Transcend 365 with its optional battery is worth a look for that scenario.",
     ],
   },
   {
@@ -166,7 +166,7 @@ export const COMPARISONS: Comparison[] = [
     slugB: "draeger-evita-v800",
     verdict: [
       "Both are top-tier ICU ventilators from established manufacturers, priced close together ($52,000 for the Hamilton-C6, $55,000 for the Dräger Evita V800), and both are FDA-cleared for adult, pediatric, and neonatal populations.",
-      "The disclosed difference is in what each spec sheet emphasizes: the Hamilton-C6 leads with Adaptive Support Ventilation and a lifetime warranty on its turbine drive; the Evita V800 leads with a broader listed mode set (VC, PC, PS, SIMV, CPAP, NIV, APRV, MMV) and hospital-network connectivity (SDC-Standard, HL7).",
+      "The disclosed difference is in what each spec sheet emphasizes: the Hamilton-C6 leads with Adaptive Support Ventilation and a lifetime warranty on its turbine drive; the Evita V800 leads with a broad listed mode set (including VC-MMV, PC-APRV and proportional pressure support) and hospital-network connectivity (SDC-Standard, HL7).",
       "If integrating with an existing hospital data/EHR network is a procurement requirement, the Evita V800's listed connectivity is the more directly relevant spec. If the turbine's long-term warranty coverage matters more than mode breadth, the Hamilton-C6's spec sheet speaks to that instead. Procurement and service-contract specifics are handled directly by your concierge specialist.",
     ],
   },
@@ -177,9 +177,9 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "ventilator",
     slugB: "zoll-emv-plus",
     verdict: [
-      "Same manufacturer, same transport-ventilator category, close in weight (13 lbs for the Z Vent 731, 12.5 lbs for the EMV+) and both military-rated — Z Vent 731 to MIL-STD-810, EMV+ to the more recent MIL-STD-810G revision.",
-      "The EMV+ data sheet discloses two transport-specific numbers the Z Vent 731's listing doesn't: 10+ hours of battery life and a 15,000 ft altitude rating. That's a real, documented difference — not a claim that the Z Vent 731 lacks those capabilities, only that its current spec sheet doesn't state them.",
-      "If altitude rating or a specific battery runtime figure is a hard procurement requirement, the EMV+'s disclosed specs answer that directly. Otherwise both are comparable EMS/fire-service-ready transport ventilators from the same product family.",
+      "Same manufacturer, same transport-ventilator category, the same 9.7 lb weight and the same 10-hour battery, and both tested to MIL-STD-810F.",
+      "The EMV+ data sheet publishes automatic altitude compensation up to 25,000 ft. The Z Vent material we checked doesn't state an altitude figure. That doesn't mean the Z Vent 731 lacks the capability, only that you should confirm it before relying on it.",
+      "If an altitude rating is a hard procurement requirement, the EMV+'s published figure answers that directly. Otherwise both are comparable EMS/fire-service-ready transport ventilators from the same product family.",
     ],
   },
 ];

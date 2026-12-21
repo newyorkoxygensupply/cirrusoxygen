@@ -39,7 +39,7 @@ const TILES = [
   {
     title: "Oxygen",
     href: "/oxygen",
-    tag: "Portables from 2.9 pounds. Home units up to 10 liters a minute.",
+    tag: "Portables from 2.8 pounds. Home units up to 10 liters a minute.",
     theme: "dark",
     pop: "var(--pop-blue)",
     image: "/products/inogen-rove-6.png",
@@ -198,7 +198,7 @@ export default function Home() {
         <div className="cx-in">
           <h2 className="cx-big rv">Freedom never felt so light.</h2>
           <p className="cx-lede rv">
-            A concentrator that weighs 2.9 pounds. A CPAP that weighs less than one. And one
+            A concentrator that weighs 2.8 pounds. A CPAP that weighs less than one. And one
             specialist who stays with you from the first question to the front door.
           </p>
         </div>
@@ -304,8 +304,8 @@ export default function Home() {
           <div className="cx-center">
             <h2 className="cx-h2 rv">Three great places to start.</h2>
             <p className="cx-lede rv">
-              Our lightest portable, for days that move fast. A six-setting powerhouse, for days that
-              go long. And steady, continuous flow for home.
+              Rove 4, with four flow settings in just 2.9 pounds. Rove 6, with six flow settings and up to
+              12.75 hours of battery. And Voxi 5, for steady, continuous flow at home.
             </p>
           </div>
           <div className="cx-cards">

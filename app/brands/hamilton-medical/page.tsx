@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "What's the difference between the Hamilton-G5 and Hamilton-C1?",
-    "The Hamilton-G5 is Hamilton's high-end modular ventilator covering neonatal through adult patients with ASV and full invasive/non-invasive modes. The Hamilton-C1 is positioned as an all-rounder across departments, with the same core adult/pediatric/neonatal coverage and a 4-hour internal battery, at a lower price point than the G5.",
+    "The Hamilton-G5 is a high-end modular ICU ventilator with ASV and full invasive/non-invasive modes. Hamilton has discontinued it, and names the Hamilton-C6 as its successor. The Hamilton-C1 is a current all-rounder for every department at 10.8 lbs, with about 4 hours of battery and an optional neonatal mode, at a lower price than the G5.",
   ],
   [
     "Is the Hamilton-MR1 actually safe to use inside an MRI scanner?",
@@ -19,7 +19,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "What is the Hamilton-HF90 used for?",
-    "The HF90 is a standalone high-flow nasal cannula (HFNC) therapy device, not a full ventilator — it delivers heated, humidified high-flow oxygen for adult and pediatric patients, a different clinical category from Hamilton's invasive/non-invasive ventilator line.",
+    "The HF90 is a standalone high-flow nasal cannula (HFNC) therapy device, not a full ventilator — it delivers heated, humidified high-flow oxygen from 2 to 80 L/min for adult, pediatric and neonatal patients, a different clinical category from Hamilton's invasive/non-invasive ventilator line.",
   ],
   [
     "Is a prescription required to buy a Hamilton Medical ventilator?",

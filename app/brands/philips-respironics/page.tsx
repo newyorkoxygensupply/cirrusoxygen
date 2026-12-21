@@ -15,7 +15,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "What's the difference between the Philips EverFlo and EverFlo Q?",
-    "Both are 1–5 LPM continuous-flow stationary concentrators with the same footprint and 40 dBA noise rating — EverFlo Q is the quieter-marketed variant of the same core platform. CIRRUS also carries a refurbished EverFlo at a lower price point.",
+    "Both are 0.5–5 LPM continuous-flow stationary concentrators with the same footprint and weight. The EverFlo Q is the quieter version, at 40 dBA compared with 45 dBA for the EverFlo. CIRRUS also carries a refurbished EverFlo at a lower price point.",
   ],
   [
     "Does the Philips DreamStation 2 require a prescription?",

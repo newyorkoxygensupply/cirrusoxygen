@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "What's the difference between the ResMed AirSense 10 and AirSense 11?",
-    "Both are auto-adjusting CPAP machines with the same 4–20 cmH₂O pressure range and built-in HumidAir humidifier. The AirSense 11 is the newer platform with integrated cellular, Wi-Fi, and Bluetooth connectivity built in; the AirSense 10 uses an SD card or an optional add-on module for data and connectivity.",
+    "Both are auto-adjusting CPAP machines with the same 4–20 cmH₂O pressure range and built-in HumidAir humidifier. The AirSense 11 is the newer platform with both cellular and Bluetooth built in; the AirSense 10 has built-in cellular and an SD card.",
   ],
   [
     "What's the difference between ResMed BiPAP models (AirCurve, Lumis, Astral, Stellar)?",
