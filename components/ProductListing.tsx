@@ -144,7 +144,7 @@ export function ProductListing({
                   >
                     {p.badge && (
                       <span
-                        className={`absolute top-4 right-4 rounded-full border px-2.5 py-0.5 font-mono text-[10px] tracking-[0.06em] uppercase ${
+                        className={`absolute top-4 right-4 z-10 rounded-full border px-2.5 py-0.5 font-mono text-[10px] tracking-[0.06em] uppercase ${
                           p.badge === "Discontinued"
                             ? "border-border-strong bg-surface text-muted"
                             : "border-accent-warm/40 bg-accent-warm/10 text-accent-warm"
