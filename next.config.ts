@@ -4,7 +4,8 @@ import type { NextConfig } from "next";
 // required because Next.js injects inline hydration/HMR scripts without a
 // nonce here — tightening this further needs a nonce wired through
 // middleware. Still real protection: no framing, no plugin objects, no
-// injected <base> tag, no reading camera/mic/location.
+// injected <base> tag, no reading camera/mic/location. The only third party
+// allowed is Cloudflare Web Analytics, which Cloudflare injects at the edge.
 const SECURITY_HEADERS = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
@@ -14,11 +15,11 @@ const SECURITY_HEADERS = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com",
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data:",
       "font-src 'self' data:",
-      "connect-src 'self'",
+      "connect-src 'self' https://cloudflareinsights.com",
       "frame-ancestors 'none'",
       "base-uri 'self'",
       "object-src 'none'",

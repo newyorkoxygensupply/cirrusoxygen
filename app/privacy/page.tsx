@@ -15,7 +15,7 @@ export default function Page() {
         graphic={<PrivacyGraphic />}
         eyebrow="Legal"
         title="Privacy Policy"
-        intro="Last updated July 12, 2026. This page describes what we collect, why, and how prescription and health information specifically is handled."
+        intro="Last updated December 22, 2026. This page describes what we collect, why, and how prescription and health information specifically is handled."
       />
 
       <EditorialSection heading="What we collect">
@@ -30,9 +30,10 @@ export default function Page() {
       <EditorialSection heading="Browser storage & tracking">
         <p>
           Your shopping cart is stored directly in your browser (localStorage), not on our
-          servers — it stays on your device until you clear it or complete checkout. We don't use
-          third-party analytics, advertising, or tracking scripts on this site, and we don't set
-          tracking cookies.
+          servers — it stays on your device until you clear it or complete checkout. We use
+          Cloudflare Web Analytics to count visits and measure how quickly pages load. It
+          doesn't use cookies or store anything in your browser. We don't use advertising
+          scripts, and we don't set tracking cookies.
         </p>
       </EditorialSection>
 
