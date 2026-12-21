@@ -1,12 +1,41 @@
 import Link from "next/link";
-import { formatPrice, productAltText, productHref, productsByBase } from "@/lib/products";
+import { formatPrice, productAltText, productHref, productsByBase, type Product } from "@/lib/products";
 import { pitchFor, priceFrom } from "@/lib/pitch";
 import { ProductThumb } from "@/components/ProductThumb";
 import { SpecComparisonTable } from "@/components/SpecComparisonTable";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Tilt } from "@/components/Tilt";
+import { RelatedLinks } from "@/components/RelatedLinks";
 import { listingCrumbs } from "@/lib/breadcrumbs";
-import { itemListJsonLd, breadcrumbJsonLd } from "@/lib/schema";
+import { itemListJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
+
+/** Focused pages under each category, linked from the category itself. */
+const NARROW: Record<string, { label: string; href: string }[]> = {
+  "/oxygen/portable": [
+    { label: "Continuous flow portables", href: "/oxygen/continuous-flow-portable" },
+    { label: "Refurbished units", href: "/oxygen/refurbished" },
+    { label: "Rent a concentrator", href: "/rentals/oxygen-concentrators" },
+    { label: "Best for air travel", href: "/guides/best-portable-oxygen-concentrator-for-air-travel" },
+    { label: "What they cost", href: "/journal/portable-oxygen-concentrator-cost-price-ranges" },
+  ],
+  "/oxygen/stationary": [
+    { label: "10 liter concentrators", href: "/oxygen/10-liter-concentrators" },
+    { label: "Refurbished units", href: "/oxygen/refurbished" },
+    { label: "Rent a concentrator", href: "/rentals/oxygen-concentrators" },
+    { label: "Best for home use", href: "/guides/best-stationary-oxygen-concentrator-for-home-use" },
+  ],
+  "/sleep/cpap": [
+    { label: "Travel CPAP", href: "/sleep/travel-cpap" },
+    { label: "CPAP masks", href: "/sleep/accessories" },
+    { label: "Rent a CPAP", href: "/rentals/cpap-bipap" },
+    { label: "What a CPAP costs", href: "/journal/cpap-machine-cost-price-ranges" },
+    { label: "CPAP without insurance", href: "/journal/cpap-without-insurance-self-pay" },
+  ],
+  "/sleep/bipap-apap": [
+    { label: "Rent a BiPAP", href: "/rentals/cpap-bipap" },
+    { label: "Best BiPAP for complex sleep apnea", href: "/guides/best-bipap-for-complex-or-central-sleep-apnea" },
+  ],
+};
 
 export function ProductListing({
   eyebrow,
@@ -16,6 +45,10 @@ export function ProductListing({
   base,
   pillar,
   science,
+  products: subset,
+  sections,
+  faqs,
+  related,
 }: {
   eyebrow: string;
   title: string;
@@ -33,8 +66,14 @@ export function ProductListing({
     visual: React.ReactNode;
     imageSide?: "left" | "right";
   }[];
+  /** A hand-picked slice of the catalog, for focused pages such as refurbished units. */
+  products?: Product[];
+  /** Buying advice shown under the products. */
+  sections?: { heading: string; body: React.ReactNode }[];
+  faqs?: [string, string][];
+  related?: { label: string; href: string }[];
 }) {
-  const products = productsByBase(base);
+  const products = subset ?? productsByBase(base);
   const listLd = itemListJsonLd(products.map((p) => ({ name: p.name, url: productHref(p) })));
   const from = priceFrom(products);
   const crumbs = listingCrumbs(base, title);
@@ -151,6 +190,38 @@ export function ProductListing({
       </section>
 
       <SpecComparisonTable products={products} />
+
+      {sections && (
+        <section className="border-t border-border px-8 py-16">
+          <div className="mx-auto max-w-[720px]">
+            {sections.map((s) => (
+              <div key={s.heading} className="mb-10 last:mb-0">
+                <h2 className="font-display text-[clamp(20px,2.4vw,28px)] font-semibold text-balance">{s.heading}</h2>
+                <div className="mt-3 flex flex-col gap-3 text-[15px] leading-relaxed text-muted">{s.body}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {faqs && (
+        <section className="border-t border-border bg-surface-2 px-8 py-16">
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }} />
+          <div className="mx-auto max-w-[720px]">
+            <h2 className="font-display mb-6 text-[clamp(20px,2.4vw,28px)] font-semibold">Common questions</h2>
+            <div className="divide-y divide-border border-t border-b border-border">
+              {faqs.map(([q, a]) => (
+                <div key={q} className="py-5">
+                  <h3 className="text-[15px] font-semibold">{q}</h3>
+                  <p className="mt-2 text-[14px] leading-relaxed text-muted">{a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <RelatedLinks title="Keep looking" links={related ?? NARROW[base] ?? []} />
     </div>
   );
 }

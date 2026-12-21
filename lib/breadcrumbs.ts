@@ -7,6 +7,7 @@ export type Crumb = { name: string; url: string };
 const SECTION_PARENTS: { prefix: string; parent: Crumb }[] = [
   { prefix: "/oxygen/", parent: { name: "Oxygen", url: "/oxygen" } },
   { prefix: "/sleep/", parent: { name: "Sleep", url: "/sleep" } },
+  { prefix: "/rentals/", parent: { name: "Rentals", url: "/rentals" } },
 ];
 
 /** Crumbs for a product LISTING page (e.g. /oxygen/portable):

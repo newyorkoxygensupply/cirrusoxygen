@@ -4,7 +4,7 @@ import { BatteryArchitectureShowcase } from "@/components/BatteryArchitectureSho
 
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/accessories" },
-  title: "Oxygen Accessories",
+  title: "Inogen Batteries & Oxygen Concentrator Accessories",
   description: "Inogen batteries with up to 13 hours of run time, plus carrying cases for portable oxygen concentrators.",
 };
 

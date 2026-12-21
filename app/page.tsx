@@ -42,7 +42,7 @@ const TILES = [
     tag: "Portables from 2.8 pounds. Home units up to 10 liters a minute.",
     theme: "dark",
     pop: "var(--pop-blue)",
-    image: "/products/inogen-rove-6.png",
+    image: "/products/inogen-rove-6.webp",
     alt: "Inogen Rove 6 portable oxygen concentrator",
     chips: [
       ["Portable", "/oxygen/portable"],
@@ -58,7 +58,7 @@ const TILES = [
     tag: "Smart pressure that adjusts to you. Travel CPAP from 0.66 pounds.",
     theme: "lite",
     pop: "var(--pop-violet)",
-    image: "/products/resmed-airsense-11-autoset.jpg",
+    image: "/products/resmed-airsense-11-autoset.webp",
     alt: "ResMed AirSense 11 AutoSet CPAP machine",
     chips: [
       ["CPAP", "/sleep/cpap"],
@@ -73,7 +73,7 @@ const TILES = [
     tag: "All the power, none of the commitment. By the week or month.",
     theme: "vivid",
     pop: "var(--pop-orange)",
-    image: "/products/caire-freestyle-comfort.png",
+    image: "/products/caire-freestyle-comfort.webp",
     alt: "Caire FreeStyle Comfort portable oxygen concentrator",
     chips: [
       ["Oxygen & CPAP rentals", "/rentals"],
@@ -86,7 +86,7 @@ const TILES = [
     tag: "Extraordinary capability for ICU, transport and MRI teams.",
     theme: "dark",
     pop: "var(--pop-indigo)",
-    image: "/products/hamilton-c1.png",
+    image: "/products/hamilton-c1.webp",
     alt: "Hamilton-C1 ventilator",
     chips: [
       ["All ventilators", "/ventilators"],

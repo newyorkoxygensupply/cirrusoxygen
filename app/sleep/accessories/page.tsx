@@ -6,8 +6,8 @@ import { UVSanitizeShowcase } from "@/components/UVSanitizeShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/accessories" },
-  title: "Sleep Accessories",
-  description: "Masks, tubing, filters, and humidifiers, matched to your machine.",
+  title: "CPAP Masks & Cleaners: ResMed, Philips, F&P",
+  description: "Full face, nasal and nasal pillow CPAP masks from ResMed, Philips and Fisher & Paykel, plus CPAP cleaners. No prescription needed for masks.",
 };
 
 export default function Page() {

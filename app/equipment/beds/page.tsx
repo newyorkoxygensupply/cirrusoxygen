@@ -5,7 +5,7 @@ import { BedGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/equipment/beds" },
-  title: "Beds & Bedroom",
+  title: "Hospital Beds & Bedroom Equipment",
   description: "Hospital beds and bedroom equipment, sourced through our concierge team.",
 };
 

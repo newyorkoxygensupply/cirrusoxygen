@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { metaDescription } from "@/lib/metadata";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GLOSSARY, getGlossaryTerm } from "@/lib/glossary";
@@ -22,8 +23,8 @@ export async function generateMetadata({
   const g = getGlossaryTerm(slug);
   if (!g) return {};
   return {
-    title: `${g.term} — Definition`,
-    description: g.definition[0],
+    title: `${g.term}: Meaning`,
+    description: metaDescription(g.definition[0]),
     alternates: { canonical: `/glossary/${g.slug}` },
   };
 }

@@ -5,8 +5,8 @@ import { Tilt } from "@/components/Tilt";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/compare" },
-  title: "Compare",
-  description: "Side-by-side comparisons of real CIRRUS catalog products, with a written verdict for each pair — not an auto-generated spec dump.",
+  title: "Compare Oxygen Concentrators, CPAP & BiPAP Machines",
+  description: "Oxygen concentrators, CPAP, BiPAP, masks and ventilators compared side by side, with specs, prices and a clear verdict for each pair.",
 };
 
 export default function Page() {

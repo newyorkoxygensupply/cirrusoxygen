@@ -5,8 +5,8 @@ import { BiPAPDualPressureShowcase } from "@/components/BiPAPDualPressureShowcas
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/bipap-apap" },
-  title: "BiPAP & APAP Machines for Sleep Apnea",
-  description: "Bi-level and auto-titrating systems for more complex breathing patterns.",
+  title: "BiPAP Machines for Sale: ResMed, Philips & More",
+  description: "BiPAP, VPAP and ASV machines from ResMed, Philips and Drive DeVilbiss. One self-pay price, no insurance needed. Delivered the next business day.",
 };
 
 export default function Page() {

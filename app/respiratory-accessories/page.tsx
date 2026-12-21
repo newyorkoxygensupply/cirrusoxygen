@@ -13,8 +13,8 @@ import { itemListJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/respiratory-accessories" },
-  title: "Respiratory Accessories",
-  description: "Nebulizers, pulse oximeters, and suction units — the cross-cutting hub for respiratory equipment outside oxygen and sleep.",
+  title: "Nebulizers, Pulse Oximeters & Suction Machines",
+  description: "Compressor and mesh nebulizers, fingertip and wearable pulse oximeters, and portable suction units from Philips, PARI, Omron, Nonin and Masimo.",
 };
 
 export default function Page() {

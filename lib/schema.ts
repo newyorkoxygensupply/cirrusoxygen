@@ -91,7 +91,6 @@ export function productJsonLd(p: Product) {
     manufacturer: { "@type": "Organization", name: p.brand },
     category: CATEGORY_META[p.category].label,
     sku: p.slug,
-    mpn: p.name,
     url,
     ...(p.image ? { image: [`${SITE_URL}${p.image}`] } : {}),
     ...(p.category.startsWith("oxygen")

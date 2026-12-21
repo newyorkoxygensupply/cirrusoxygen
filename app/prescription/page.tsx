@@ -5,7 +5,7 @@ import { VerifyGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/prescription" },
-  title: "Prescription Verification",
+  title: "Prescription for Oxygen & CPAP: How It Works",
   description: "Upload an existing prescription or connect us with your physician. Required by law for every device we sell — typically verified in under two minutes.",
 };
 

@@ -4,8 +4,8 @@ import { DispatchGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/shipping" },
-  title: "Shipping",
-  description: "Delivery timelines, packaging, and coverage areas.",
+  title: "Next-Business-Day Shipping on Oxygen & CPAP Equipment",
+  description: "Orders ship within 24 hours, once any prescription is verified, and arrive the next business day in all 50 states, including Alaska and Hawaii.",
 };
 
 export default function Page() {

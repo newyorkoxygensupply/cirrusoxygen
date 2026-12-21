@@ -6,8 +6,8 @@ import { CONCIERGE_HOURS, CONCIERGE_PHONE_DISPLAY } from "@/lib/concierge";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/concierge" },
-  title: "Concierge",
-  description: "One phone line, one person, for setup help, travel questions, and everything after the sale.",
+  title: "Talk to an Oxygen & CPAP Specialist",
+  description: "One specialist for setup help, travel questions, prescriptions and everything after the sale. Send a message or call 1-877-OXYGEN-5.",
 };
 
 export default function Page() {

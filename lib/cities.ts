@@ -8,6 +8,15 @@ export type City = {
 /** Holds in all 50 states, Alaska and Hawaii included (see /shipping). */
 export const DELIVERY_PROMISE = "Delivered the next business day.";
 
+/** How many city pages search engines may index, largest cities first. The
+ * pages share almost all of their text, which Google's spam policy describes
+ * as doorway pages, so they stay open to visitors but out of the index and the
+ * sitemap. Raise this only for cities whose page says something of its own. */
+export const INDEXED_CITY_COUNT = 0;
+
+export const isIndexedCity = (slug: string) =>
+  CITIES.findIndex((c) => c.slug === slug) < INDEXED_CITY_COUNT;
+
 /** Real US city data (top 935 by population), sourced from a public census-derived
  * dataset — used only for honest nationwide-shipping-coverage pages, never to imply
  * a local office or physical presence CIRRUS doesn't have. */

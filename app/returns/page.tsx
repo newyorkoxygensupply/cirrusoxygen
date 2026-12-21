@@ -4,8 +4,8 @@ import { ReturnGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/returns" },
-  title: "Returns",
-  description: "All sales are final. No returns, no exchanges.",
+  title: "Return Policy & Warranty Claims",
+  description: "All sales are final, with no returns or exchanges. Manufacturer warranty still covers defects. What to confirm before you order.",
 };
 
 export default function Page() {

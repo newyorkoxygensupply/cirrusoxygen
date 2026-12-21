@@ -13,8 +13,8 @@ import { itemListJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/rentals" },
-  title: "Oxygen & CPAP Rentals",
-  description: "Rent portable and home oxygen concentrators, CPAP, and BiPAP machines by the week or month — for travel, recovery, or a trial before you buy.",
+  title: "Rent Oxygen Concentrators, CPAP & BiPAP",
+  description: "Rent portable and home oxygen concentrators, CPAP, and BiPAP machines by the week or month. For travel, recovery or a trial run. Delivered next business day.",
 };
 
 function ProductGrid({ products }: { products: ReturnType<typeof productsByCategory> }) {
@@ -103,8 +103,7 @@ export default function Page() {
           <div>
             <h2 className="text-[14px] font-semibold">Perfect for</h2>
             <p className="mt-2 text-[13px] leading-relaxed text-muted">
-              Travel, cruises, post-surgical recovery, or a trial run before buying. Past
-              4&ndash;6 months of continuous use, purchasing is usually the better value.
+              Travel, cruises, post-surgical recovery, or a trial run before buying. Past two to three months of continuous use, purchasing is usually the better value.
             </p>
           </div>
           <div>
@@ -193,6 +192,9 @@ export default function Page() {
             Oxygen Concentrator Rentals
           </h2>
           <ProductGrid products={oxygenRentals} />
+          <Link href="/rentals/oxygen-concentrators" className="mt-7 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
+            All about oxygen rentals →
+          </Link>
         </div>
       </section>
 
@@ -204,6 +206,9 @@ export default function Page() {
             CPAP & BiPAP Rentals
           </h2>
           <ProductGrid products={cpapRentals} />
+          <Link href="/rentals/cpap-bipap" className="mt-7 inline-block cursor-pointer text-[13px] font-semibold text-link underline underline-offset-2 hover:no-underline">
+            All about CPAP and BiPAP rentals →
+          </Link>
         </div>
       </section>
 

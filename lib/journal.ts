@@ -57,6 +57,9 @@ export const CATEGORIES = [
   "Clinical & Institutional",
 ] as const;
 
+/** "Heart Health" → "heart-health", for /journal/topics/… */
+export const topicSlug = (category: string) => category.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
 export const ARTICLES: Article[] = [
   // ── Oxygen & Respiratory ──────────────────────────────────────────
   // ── Oxygen concentrator cluster (spokes of /oxygen/guide) ─────────
@@ -1395,7 +1398,7 @@ export const ARTICLES: Article[] = [
     title: "Continuous glucose monitors for non-diabetics: worth it?",
     seoTitle: "Continuous glucose monitors for non-diabetics",
     dek: "A device built for diabetes management has become a mainstream wellness product. Here's what the data actually supports for non-diabetic use.",
-    date: "2026-02-29",
+    date: "2026-02-28",
     readTime: "5 min",
     category: "Health Technology",
     body: [
@@ -3619,4 +3622,34 @@ export function getArticle(slug: string) {
 
 export function getArticlesByCategory(category: string) {
   return ARTICLES.filter((a) => a.category === category);
+}
+
+const STOP_WORDS = new Set(
+  "a an and are as at be but by can do does for from how in is it its more most not of on or our than that the their them they this to vs what when which who why with you your actually really explained guide evidence research data shows".split(" ")
+);
+
+const titleWords = (a: Article) =>
+  new Set(
+    `${a.title} ${a.slug.replace(/-/g, " ")}`
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length > 2 && !STOP_WORDS.has(w))
+  );
+
+const WORDS = new Map(ARTICLES.map((a) => [a.slug, titleWords(a)]));
+
+/** Closest articles by shared title words, plus the next one in the same
+ *  category, so every article is linked from at least one other. */
+export function relatedArticles(article: Article, count = 5): Article[] {
+  const mine = WORDS.get(article.slug)!;
+  const sameCategory = ARTICLES.filter((a) => a.category === article.category);
+  const next = sameCategory[(sameCategory.indexOf(article) + 1) % sameCategory.length];
+  const scored = ARTICLES.filter((a) => a !== article && a !== next)
+    .map((a) => {
+      let score = a.category === article.category ? 0.5 : 0;
+      for (const w of WORDS.get(a.slug)!) if (mine.has(w)) score += 1;
+      return { a, score };
+    })
+    .sort((x, y) => y.score - x.score);
+  return [...scored.slice(0, count - 1).map((x) => x.a), ...(next === article ? [] : [next])];
 }

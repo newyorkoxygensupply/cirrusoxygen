@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DELIVERY_PROMISE, CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
+import { DELIVERY_PROMISE, CITIES, getCity, isIndexedCity, stateAbbr, type City } from "@/lib/cities";
 import { PRODUCTS, formatPrice, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
-import { breadcrumbJsonLd, faqJsonLd, howToJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
 export function generateStaticParams() {
   return CITIES.map((c) => ({ slug: c.slug }));
@@ -27,6 +27,7 @@ export async function generateMetadata({
     title: `Oxygen & CPAP Shipping to ${city.city}, ${stateAbbr(city.state)}`,
     description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${DELIVERY_PROMISE.toLowerCase()} Cash-pay, no insurance, no local office required.`,
     alternates: { canonical: `/areas-served/${city.slug}` },
+    ...(isIndexedCity(city.slug) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 
@@ -34,7 +35,7 @@ export async function generateMetadata({
 // without needing per-city curation data we don't have.
 function featuredFor(city: City) {
   const seed = city.slug.split("").reduce((a, c) => a + c.charCodeAt(0), 0);
-  const categories = ["oxygen-portable", "oxygen-stationary", "cpap", "bipap-apap"] as const;
+  const categories = ["oxygen-portable", "oxygen-stationary", "sleep-cpap", "sleep-bipap"] as const;
   return categories
     .map((cat) => {
       const pool = PRODUCTS.filter((p) => p.category === cat && p.price !== null);
@@ -206,16 +207,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     { name: city.city, url: `/areas-served/${city.slug}` },
   ]);
   const faqLd = faqJsonLd(faqs);
-  const howToLd = howToJsonLd(
-    `How Shipping to ${city.city} Works`,
-    HOW_IT_WORKS.map((s) => ({ title: s.title, body: s.body }))
-  );
 
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbsLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToLd) }} />
 
       <div className="border-b border-border px-8 py-4">
         <p className="mx-auto max-w-[1240px] font-mono text-[11px] text-muted-2">

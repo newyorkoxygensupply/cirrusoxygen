@@ -28,10 +28,21 @@ const SECURITY_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
   // Next's built-in /_next/image optimizer isn't available on Cloudflare
   // Workers — serve the (already pre-sized) source files directly instead.
   images: {
     unoptimized: true,
+  },
+  async redirects() {
+    // Pairs of articles that covered the same topic under the same search
+    // title, merged into one so they stop competing with each other.
+    return [
+      { source: "/journal/pursed-lip-breathing-technique-copd-evidence", destination: "/journal/pursed-lip-breathing-technique-how-it-works", permanent: true },
+      { source: "/journal/hiit-vs-steady-state-cardio-fat-loss-comparison", destination: "/journal/hiit-vs-steady-state-cardio-fat-loss", permanent: true },
+      { source: "/journal/continuous-glucose-monitors-non-diabetics-worth-it", destination: "/journal/continuous-glucose-monitors-non-diabetics", permanent: true },
+      { source: "/journal/orthostatic-hypotension-blood-pressure-standing-risk", destination: "/journal/orthostatic-hypotension-older-adults-guide", permanent: true },
+    ];
   },
   async headers() {
     return [

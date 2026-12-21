@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getProductByBase, productsByBase } from "@/lib/products";
 import { productMetadata } from "@/lib/metadata";
 import { ProductDetail } from "@/components/ProductDetail";
+import { ProductLinks } from "@/components/ProductLinks";
 
 const BASE = "/oxygen/portable";
 
@@ -30,5 +31,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const product = getProductByBase(BASE, slug);
   if (!product) return notFound();
-  return <ProductDetail product={product} />;
+  return (
+    <>
+      <ProductDetail product={product} />
+      <ProductLinks product={product} />
+    </>
+  );
 }

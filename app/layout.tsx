@@ -18,11 +18,11 @@ const SITE_NAME = "CIRRUS";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
+    default: "Portable Oxygen Concentrators & CPAP Machines | CIRRUS",
     template: "%s | CIRRUS",
   },
   description:
-    "Portable oxygen concentrators from 2.8 lbs, plus CPAP and BiPAP systems. One clear self-pay price. Ships within 24 hours of verification, delivered the next business day.",
+    "Portable oxygen concentrators from 2.8 lbs, CPAP and BiPAP machines. One clear self-pay price, no insurance needed. Delivered the next business day.",
   alternates: { canonical: SITE_URL },
   manifest: "/site.webmanifest",
   openGraph: {
@@ -30,15 +30,15 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "en_US",
     url: SITE_URL,
-    title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
+    title: "Portable Oxygen Concentrators & CPAP Machines | CIRRUS",
     description:
-      "Portable oxygen from 2.8 lbs. CPAP and BiPAP systems. One clear price. Ships within 24 hours of verification, delivered the next business day.",
+      "Portable oxygen concentrators from 2.8 lbs, CPAP and BiPAP machines. One clear self-pay price, no insurance needed. Delivered the next business day.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
+    title: "Portable Oxygen Concentrators & CPAP Machines | CIRRUS",
     description:
-      "Portable oxygen from 2.8 lbs. CPAP and BiPAP systems. One clear price. Ships within 24 hours of verification, delivered the next business day.",
+      "Portable oxygen concentrators from 2.8 lbs, CPAP and BiPAP machines. One clear self-pay price, no insurance needed. Delivered the next business day.",
   },
   robots: {
     index: true,
