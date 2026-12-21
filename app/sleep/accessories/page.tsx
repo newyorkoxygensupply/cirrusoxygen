@@ -52,8 +52,8 @@ export default function Page() {
             <>
               <p>
                 The Lumin sanitizer is a sealed chamber, a UV-C lamp and a five-minute cycle, with
-                no soaking and no soap. The SoClean 3 takes a different route: a seven-minute
-                activated-oxygen cycle. UV-C sits outside visible light, so the glow shown
+                no soaking and no soap. The SoClean 3 takes a different route: an
+                activated-oxygen cycle of about 75 minutes. UV-C sits outside visible light, so the glow shown
                 here is a stand-in for a wavelength you wouldn&rsquo;t actually see.
               </p>
               <p className="mt-3 text-[13px] text-muted-2">

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "What makes the Fisher & Paykel SleepStyle different from other auto CPAP machines?",
-    "The SleepStyle runs at 26 dBA, among the quieter auto-adjusting CPAP machines CIRRUS carries, with an integrated ThermoSmart humidifier and SensAwake technology that eases pressure when it detects you're waking up, rather than holding full pressure through a wake event.",
+    "The SleepStyle runs at 28 dBA, with an integrated ThermoSmart humidifier and SensAwake technology that eases pressure when it detects you're waking up, rather than holding full pressure through a wake event.",
   ],
   [
     "What's the difference between the Fisher & Paykel Vitera and Brevida masks?",

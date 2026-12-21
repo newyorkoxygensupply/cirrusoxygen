@@ -18,8 +18,8 @@ const FAQS: BrandFaq[] = [
     "Both are neonatal-specific ventilators with volume guarantee and leak compensation for the smallest patients. The VN800 is the newer platform with an 18.3\" touchscreen and added HFO and CPAP modes; the VN500 is the prior-generation unit with the same core neonatal leak-compensation capability.",
   ],
   [
-    "Is the Dräger Savina 300 usable without external gas or power hookups?",
-    "Yes — gas and power independence is the Savina 300's defining feature, driven by its own turbine rather than requiring a wall gas supply, which matters for facilities or transport scenarios without guaranteed central gas lines.",
+    "Does the Dräger Savina 300 need a compressed air supply?",
+    "No. The Savina 300 is driven by its own turbine, so it doesn't need compressed air from the wall. Its internal battery typically lasts 45 minutes, or up to 5 hours with the optional extension, which helps when moving patients or when mains power is interrupted.",
   ],
   [
     "Is a prescription required to buy a Dräger ventilator?",
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Dräger"
       slug="drager"
       heading="Dräger Ventilators"
-      intro="Dräger's full ventilation range — Evita ICU ventilators, the gas-and-power-independent Savina 300, Oxylog transport ventilators, and the Babylog neonatal line — institutional and clinical equipment, not consumer devices. Cash-pay, shipped nationwide."
+      intro="Dräger's full ventilation range — Evita ICU ventilators, the turbine-driven Savina 300, Oxylog transport ventilators, and the Babylog neonatal line — institutional and clinical equipment, not consumer devices. Cash-pay, shipped nationwide."
       categoryOrder={["ventilator"]}
       faqs={FAQS}
     />

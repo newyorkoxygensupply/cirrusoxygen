@@ -15,7 +15,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "What's the difference between the Inogen Rove 6 and Rove 4?",
-    "The Rove 6 is the larger, higher-output unit (up to 6 pulse-dose settings, 6-13 hour battery life) built for users who need more oxygen per breath. The Rove 4 is lighter and more compact (as low as 2.9 lbs) with up to 4 pulse-dose settings — it trades some output for size and weight.",
+    "The Rove 6 is the larger, higher-output unit (up to 6 pulse-dose settings, 6.25-12.75 hours of battery at setting 1) built for users who need more oxygen per breath. The Rove 4 is lighter and more compact (as low as 2.9 lbs) with up to 4 pulse-dose settings — it trades some output for size and weight.",
   ],
   [
     "Does CIRRUS sell refurbished Inogen units?",

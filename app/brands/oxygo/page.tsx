@@ -11,15 +11,15 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "What's the difference between the OxyGo FIT and OxyGo NEXT?",
-    "The FIT is the lighter unit at 4.8 lbs with up to 5 pulse-dose settings and 6.5–13 hours of battery life. The NEXT adds a 6th pulse-dose setting and carries a longer 5-year warranty on the concentrator itself (vs. 3 years on the FIT), at a comparable weight.",
+    "The FIT is the lighter unit at 2.8 lbs, with 3 pulse-dose settings and 2.7 to 5 hours of battery life. The NEXT weighs 4.7 lbs, offers 6 pulse-dose settings and 6.5 to 13 hours of battery life, and carries a longer 5-year warranty on the concentrator itself (vs. 3 years on the FIT).",
   ],
   [
     "Is the OxyGo FIT+ the same as the FIT?",
-    "No — the FIT+ is a separate, smaller model at 2.9 lbs (single battery), with up to 4 pulse-dose settings. It trades some output and battery runtime for a meaningfully lighter unit than the original FIT.",
+    "No — the FIT+ is a separate, newer model at 2.9 lbs (single battery). It adds a 4th pulse-dose setting and runs slightly longer, up to 5.75 hours on the double battery compared with up to 5 on the FIT.",
   ],
   [
     "Are OxyGo concentrators FAA-approved?",
-    "The OxyGo FIT and OxyGo NEXT are listed in our catalog as FAA-approved for in-flight use. We haven't confirmed approval for the FIT+ or NEXT NG, so ask us before you book. Airlines still require advance notice and a physician's letter; check your carrier's specific policy before flying.",
+    "The OxyGo FIT and OxyGo NEXT are listed in our catalog as FAA-approved for in-flight use. The manufacturer states that the FIT+ and NEXT NG meet the FAA's acceptance criteria for use on board aircraft. Airlines still require advance notice and a physician's letter; check your carrier's specific policy before flying.",
   ],
   [
     "Is a prescription required for an OxyGo concentrator?",

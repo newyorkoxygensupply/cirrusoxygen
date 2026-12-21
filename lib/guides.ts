@@ -22,7 +22,7 @@ export const GUIDES: Guide[] = [
     products: [
       { category: "oxygen-portable", slug: "caire-freestyle-comfort", note: "Up to 16 hours on battery, the longest of any portable in our catalog — the strongest pick for long-haul or multi-leg travel days." },
       { category: "oxygen-portable", slug: "inogen-rove-6", note: "A well-established, widely prescribed choice for ambulatory travel use, with broad airline familiarity." },
-      { category: "oxygen-portable", slug: "inogen-rove-4", note: "The lightest option, at 2.9 lbs, if your prescription fits within its 4 pulse settings and you're prioritizing carry weight over maximum runtime." },
+      { category: "oxygen-portable", slug: "inogen-rove-4", note: "A very light option, at 2.9 lbs, if your prescription fits within its 4 pulse settings and you're prioritizing carry weight over maximum runtime." },
     ],
     closing: "Confirm your specific prescription's pulse-dose setting fits the unit you're considering before booking travel, and call your airline 48 hours ahead regardless of which unit you choose.",
   },
@@ -34,7 +34,7 @@ export const GUIDES: Guide[] = [
       "If a concentrator is coming with you most of the day, every pound matters more than it does for occasional travel. This is a different priority ranking than the travel guide above — daily comfort over maximum battery capacity.",
     ],
     products: [
-      { category: "oxygen-portable", slug: "oxygo-fit-plus", note: "2.9 lbs with a single battery — the lightest unit in our current catalog." },
+      { category: "oxygen-portable", slug: "oxygo-fit-plus", note: "2.9 lbs with a single battery and 4 pulse settings, within a tenth of a pound of the lightest unit in our catalog." },
       { category: "oxygen-portable", slug: "inogen-rove-6", note: "A heavier but still genuinely portable option, worth considering if your prescription needs settings beyond what FIT+ offers." },
     ],
     closing: "Weight differences of a pound or two sound minor on paper but are noticeable after a full day of wear — if you can, ask your concierge specialist about a trial period before committing.",
@@ -62,7 +62,7 @@ export const GUIDES: Guide[] = [
     ],
     products: [
       { category: "sleep-travel", slug: "resmed-airmini", note: "The smallest full-featured CPAP in our catalog, with the widest mask-compatibility ecosystem." },
-      { category: "sleep-travel", slug: "transcend-365-auto", note: "Integrated battery for camping or off-grid stays without reliable outlet access." },
+      { category: "sleep-travel", slug: "transcend-365-auto", note: "Heated humidifier built in, with an optional battery (sold separately) for camping or off-grid stays." },
     ],
     closing: "See our full comparison of AirMini vs. Transcend 365 for the detailed tradeoffs.",
   },
@@ -87,8 +87,8 @@ export const GUIDES: Guide[] = [
       "Stationary concentrators split cleanly into two flow classes — 5L units for lower-to-moderate prescriptions, and 10L units for higher-flow needs. Start with your prescribed range, then compare price within that class.",
     ],
     products: [
-      { category: "oxygen-stationary", slug: "philips-everflo-q", note: "5L unit (1–5 LPM), currently our lowest-priced new 5L option." },
-      { category: "oxygen-stationary", slug: "caire-companion-5", note: "5L unit with a slightly lower minimum flow setting (0.5 LPM) than EverFlo Q." },
+      { category: "oxygen-stationary", slug: "philips-everflo-q", note: "5L unit (0.5–5 LPM) at a quiet 40 dBA, currently our lowest-priced new 5L option." },
+      { category: "oxygen-stationary", slug: "caire-companion-5", note: "5L unit with the same 0.5–5 LPM range as the EverFlo Q and a 3-year warranty." },
       { category: "oxygen-stationary", slug: "invacare-platinum-10", note: "10L unit (2–10 LPM), our lower-priced option in the high-flow class." },
       { category: "oxygen-stationary", slug: "caire-newlife-intensity-10", note: "10L unit, the alternative high-flow option if Platinum 10 isn't the right fit." },
     ],
