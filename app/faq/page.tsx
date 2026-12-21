@@ -98,7 +98,7 @@ const FAQ_GROUPS: { heading: string; items: [string, string][] }[] = [
       ],
       [
         "Are your portable concentrators approved for air travel?",
-        "Every portable oxygen concentrator we carry ships with FAA travel documentation. See our glossary entry on FAA-approved oxygen for exactly what that documentation covers.",
+        "Many are. Look for \"FAA travel-approved\" on the product page, and ask your concierge specialist about any model that doesn't show it. Our glossary entry on FAA-approved oxygen explains what approval covers.",
       ],
       [
         "What's the difference between CPAP, BiPAP, and APAP?",

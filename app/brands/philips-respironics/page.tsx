@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FAQS: BrandFaq[] = [
   [
     "Is the Philips SimplyGo still available new?",
-    "No — the SimplyGo and SimplyGo Mini portable concentrators are manufacturer-discontinued, which CIRRUS discloses directly on each listing. Units sold are from remaining authorized-channel inventory or refurbished stock, not new manufacturer production.",
+    "No — the SimplyGo and SimplyGo Mini portable concentrators are manufacturer-discontinued, which CIRRUS discloses directly on each listing. Units sold are from remaining inventory or refurbished stock, not new manufacturer production.",
   ],
   [
     "What's the difference between the Philips EverFlo and EverFlo Q?",

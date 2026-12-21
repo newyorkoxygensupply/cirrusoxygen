@@ -15,7 +15,7 @@ export default function Page() {
         graphic={<DispatchGraphic />}
         eyebrow="Support"
         title="Shipping"
-        intro="Every order ships in unmarked packaging with signature confirmation, and every Rx-gated device is fully charged and setup-tested before it leaves our facility."
+        intro="Every order ships in unmarked packaging with signature confirmation, once your prescription is verified."
       />
 
       <StatRow
@@ -42,8 +42,7 @@ export default function Page() {
       <EditorialSection heading="Packaging & discretion">
         <p>
           All packaging ships unmarked — no manufacturer logos, no medical-supply branding on the
-          exterior box. Devices arrive charged, powered on, and setup-tested at the facility before
-          they leave, so the first thing you do on delivery is use it, not troubleshoot it.
+          exterior box. Need a hand setting up? Your concierge specialist is a call away.
         </p>
       </EditorialSection>
 

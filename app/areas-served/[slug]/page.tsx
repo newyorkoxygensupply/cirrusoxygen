@@ -49,14 +49,14 @@ const CATEGORY_BLOCKS = [
     title: "Portable & Stationary Oxygen",
     href: "/oxygen",
     copy: (c: City) =>
-      `FAA-approved portable concentrators and high-flow stationary units, verified for prescription and shipped directly to ${c.city} addresses.`,
+      `Portable concentrators, including FAA-approved models, and high-flow stationary units, verified for prescription and shipped directly to ${c.city} addresses.`,
   },
   {
     key: "sleep",
     title: "CPAP & BiPAP Therapy",
     href: "/sleep",
     copy: (c: City) =>
-      `Auto-adjusting CPAP, BiPAP/APAP, and full mask fittings — the same authorized-channel units, shipped to ${c.city} with concierge setup support.`,
+      `Auto-adjusting CPAP, BiPAP/APAP, and full mask fittings — shipped to ${c.city} with concierge setup support.`,
   },
   {
     key: "ventilators",
@@ -84,9 +84,9 @@ const CATEGORY_MODULES = [
     href: "/oxygen",
     linkLabel: "Shop Oxygen Concentrators",
     body: (c: City) =>
-      `Patients in ${c.city} order oxygen from CIRRUS for the same reason patients everywhere do: authorized-channel inventory, real prescription verification, and a concierge line that doesn't disappear after checkout. Portable units ship for travel and daily mobility; stationary units ship for overnight and high-flow needs.`,
+      `Patients in ${c.city} order oxygen from CIRRUS for the same reason patients everywhere do: one clear price, real prescription verification, and a concierge line that doesn't disappear after checkout. Portable units ship for travel and daily mobility; stationary units ship for overnight and high-flow needs.`,
     points: [
-      "FAA-approved portable concentrators, cleared for air travel",
+      "Portable concentrators, including FAA-approved models for air travel",
       "High-flow stationary units for continuous overnight use",
       "Battery, cannula, and filter accessories shipped alongside the unit",
       "Prescription verified once — reorders don't repeat the process",
@@ -117,7 +117,7 @@ const CATEGORY_MODULES = [
       "For clinicians and home-care patients who need equipment outside a hospital procurement network, CIRRUS carries invasive and non-invasive ventilators from the industry's leading manufacturers — the same units used in ICUs and long-term care, available direct.",
     points: [
       "Invasive and non-invasive ventilator models",
-      "Manufacturer-authorized inventory, not gray-market imports",
+      "Models from Hamilton Medical, Dräger, Getinge, Mindray and Zoll",
       "Clinical specification sheets available before you order",
       "Concierge support for institutional and home-care setup questions",
     ],
@@ -166,7 +166,7 @@ function faqFor(city: City): [string, string][] {
   return [
     [
       `Does CIRRUS have a physical location in ${city.city}?`,
-      `No. CIRRUS ships nationwide from authorized-channel inventory rather than operating local branches. What reaches ${city.city} is the same equipment, prescription verification, and concierge support every order gets — delivered by carrier instead of a storefront.`,
+      `No. CIRRUS ships nationwide rather than operating local branches. What reaches ${city.city} is the same equipment, prescription verification, and concierge support every order gets — delivered by carrier instead of a storefront.`,
     ],
     [
       `How fast does an order ship to ${city.city}?`,
@@ -237,8 +237,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </h1>
           <p className="mx-auto mt-5 max-w-[58ch] text-[15px] leading-relaxed text-muted">
             CIRRUS doesn&rsquo;t have a local office in {city.city} — nobody does this well by
-            having a storefront on every block. What reaches {city.city} in 48 hours is the same
-            authorized-channel inventory, the same prescription verification, and the same
+            having a storefront on every block. What reaches {city.city} in 48 hours is the same equipment, the same prescription verification, and the same
             concierge line every other order gets, shipped by carrier rather than a local branch.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">

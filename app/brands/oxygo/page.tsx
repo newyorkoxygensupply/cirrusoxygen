@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/oxygo" },
   title: "OxyGo Portable Oxygen Concentrators",
   description:
-    "The OxyGo lineup CIRRUS carries: FIT, FIT+, NEXT, and NEXT NG portable concentrators. FAA-approved, cash-pay, ships in 48 hours.",
+    "The OxyGo lineup CIRRUS carries: FIT, FIT+, NEXT, and NEXT NG portable concentrators. Cash-pay, ships in 48 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -19,7 +19,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Are OxyGo concentrators FAA-approved?",
-    "Yes — every current OxyGo model CIRRUS carries is on the FAA's approved portable oxygen concentrator list for in-flight use. Airlines still require advance notice and a physician's letter; check your carrier's specific policy before flying.",
+    "The OxyGo FIT and OxyGo NEXT are listed in our catalog as FAA-approved for in-flight use. We haven't confirmed approval for the FIT+ or NEXT NG, so ask us before you book. Airlines still require advance notice and a physician's letter; check your carrier's specific policy before flying.",
   ],
   [
     "Is a prescription required for an OxyGo concentrator?",
@@ -37,7 +37,7 @@ export default function Page() {
       brand="OxyGo"
       slug="oxygo"
       heading="OxyGo Portable Oxygen Concentrators"
-      intro="OxyGo builds compact, FAA-approved portable concentrators across four current models — FIT, FIT+, NEXT, and NEXT NG — sized for daily carry rather than home continuous-flow use. Cash-pay, shipped nationwide in 48 hours."
+      intro="OxyGo builds compact portable concentrators across four current models — FIT, FIT+, NEXT, and NEXT NG — sized for daily carry rather than home continuous-flow use. Cash-pay, shipped nationwide in 48 hours."
       categoryOrder={["oxygen-portable"]}
       faqs={FAQS}
     />

@@ -49,8 +49,7 @@ export default function Page() {
           <a href="/returns" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             Returns
           </a>{" "}
-          page for details. Manufacturer warranties apply as stated on each product page and are
-          registered under CIRRUS as the authorized seller.
+          page for details. Manufacturer warranties apply as stated on each product page.
         </p>
       </EditorialSection>
 

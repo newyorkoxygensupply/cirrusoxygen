@@ -161,7 +161,7 @@ export function SearchClient() {
               <Link href="/concierge" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
                 Ask concierge
               </Link>{" "}
-              — if it exists through authorized channels, they can source it.
+              and a specialist will help you find it.
             </p>
           )}
 

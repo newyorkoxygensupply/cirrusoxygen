@@ -7,7 +7,7 @@ import { PuritySpectrumShowcase } from "@/components/PuritySpectrumShowcase";
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/stationary" },
   title: "Home Stationary Oxygen Concentrators",
-  description: "Home oxygen concentrators with continuous flow up to 10 LPM, from 8.5 lbs. New and refurbished, one self-pay price, 48-hour delivery once verified.",
+  description: "Home oxygen concentrators with continuous flow up to 10 LPM, from 8.5 lbs. New and refurbished, one self-pay price. Ships within 48 hours once verified.",
 };
 
 export default function Page() {

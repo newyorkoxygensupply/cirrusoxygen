@@ -53,7 +53,7 @@ function faqForProduct(p: Product): [string, string][] {
   } else if (p.badge === "Discontinued") {
     faqs.push([
       `Is the ${p.name} still in production?`,
-      `No — this model is manufacturer-discontinued. What's listed is final inventory, not authorized-new stock, and manufacturer warranty support may be shorter or unavailable. Ask your concierge specialist for this unit's exact terms.`,
+      `No — this model is manufacturer-discontinued. What's listed is final inventory, and manufacturer warranty support may be shorter or unavailable. Ask your concierge specialist for this unit's exact terms.`,
     ]);
   }
 
@@ -261,7 +261,7 @@ export function ProductDetail({ product }: { product: Product }) {
               </svg>
               <span>
                 <strong className="text-text">Manufacturer-discontinued.</strong> This model is no
-                longer produced — what you see is final inventory, not authorized-new stock.
+                longer produced — what you see is final inventory.
                 Manufacturer warranty support may be shorter or unavailable; ask your concierge
                 specialist for this unit&rsquo;s exact warranty terms before ordering.
               </span>

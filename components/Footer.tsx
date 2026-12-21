@@ -99,7 +99,7 @@ export function Footer() {
           {/* ── Manufacturer strip — every brand actually in the catalog ── */}
           <div className="mt-14 border-t border-border pt-8">
             <p className="font-mono text-[10px] tracking-[0.1em] text-muted-2 uppercase">
-              Authorized inventory from
+              Equipment from
             </p>
             <p className="mt-3 flex flex-wrap gap-x-7 gap-y-2 font-mono text-[12px] tracking-[0.03em] text-muted">
               {BRANDS.map((b) =>

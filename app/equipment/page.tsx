@@ -16,7 +16,7 @@ export default function Page() {
         graphic={<EquipmentGraphic />}
         eyebrow="Secondary catalog"
         title="Other equipment, sourced on request."
-        intro="Oxygen and sleep systems are what we test, stock, and stand behind. For other DME categories, our concierge team sources from vetted partners — the catalog below is where those requests start."
+        intro="Oxygen and sleep systems are our specialty. Need something else? Tell our concierge team, and they will help you find it."
       />
       <section className="grid grid-cols-1 border-b border-border sm:grid-cols-2">
         <Link

@@ -184,7 +184,7 @@ export default function Page() {
           <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {[
               { label: "All Ventilators", href: "/ventilators", desc: "21 units across ICU, transport, MRI, and neonatal — Hamilton, Dräger, Getinge, Mindray, Zoll." },
-              { label: "The Standard", href: "/the-standard", desc: "Our sourcing policy: authorized channels only, at every price point." },
+              { label: "The Standard", href: "/the-standard", desc: "Published specs, clear prices and one specialist for your order." },
               { label: "Institutional Concierge", href: "/concierge", desc: "Fleet quotes, service arrangements, and consumables planning, brand by brand." },
             ].map((s) => (
               <Tilt key={s.href}>

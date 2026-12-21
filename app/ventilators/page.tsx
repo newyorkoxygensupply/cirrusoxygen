@@ -5,7 +5,7 @@ import { BreathCycleShowcase } from "@/components/BreathCycleShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ventilators" },
-  title: "ICU & Home Ventilators, Authorized Channel",
+  title: "ICU, Transport & Home Ventilators",
   description: "ICU, transport, and MRI-compatible mechanical ventilators from Hamilton Medical, Dräger, Getinge, Mindray, and Zoll.",
 };
 

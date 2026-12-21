@@ -99,7 +99,7 @@ const TILES = [
 const STEPS = [
   ["Choose.", "Find the one that fits your life. The price on the page is the price at checkout."],
   ["We verify.", "Upload your prescription, or have your physician’s office confirm it with us. It’s required by law, and we make it simple."],
-  ["It ships.", "At your door in 48 hours once your prescription clears. Discreet packaging, and a concierge line for three years."],
+  ["It ships.", "Out the door within 48 hours once your prescription clears. Discreet packaging, and a concierge line for three years."],
 ];
 
 const SCIENCE = [
@@ -182,7 +182,7 @@ export default function Home() {
             </span>
           </h1>
           <p className="cx-sub">
-            Powerful oxygen and sleep systems. One clear self-pay price. At your door in 48 hours once your prescription clears.
+            Powerful oxygen and sleep systems. One clear self-pay price. Ships within 48 hours once your prescription clears.
           </p>
           <ShopAsk />
           <p className="cx-link">
