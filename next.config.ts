@@ -50,7 +50,7 @@ const nextConfig: NextConfig = {
       },
       {
         // Marketing homepage has no per-request personalization (no
-        // cookies/headers() reads) — safe to let Vercel's edge cache it and
+        // cookies/headers() reads) — safe to let the edge cache it and
         // revalidate in the background instead of every hit going to origin.
         source: "/",
         headers: [
