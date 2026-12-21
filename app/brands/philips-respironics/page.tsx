@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/philips-respironics" },
   title: "Philips Respironics Oxygen, CPAP & Ventilators",
   description:
-    "Philips Respironics equipment CIRRUS carries: DreamStation CPAP/BiPAP, EverFlo stationary oxygen, SimplyGo portable oxygen (discontinued, still supported), and the Trilogy Evo ventilator. Cash-pay, ships in 48 hours.",
+    "Philips Respironics equipment CIRRUS carries: DreamStation CPAP/BiPAP, EverFlo stationary oxygen, SimplyGo portable oxygen (discontinued, still supported), and the Trilogy Evo ventilator. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Philips Respironics equipment nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification where one is required. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification where one is required, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Philips Respironics"
       slug="philips-respironics"
       heading="Philips Respironics Equipment"
-      intro="Philips Respironics spans sleep, oxygen, and clinical ventilation: the DreamStation CPAP/BiPAP line, EverFlo stationary oxygen concentrators, the now-discontinued-but-still-available SimplyGo portable line, and the Trilogy Evo ventilator. Cash-pay, shipped nationwide in 48 hours."
+      intro="Philips Respironics spans sleep, oxygen, and clinical ventilation: the DreamStation CPAP/BiPAP line, EverFlo stationary oxygen concentrators, the now-discontinued-but-still-available SimplyGo portable line, and the Trilogy Evo ventilator. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={[
         "sleep-cpap",
         "sleep-bipap",

@@ -6,8 +6,8 @@ import { AHITimelineShowcase } from "@/components/AHITimelineShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/cpap" },
-  title: "CPAP Machines — Ships in 48 Hours",
-  description: "CPAP machines from ResMed, Philips and Fisher & Paykel, including travel models from 0.66 lbs. One self-pay price. Ships within 48 hours once verified.",
+  title: "CPAP Machines — Ships in 24 Hours",
+  description: "CPAP machines from ResMed, Philips and Fisher & Paykel, including travel models from 0.66 lbs. One self-pay price. Ships within 24 hours once verified, delivered next business day.",
 };
 
 export default function Page() {

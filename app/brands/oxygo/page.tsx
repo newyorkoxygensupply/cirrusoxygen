@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/oxygo" },
   title: "OxyGo Portable Oxygen Concentrators",
   description:
-    "The OxyGo lineup CIRRUS carries: FIT, FIT+, NEXT, and NEXT NG portable concentrators. Cash-pay, ships in 48 hours.",
+    "The OxyGo lineup CIRRUS carries: FIT, FIT+, NEXT, and NEXT NG portable concentrators. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship OxyGo concentrators nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="OxyGo"
       slug="oxygo"
       heading="OxyGo Portable Oxygen Concentrators"
-      intro="OxyGo builds compact portable concentrators across four current models — FIT, FIT+, NEXT, and NEXT NG — sized for daily carry rather than home continuous-flow use. Cash-pay, shipped nationwide in 48 hours."
+      intro="OxyGo builds compact portable concentrators across four current models — FIT, FIT+, NEXT, and NEXT NG — sized for daily carry rather than home continuous-flow use. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["oxygen-portable"]}
       faqs={FAQS}
     />

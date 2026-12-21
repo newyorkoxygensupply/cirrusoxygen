@@ -24,7 +24,7 @@ export default function Page() {
         items={[
           [String(PRODUCTS.length), "Devices and accessories"],
           [String(new Set(PRODUCTS.map((p) => p.brand)).size), "Manufacturers"],
-          ["48 hr", "Order to ship, once verified"],
+          ["24 hr", "To ship, once verified"],
           ["1", "Specialist for your order"],
         ]}
       />

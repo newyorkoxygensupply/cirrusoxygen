@@ -60,7 +60,7 @@ const FAQ_GROUPS: { heading: string; items: [string, string][] }[] = [
     items: [
       [
         "How fast does an order ship?",
-        "Orders ship within 48 hours of prescription verification clearing, not 48 hours of order placement. Continental US delivery then typically runs 2–5 business days.",
+        "Everything ships within 24 hours and arrives the next business day in the continental US. If your item needs a prescription, the clock starts once it is verified.",
       ],
       [
         "Does CIRRUS ship to all 50 states?",

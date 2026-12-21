@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PRODUCTS, formatPrice, productHref, getProduct, productsByBase, type Category, type Product } from "@/lib/products";
 import { pitchFor } from "@/lib/pitch";
-import { CITIES } from "@/lib/cities";
+import { CITIES, isContinental } from "@/lib/cities";
 import { ARTICLES } from "@/lib/journal";
 import { SUPPORT_PHONE, SUPPORT_PHONE_HREF } from "@/lib/nav";
 import { ShopAsk } from "@/components/ShopAsk";
@@ -23,12 +23,14 @@ const spotlightProducts = spotlightSlugs
   .filter((p): p is NonNullable<typeof p> => Boolean(p));
 const sampleCities = CITIES.slice(0, 10);
 
+const NEXT_DAY_CITIES = CITIES.filter((c) => isContinental(c.state)).length;
+
 // Derived from the live data files so the figures can never go stale.
 const BRANDS = Array.from(new Set(PRODUCTS.map((p) => p.brand))).sort();
 const NUMBERS: [number, string][] = [
   [PRODUCTS.length, "devices and accessories"],
   [BRANDS.length, "manufacturers"],
-  [CITIES.length, "US cities with 48-hour delivery"],
+  [NEXT_DAY_CITIES, "US cities with next-business-day delivery"],
   [ARTICLES.length, "journal articles, sourced and cited"],
 ];
 
@@ -99,7 +101,7 @@ const TILES = [
 const STEPS = [
   ["Choose.", "Find the one that fits your life. The price on the page is the price at checkout."],
   ["We verify.", "Upload your prescription, or have your physician’s office confirm it with us. It’s required by law, and we make it simple."],
-  ["It ships.", "Out the door within 48 hours once your prescription clears. Discreet packaging, and a concierge line for three years."],
+  ["It ships.", "Out the door within 24 hours once your prescription clears. At yours the next business day. Discreet packaging, and a concierge line for three years."],
 ];
 
 const SCIENCE = [
@@ -134,7 +136,7 @@ const SCIENCE = [
 ];
 
 const REASONS = [
-  ["Speed", "Orders ship in 48 hours. Insurance authorization alone often takes longer than that."],
+  ["Speed", "Orders ship within 24 hours and arrive the next business day. Insurance authorization alone often takes longer than that."],
   ["Privacy", "No claim is filed, which means no record with your carrier of what you purchased or why."],
   ["Clarity", "The price on the page is the price at checkout. No adjudication, no surprise balance later."],
 ];
@@ -182,7 +184,7 @@ export default function Home() {
             </span>
           </h1>
           <p className="cx-sub">
-            Powerful oxygen and sleep systems. One clear self-pay price. Ships within 48 hours once your prescription clears.
+            Powerful oxygen and sleep systems. One clear self-pay price. Ships within 24 hours once your prescription clears, delivered the next business day.
           </p>
           <ShopAsk />
           <p className="cx-link">
@@ -396,7 +398,7 @@ export default function Home() {
 
       <section className="cx-light pb-[clamp(4.5rem,11vw,9rem)]">
         <div className="cx-in cx-center">
-          <h2 className="cx-h2 rv">Shipped to {CITIES.length} cities in 48 hours.</h2>
+          <h2 className="cx-h2 rv">{NEXT_DAY_CITIES} cities. Next business day.</h2>
           <p className="cx-lede rv">
             Big city or small town, you get the same selection, the same price and the same
             specialist on the line.

@@ -69,7 +69,9 @@ function faqForProduct(p: Product): [string, string][] {
 
   faqs.push([
     `How fast will the ${p.name} ship?`,
-    `Standard continental delivery is 48 hours from the time prescription verification clears.`,
+    p.rxRequired
+      ? `It ships within 24 hours of your prescription being verified, and arrives the next business day in the continental US.`
+      : `It ships within 24 hours, and arrives the next business day in the continental US.`,
   ]);
 
   return faqs;
@@ -269,7 +271,8 @@ export function ProductDetail({ product }: { product: Product }) {
           )}
 
           <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-6 font-mono text-[11px] text-muted-2 uppercase">
-            <span>48-hr shipping</span>
+            <span>Ships in 24 hours</span>
+            <span>Next-business-day delivery</span>
             <span>3-yr concierge line</span>
             <span>Unmarked packaging</span>
             <span>HSA/FSA eligible</span>

@@ -38,7 +38,7 @@ export function GET() {
 ## Company Policy
 - [Why Cash-Pay](${SITE_URL}/why-cash-pay): CIRRUS does not bill insurance, Medicaid, or Medicare, by design.
 - [Prescription Verification](${SITE_URL}/prescription): How and why a prescription is verified before any Rx-gated device ships.
-- [Shipping](${SITE_URL}/shipping): 48-hour ship time after verification; nationwide coverage, no local offices.
+- [Shipping](${SITE_URL}/shipping): Ships within 24 hours of verification; next-business-day delivery in the continental US; nationwide coverage, no local offices.
 - [Returns](${SITE_URL}/returns): All sales are final — no returns, no exchanges. Manufacturer defect warranty handled separately.
 - [The Standard](${SITE_URL}/the-standard): Published specs, one clear price, plain labels on refurbished and discontinued units, and one specialist per order.
 

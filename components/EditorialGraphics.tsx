@@ -54,7 +54,7 @@ export function VerifyGraphic() {
   );
 }
 
-// Package with motion lines — 48-hour dispatch.
+// Package with motion lines — 24-hour dispatch.
 export function DispatchGraphic() {
   return (
     <Dial>

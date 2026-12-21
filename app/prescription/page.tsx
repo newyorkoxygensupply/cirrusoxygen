@@ -13,7 +13,7 @@ const STEPS: [string, string][] = [
   ["Add items to cart", "Select the oxygen or sleep system your physician has prescribed."],
   ["Upload or e-verify", "At checkout, upload a photo or PDF of your prescription — or skip and let us contact your physician's office directly."],
   ["We verify", "Our clinical team confirms the prescription matches the device class and flow/pressure setting ordered, typically within two hours during business hours."],
-  ["Order ships", "Once verified, your concierge specialist calls to finalize payment and your order ships within 48 hours."],
+  ["Order ships", "Once verified, your concierge specialist calls to finalize payment and your order ships within 24 hours, for delivery the next business day."],
 ];
 
 export default function Page() {

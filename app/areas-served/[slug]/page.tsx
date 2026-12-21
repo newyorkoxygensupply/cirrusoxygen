@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
+import { deliveryPromise, CITIES, getCity, stateAbbr, type City } from "@/lib/cities";
 import { PRODUCTS, formatPrice, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd, howToJsonLd } from "@/lib/schema";
@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!city) return {};
   return {
     title: `Oxygen & CPAP Shipping to ${city.city}, ${stateAbbr(city.state)}`,
-    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state} in 48 hours — cash-pay, no insurance, no local office required.`,
+    description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${deliveryPromise(city.state).toLowerCase()} Cash-pay, no insurance, no local office required.`,
     alternates: { canonical: `/areas-served/${city.slug}` },
   };
 }
@@ -129,7 +129,7 @@ const CATEGORY_MODULES = [
     href: "/respiratory-accessories",
     linkLabel: "Shop Accessories",
     body: (c: City) =>
-      `The parts that run out between deliveries — nebulizer sets, pulse oximeters, batteries, mask cushions — ship to ${c.city} on the same 48-hour timeline as a full device order, so a worn part doesn't become a delay in therapy.`,
+      `The parts that run out between deliveries — nebulizer sets, pulse oximeters, batteries, mask cushions — ship to ${c.city} on the same fast timeline as a full device order, so a worn part doesn't become a delay in therapy.`,
     points: [
       "Nebulizers and pulse oximeters",
       "Replacement batteries and carrying cases",
@@ -152,7 +152,7 @@ const HOW_IT_WORKS = [
   },
   {
     step: "03",
-    title: "Shipped in 48 hours",
+    title: "Shipped within 24 hours",
     body: "Once verification clears, your order ships by carrier in unmarked packaging — no local warehouse needed.",
   },
   {
@@ -170,7 +170,7 @@ function faqFor(city: City): [string, string][] {
     ],
     [
       `How fast does an order ship to ${city.city}?`,
-      `Standard continental delivery is 48 hours from the time prescription verification clears, using the same carrier network that serves the rest of ${city.state}.`,
+      `Orders ship within 24 hours of prescription verification. ${deliveryPromise(city.state)}`,
     ],
     [
       `Do I need a prescription to order oxygen or CPAP equipment?`,
@@ -237,7 +237,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </h1>
           <p className="mx-auto mt-5 max-w-[58ch] text-[15px] leading-relaxed text-muted">
             CIRRUS doesn&rsquo;t have a local office in {city.city} — nobody does this well by
-            having a storefront on every block. What reaches {city.city} in 48 hours is the same equipment, the same prescription verification, and the same
+            having a storefront on every block. What reaches {city.city} is the same equipment, the same prescription verification, and the same
             concierge line every other order gets, shipped by carrier rather than a local branch.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -345,7 +345,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="grid grid-cols-1 border-b border-border sm:grid-cols-3">
         {[
-          ["48-Hour Shipping", `Standard continental delivery to ${city.state}, once prescription verification clears.`],
+          ["Ships Within 24 Hours", `${deliveryPromise(city.state)} The clock starts once your prescription is verified.`],
           ["No Local Office Needed", `We ship directly to ${city.city} addresses — no branch visit, no waiting room.`],
           ["Same Concierge Line", "One specialist handles your order end to end, wherever it ships."],
         ].map(([k, v]) => (

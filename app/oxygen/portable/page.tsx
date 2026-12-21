@@ -7,7 +7,7 @@ import { BatteryCellShowcase } from "@/components/BatteryCellShowcase";
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/portable" },
   title: "FAA-Approved Portable Oxygen Concentrators",
-  description: "Lightweight portable oxygen concentrators from 2.9 lbs, with up to 16 hours of battery and FAA-approved models. One self-pay price. Ships within 48 hours once verified.",
+  description: "Lightweight portable oxygen concentrators from 2.9 lbs, with up to 16 hours of battery and FAA-approved models. One self-pay price. Ships within 24 hours once verified, delivered next business day.",
 };
 
 export default function Page() {

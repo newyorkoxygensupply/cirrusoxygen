@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | CIRRUS",
   },
   description:
-    "Portable oxygen concentrators from 2.9 lbs, plus CPAP and BiPAP systems. One clear self-pay price. Ships within 48 hours once your prescription is verified.",
+    "Portable oxygen concentrators from 2.9 lbs, plus CPAP and BiPAP systems. One clear self-pay price. Ships within 24 hours of verification, delivered the next business day.",
   alternates: { canonical: SITE_URL },
   manifest: "/site.webmanifest",
   openGraph: {
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
     description:
-      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price. Ships within 48 hours once your prescription is verified.",
+      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price. Ships within 24 hours of verification, delivered the next business day.",
   },
   twitter: {
     card: "summary_large_image",
     title: "CIRRUS | Portable Oxygen Concentrators & CPAP/BiPAP Systems",
     description:
-      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price. Ships within 48 hours once your prescription is verified.",
+      "Portable oxygen from 2.9 lbs. CPAP and BiPAP systems. One clear price. Ships within 24 hours of verification, delivered the next business day.",
   },
   robots: {
     index: true,

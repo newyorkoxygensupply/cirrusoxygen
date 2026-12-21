@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/drive-devilbiss" },
   title: "Drive DeVilbiss Oxygen & CPAP Equipment",
   description:
-    "The Drive DeVilbiss lineup CIRRUS carries: iGo2 portable oxygen, the 525DS stationary concentrator, and the IntelliPAP CPAP/bilevel line, new and refurbished. Cash-pay, ships in 48 hours.",
+    "The Drive DeVilbiss lineup CIRRUS carries: iGo2 portable oxygen, the 525DS stationary concentrator, and the IntelliPAP CPAP/bilevel line, new and refurbished. Cash-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Drive DeVilbiss equipment nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Drive DeVilbiss"
       slug="drive-devilbiss"
       heading="Drive DeVilbiss Equipment"
-      intro="Drive DeVilbiss covers oxygen and sleep therapy in one catalog: the iGo2 portable concentrator, the 525DS stationary concentrator, and the IntelliPAP CPAP and auto-bilevel machines — new and refurbished. Cash-pay, shipped nationwide in 48 hours."
+      intro="Drive DeVilbiss covers oxygen and sleep therapy in one catalog: the iGo2 portable concentrator, the 525DS stationary concentrator, and the IntelliPAP CPAP and auto-bilevel machines — new and refurbished. Cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["oxygen-portable", "oxygen-stationary", "sleep-cpap", "sleep-bipap"]}
       faqs={FAQS}
     />

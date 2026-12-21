@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/inogen" },
   title: "Inogen Oxygen Concentrators — Portable & Stationary",
   description:
-    "Every current Inogen model, cash-pay: Rove 6, Rove 4, One G5, At Home GS-100, Voxi 5, refurbished units, batteries, and rentals. Ships nationwide in 48 hours.",
+    "Every current Inogen model, cash-pay: Rove 6, Rove 4, One G5, At Home GS-100, Voxi 5, refurbished units, batteries, and rentals. Ships within 24 hours, delivered the next business day.",
 };
 
 const FAQS: BrandFaq[] = [
@@ -27,7 +27,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "Does CIRRUS ship Inogen concentrators nationwide?",
-    "Yes — orders ship across the continental United States, typically within 48 hours of prescription verification. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
+    "Yes — orders ship across the continental United States, within 24 hours of prescription verification, and arrive the next business day. CIRRUS is a cash-pay retailer only: no insurance, Medicaid, or Medicare billing.",
   ],
 ];
 
@@ -37,7 +37,7 @@ export default function Page() {
       brand="Inogen"
       slug="inogen"
       heading="Inogen Oxygen Concentrators"
-      intro="Inogen builds some of the lightest FAA-approved portable concentrators on the market, alongside the At Home GS-100 and Voxi 5 stationary units. CIRRUS carries the full current lineup — new and refurbished — cash-pay, shipped nationwide in 48 hours."
+      intro="Inogen builds some of the lightest FAA-approved portable concentrators on the market, alongside the At Home GS-100 and Voxi 5 stationary units. CIRRUS carries the full current lineup — new and refurbished — cash-pay, shipped within 24 hours and delivered the next business day."
       categoryOrder={["oxygen-portable", "oxygen-stationary", "oxygen-accessory", "oxygen-rental"]}
       faqs={FAQS}
     />

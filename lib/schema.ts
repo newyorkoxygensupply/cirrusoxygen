@@ -30,8 +30,8 @@ function noReturnsPolicy() {
   };
 }
 
-// Real /shipping page facts only: ships within 48 hours of Rx verification
-// (handling 0-2 days), continental US transit 2-5 business days. No
+// Real /shipping page facts only: ships within 24 hours of Rx verification
+// (handling 0-1 days), continental US delivery the next business day. No
 // shippingRate — no page on the site discloses a shipping cost, and a
 // fabricated $0 or estimate would be a false claim. Google's shipping
 // rich-result badge wants a rate, so this is semantic value without the
@@ -42,8 +42,8 @@ function offerShippingDetails() {
     shippingDestination: { "@type": "DefinedRegion", addressCountry: "US" },
     deliveryTime: {
       "@type": "ShippingDeliveryTime",
-      handlingTime: { "@type": "QuantitativeValue", minValue: 0, maxValue: 2, unitCode: "DAY" },
-      transitTime: { "@type": "QuantitativeValue", minValue: 2, maxValue: 5, unitCode: "DAY" },
+      handlingTime: { "@type": "QuantitativeValue", minValue: 0, maxValue: 1, unitCode: "DAY" },
+      transitTime: { "@type": "QuantitativeValue", minValue: 1, maxValue: 1, unitCode: "DAY" },
     },
   };
 }
