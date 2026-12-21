@@ -177,9 +177,9 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "ventilator",
     slugB: "zoll-emv-plus",
     verdict: [
-      "Same manufacturer, same transport-ventilator category, close in weight (13 lbs for the Z Vent 731, 12.5 lbs for the EMV+) and both military-rated — Z Vent 731 to MIL-STD-810, EMV+ to the more recent MIL-STD-810G revision.",
-      "The EMV+ data sheet discloses two transport-specific numbers the Z Vent 731's listing doesn't: 10+ hours of battery life and a 15,000 ft altitude rating. That's a real, documented difference — not a claim that the Z Vent 731 lacks those capabilities, only that its current spec sheet doesn't state them.",
-      "If altitude rating or a specific battery runtime figure is a hard procurement requirement, the EMV+'s disclosed specs answer that directly. Otherwise both are comparable EMS/fire-service-ready transport ventilators from the same product family.",
+      "Same manufacturer, same transport-ventilator category, the same 9.7 lb weight and the same 10-hour battery, and both tested to MIL-STD-810F.",
+      "The EMV+ data sheet publishes automatic altitude compensation up to 25,000 ft. The Z Vent material we checked doesn't state an altitude figure. That doesn't mean the Z Vent 731 lacks the capability, only that you should confirm it before relying on it.",
+      "If an altitude rating is a hard procurement requirement, the EMV+'s published figure answers that directly. Otherwise both are comparable EMS/fire-service-ready transport ventilators from the same product family.",
     ],
   },
 ];

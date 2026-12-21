@@ -15,7 +15,7 @@ const FAQS: BrandFaq[] = [
   ],
   [
     "What's the difference between the Dräger Babylog VN800 and VN500?",
-    "Both are neonatal-specific ventilators with volume guarantee and leak compensation for the smallest patients. The VN800 is the newer platform with an 18.3\" touchscreen and added HFO and CPAP modes; the VN500 is the prior-generation unit with the same core neonatal leak-compensation capability.",
+    "Both are built for the smallest patients, with leak compensation (Volume Guarantee is an option on the VN500). The VN800 is the newer platform with an 18.3\" touchscreen and added HFO and CPAP modes; the VN500 is the prior-generation unit with a 17\" touchscreen, for neonatal and pediatric patients.",
   ],
   [
     "Does the Dräger Savina 300 need a compressed air supply?",
