@@ -66,7 +66,7 @@ export function BrandHub({
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[760px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Brand</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Brand</p>
           <h1 className="font-display mt-4 text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">
             {heading}
           </h1>
@@ -81,7 +81,7 @@ export function BrandHub({
               <h2 className="font-display text-[22px] font-semibold">
                 {brand} {group.label}
               </h2>
-              <Link href={group.base} className="font-mono text-[11px] tracking-[0.06em] text-accent uppercase hover:underline">
+              <Link href={group.base} className="font-mono text-[11px] tracking-[0.06em] text-muted uppercase hover:underline">
                 See all {group.label.toLowerCase()} →
               </Link>
             </div>
@@ -90,7 +90,7 @@ export function BrandHub({
                 <Link
                   key={p.slug}
                   href={productHref(p)}
-                  className="group relative block rounded-[2px] border border-border p-4 transition-colors hover:border-accent"
+                  className="group relative block rounded-[.4rem] border border-border p-4 transition-colors hover:border-accent"
                 >
                   {p.badge && (
                     <span

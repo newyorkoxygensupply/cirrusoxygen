@@ -122,7 +122,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             ← Journal
           </Link>
           <p className="mt-6 flex flex-wrap items-center gap-2 font-mono text-[11px] text-muted-2">
-            <span className="rounded-full border border-border-strong px-2.5 py-0.5 text-accent uppercase tracking-[0.04em]">
+            <span className="rounded-full border border-border-strong px-2.5 py-0.5 text-muted uppercase tracking-[0.04em]">
               {article.category}
             </span>
             <span>
@@ -143,7 +143,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           {article.series && (
             <Link
               href={SERIES[article.series].href}
-              className="mt-5 flex cursor-pointer items-center justify-between gap-3 rounded-[3px] border border-border-strong bg-surface-2 px-4 py-3 transition-colors hover:border-accent"
+              className="mt-5 flex cursor-pointer items-center justify-between gap-3 rounded-[.4rem] border border-border-strong bg-surface-2 px-4 py-3 transition-colors hover:border-accent"
             >
               <span className="text-[12px] text-muted">
                 Part of the series:{" "}

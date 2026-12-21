@@ -97,7 +97,7 @@ export default function Page() {
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="text-center lg:text-left">
-            <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">
+            <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">
               The Complete Guide
             </p>
             <VitalsWaveform className="mx-auto mt-3 max-w-[220px] text-accent opacity-70 lg:mx-0" height={28} />
@@ -113,13 +113,13 @@ export default function Page() {
             <div className="mt-8 flex flex-wrap justify-center gap-3.5 lg:justify-start">
               <Link
                 href="#chapters"
-                className="inline-flex cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
               >
                 Start reading
               </Link>
               <Link
                 href="/sleep"
-                className="inline-flex cursor-pointer items-center rounded-[3px] border border-border-strong px-7 py-3.5 text-[13px] font-semibold transition-colors hover:border-text"
+                className="inline-flex cursor-pointer items-center rounded-[.4rem] border border-border-strong px-7 py-3.5 text-[13px] font-semibold transition-colors hover:border-text"
               >
                 Shop Sleep
               </Link>
@@ -145,7 +145,7 @@ export default function Page() {
                   <p className="mt-1 text-[14px] text-muted">{g.groupDesc}</p>
                 </div>
               </div>
-              <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {g.articles.map((a, i) => (
                   <div
                     key={a.slug}
@@ -191,14 +191,14 @@ export default function Page() {
       <section className="border-t border-border bg-surface-2 px-8 py-16">
         <div className="mx-auto max-w-[1240px]">
           <div data-reveal className="mb-8 max-w-[52ch]">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">
               When you&rsquo;re ready
             </p>
             <h2 className="font-display mt-2 text-[clamp(20px,2.6vw,28px)] font-semibold">
               The catalog this guide keeps pointing at
             </h2>
           </div>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+          <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {SHOP_LINKS.map((s) => (
               <Tilt key={s.href}>
                 <Link

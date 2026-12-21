@@ -16,7 +16,7 @@ export default function Page() {
     <div>
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Reference</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Reference</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Glossary
           </h1>
@@ -30,9 +30,9 @@ export default function Page() {
 
       <section className="px-8 py-16">
         <div className="mx-auto max-w-[800px]">
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2">
+          <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2">
             {sorted.map((g) => (
-              <Tilt key={g.slug} max={6}>
+              <Tilt key={g.slug}>
                 <Link
                   href={`/glossary/${g.slug}`}
                   className="block h-full cursor-pointer bg-surface p-5 transition-colors hover:bg-surface-2"

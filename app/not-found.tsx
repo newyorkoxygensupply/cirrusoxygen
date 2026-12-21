@@ -21,13 +21,13 @@ export default function NotFound() {
       <div className="mt-9 flex flex-wrap justify-center gap-3">
         <Link
           href="/oxygen"
-          className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+          className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
         >
           Oxygen Systems
         </Link>
         <Link
           href="/sleep"
-          className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold"
+          className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
         >
           Sleep Systems
         </Link>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 function ProductGrid({ products }: { products: ReturnType<typeof productsByCategory> }) {
   return (
-    <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+    <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
       {products.map((p) => (
         <Tilt key={p.slug}>
           <Link
@@ -73,7 +73,7 @@ export default function Page() {
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Rentals</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Rentals</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Oxygen & CPAP Rentals
           </h1>

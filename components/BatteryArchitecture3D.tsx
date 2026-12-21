@@ -55,13 +55,13 @@ function Pack({ paused }: { paused: boolean }) {
     <group>
       <instancedMesh ref={cellsRef} args={[undefined, undefined, COUNT]} castShadow>
         <cylinderGeometry args={[0.24, 0.24, 0.16, 24]} />
-        <meshStandardMaterial color="#c9cbcd" metalness={1} roughness={0.25} emissive="#5cae8c" emissiveIntensity={0.3} />
+        <meshStandardMaterial color="#c9cbcd" metalness={1} roughness={0.25} emissive="#34f5c5" emissiveIntensity={0.3} />
       </instancedMesh>
       {/* bus bars connecting each row */}
       {Array.from({ length: ROWS }).map((_, r) => (
         <mesh key={r} position={[0, (r - (ROWS - 1) / 2) * SPACING, 0.1]} rotation={[Math.PI / 2, 0, 0]}>
           <boxGeometry args={[SPACING * (COLS - 1) + 0.3, 0.06, 0.02]} />
-          <meshStandardMaterial color="#d4a256" metalness={1} roughness={0.2} emissive="#a35a26" emissiveIntensity={0.2} />
+          <meshStandardMaterial color="#6aa8ff" metalness={1} roughness={0.2} emissive="#2f6fd6" emissiveIntensity={0.2} />
         </mesh>
       ))}
     </group>
@@ -89,12 +89,12 @@ export default function BatteryArchitecture3D({ paused = false }: { paused?: boo
   return (
     <Canvas camera={{ position: [0, 0.1, 5.4], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
-      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#fff3e2" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#5cae8c" />
+      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
       <Environment resolution={256}>
-        <Lightformer form="rect" intensity={2} color="#fff3e2" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#5cae8c" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#e08a4d" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
+        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

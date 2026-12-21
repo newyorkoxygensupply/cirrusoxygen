@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { formatUSD, quoteForRange, type RentalRates } from "@/lib/rental-quote";
 
 const inputClass =
-  "rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent";
+  "rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent";
 
 function QuotePanel({
   device,
@@ -19,7 +19,7 @@ function QuotePanel({
   const quote = device && start && end ? quoteForRange(device, start, end) : null;
 
   return (
-    <div className="rounded-[3px] border border-border-strong bg-surface-2 p-5">
+    <div className="rounded-[.4rem] border border-border-strong bg-surface-2 p-5">
       <p className="font-mono text-[11px] tracking-[0.06em] text-muted-2 uppercase">Live quote</p>
 
       {!device ? (
@@ -45,14 +45,14 @@ function QuotePanel({
             ] as const).map(([term, label, count, rate, total]) => (
               <div
                 key={term}
-                className={`flex items-baseline justify-between gap-3 rounded-[3px] border px-3.5 py-2.5 ${
+                className={`flex items-baseline justify-between gap-3 rounded-[.4rem] border px-3.5 py-2.5 ${
                   quote.bestTerm === term ? "border-accent" : "border-border"
                 }`}
               >
                 <dt className="flex items-center gap-2 text-[13px] font-medium">
                   {label}
                   {quote.bestTerm === term && (
-                    <span className="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 font-mono text-[10px] tracking-[0.06em] text-accent uppercase">
+                    <span className="rounded-full border border-accent/40 bg-accent/10 px-2 py-0.5 font-mono text-[10px] tracking-[0.06em] text-muted uppercase">
                       Best rate
                     </span>
                   )}
@@ -117,7 +117,7 @@ function RentalBookingInner({ devices }: { devices: RentalRates[] }) {
 
   if (status === "sent") {
     return (
-      <div className="rounded-[3px] border border-border-strong p-8 text-center">
+      <div className="rounded-[.4rem] border border-border-strong p-8 text-center">
         <p className="text-[14px] font-semibold text-text">Rental request received.</p>
         <p className="mt-2 text-[13px] text-muted">
           A specialist will confirm availability and final pricing within one business day.
@@ -168,7 +168,7 @@ function RentalBookingInner({ devices }: { devices: RentalRates[] }) {
       className="grid grid-cols-1 gap-10 lg:grid-cols-2"
     >
       <div className="flex flex-col gap-4">
-        <p className="font-mono text-[11px] tracking-[0.06em] text-accent uppercase">
+        <p className="font-mono text-[11px] tracking-[0.06em] text-muted uppercase">
           1 &middot; Device &amp; dates
         </p>
         <div className="flex flex-col gap-1.5">
@@ -235,7 +235,7 @@ function RentalBookingInner({ devices }: { devices: RentalRates[] }) {
       </div>
 
       <div className="flex flex-col gap-4">
-        <p className="font-mono text-[11px] tracking-[0.06em] text-accent uppercase">
+        <p className="font-mono text-[11px] tracking-[0.06em] text-muted uppercase">
           2 &middot; Contact &amp; delivery
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -282,7 +282,7 @@ function RentalBookingInner({ devices }: { devices: RentalRates[] }) {
             ] as const).map(([value, label, hint]) => (
               <label
                 key={value}
-                className={`flex cursor-pointer flex-col gap-0.5 rounded-[3px] border px-3.5 py-2.5 transition-colors ${
+                className={`flex cursor-pointer flex-col gap-0.5 rounded-[.4rem] border px-3.5 py-2.5 transition-colors ${
                   fulfillment === value ? "border-accent" : "border-border-strong hover:border-accent/50"
                 }`}
               >
@@ -325,7 +325,7 @@ function RentalBookingInner({ devices }: { devices: RentalRates[] }) {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="mt-1 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+          className="mt-1 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
         >
           {status === "sending" ? "Sending…" : "Request This Rental"}
         </button>

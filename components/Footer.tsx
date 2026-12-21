@@ -2,7 +2,6 @@ import Link from "next/link";
 import { FOOTER_NAV, SUPPORT_PHONE, SUPPORT_PHONE_HREF } from "@/lib/nav";
 import { PRODUCTS } from "@/lib/products";
 import { Logo } from "@/components/Logo";
-import { VitalsWaveform } from "@/components/VitalsWaveform";
 
 // Real manufacturer names, derived from the live catalog — the strip can never
 // drift from what CIRRUS actually carries.
@@ -26,23 +25,22 @@ const BRAND_PAGES: Record<string, string> = {
 
 export function Footer() {
   return (
-    <footer className="border-t border-border">
-      <VitalsWaveform className="w-full text-border-strong opacity-60" height={20} />
+    <footer className="on-dark border-t border-border bg-black">
       {/* ── Pre-footer contact band ─────────────────────────────────── */}
-      <section className="border-b border-border bg-surface-2 px-8 py-14">
+      <section className="footer-cta border-b border-border px-8 py-14">
         <div className="mx-auto flex max-w-[1240px] flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">
               Concierge
             </p>
-            <h2 className="font-display mt-2 max-w-[24ch] text-[clamp(20px,2.6vw,28px)] font-semibold text-balance">
+            <h2 className="font-display mt-2 max-w-[24ch] text-[clamp(26px,3.4vw,42px)] font-bold text-balance">
               One specialist, start to finish — prescription to doorstep.
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-3.5">
             <Link
               href="/concierge"
-              className="inline-flex cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
               Talk to Concierge
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
@@ -51,7 +49,7 @@ export function Footer() {
             </Link>
             <a
               href={SUPPORT_PHONE_HREF}
-              className="inline-flex cursor-pointer items-center rounded-[3px] border border-border-strong px-7 py-3.5 font-mono text-[13px] font-semibold transition-colors hover:border-text"
+              className="inline-flex cursor-pointer items-center rounded-full border border-border-strong px-7 py-3.5 font-mono text-[13px] font-semibold transition-colors hover:border-text"
             >
               {SUPPORT_PHONE}
             </a>

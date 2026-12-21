@@ -18,13 +18,13 @@ export default function Error({ reset }: { error: Error & { digest?: string }; r
         <button
           type="button"
           onClick={reset}
-          className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+          className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
         >
           Try again
         </button>
         <Link
           href="/"
-          className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold"
+          className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
         >
           Go home
         </Link>

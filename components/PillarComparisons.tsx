@@ -15,7 +15,7 @@ export function PillarComparisons({ guideKey }: { guideKey: keyof typeof SERIES 
     <section className="border-t border-border px-8 py-16">
       <div className="mx-auto max-w-[1240px]">
         <div data-reveal className="mb-8 max-w-[52ch]">
-          <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">
+          <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">
             Head to head
           </p>
           <h2 className="font-display mt-2 text-[clamp(20px,2.6vw,28px)] font-semibold">
@@ -25,7 +25,7 @@ export function PillarComparisons({ guideKey }: { guideKey: keyof typeof SERIES 
             Spec-by-spec pages with a written verdict — for when the guide has narrowed it to two.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {comparisons.map(({ slug, a, b }, i) => (
             <div
               key={slug}

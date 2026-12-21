@@ -31,7 +31,7 @@ export default function Page() {
       <Breadcrumbs crumbs={crumbs} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Shop</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Shop</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             Respiratory Accessories
           </h1>
@@ -72,7 +72,7 @@ export default function Page() {
       <section className="border-b border-border px-8 py-24">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 sm:grid-cols-2 sm:gap-20">
           <div data-reveal className="order-2 sm:order-1">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">Aerosol, not inhaler</p>
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">Aerosol, not inhaler</p>
             <h2 className="font-display mt-2 text-[clamp(24px,3vw,36px)] font-semibold text-balance">
               Compressed air, sheared into a mist.
             </h2>
@@ -94,7 +94,7 @@ export default function Page() {
       <section className="border-b border-border px-8 py-24">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 sm:grid-cols-2 sm:gap-20">
           <div data-reveal className="order-2 sm:order-2">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">Intake, not delivery</p>
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">Intake, not delivery</p>
             <h2 className="font-display mt-2 text-[clamp(24px,3vw,36px)] font-semibold text-balance">
               A float valve that shuts itself off.
             </h2>
@@ -116,7 +116,7 @@ export default function Page() {
       <section className="border-b border-border px-8 py-24">
         <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 sm:grid-cols-2 sm:gap-20">
           <div data-reveal className="order-2 sm:order-1">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">One reading, two wavelengths</p>
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">One reading, two wavelengths</p>
             <h2 className="font-display mt-2 text-[clamp(24px,3vw,36px)] font-semibold text-balance">
               A fingertip clip and a wearable ring, reading the same way.
             </h2>
@@ -148,7 +148,7 @@ export default function Page() {
           <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
             Available now
           </h2>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+          <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {accessories.map((p) => (
               <Link
                 key={p.slug}

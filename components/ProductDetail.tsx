@@ -140,7 +140,7 @@ export function ProductDetail({ product }: { product: Product }) {
 
         <div className="flex flex-col justify-center p-10 md:p-14">
           <div className="flex flex-wrap items-center gap-2">
-            <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{product.brand}</p>
+            <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{product.brand}</p>
             {product.badge && (
               <span
                 className={`rounded-full border px-2.5 py-0.5 font-mono text-[10px] tracking-[0.06em] uppercase ${
@@ -185,7 +185,7 @@ export function ProductDetail({ product }: { product: Product }) {
           {callForPricing ? (
             <Link
               href="/concierge"
-              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
               Talk to Concierge
             </Link>
@@ -193,7 +193,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <button
               type="button"
               onClick={handleAdd}
-              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="mt-7 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
               {added ? "Added to cart" : "Add to Cart"}
               {added && (
@@ -237,7 +237,7 @@ export function ProductDetail({ product }: { product: Product }) {
           )}
 
           {product.badge === "Discontinued" && (
-            <div className="mt-5 flex items-start gap-2 rounded-[3px] border border-border-strong p-3.5 text-[12px] text-muted">
+            <div className="mt-5 flex items-start gap-2 rounded-[.4rem] border border-border-strong p-3.5 text-[12px] text-muted">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="mt-0.5 shrink-0 text-muted-2">
                 <path d="M12 9v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -321,7 +321,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
               Frequently Bought With
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {accessories.map((p) => (
                 <Tilt key={p.slug}>
                   <Link
@@ -355,7 +355,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
               Also in this line
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {related.map((p) => (
                 <Tilt key={p.slug}>
                   <Link

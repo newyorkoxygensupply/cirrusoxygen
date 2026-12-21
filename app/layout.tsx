@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { TopBar } from "@/components/TopBar";
@@ -7,27 +7,11 @@ import { Footer } from "@/components/Footer";
 import { ConciergeWidget } from "@/components/ConciergeWidget";
 import { RevealObserver } from "@/components/RevealObserver";
 import { ScrollProgress } from "@/components/ScrollProgress";
-import { AmbientWisps } from "@/components/AmbientWisps";
+import { MobileBar } from "@/components/MobileBar";
 import { CartProvider } from "@/lib/cart-context";
 import { organizationJsonLd, websiteJsonLd, SITE_URL } from "@/lib/schema";
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
-  subsets: ["latin"],
-  weight: ["600", "700"],
-});
-
-const plexSans = IBM_Plex_Sans({
-  variable: "--font-plex-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
-const plexMono = IBM_Plex_Mono({
-  variable: "--font-plex-mono",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-});
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 
 const SITE_NAME = "CIRRUS";
 
@@ -66,10 +50,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#eff1ee" },
-    { media: "(prefers-color-scheme: dark)", color: "#101312" },
-  ],
+  themeColor: "#000000",
 };
 
 export default function RootLayout({
@@ -84,7 +65,7 @@ export default function RootLayout({
       // will legitimately differ from the server-rendered markup — this is
       // the standard, expected way to suppress that specific warning.
       suppressHydrationWarning
-      className={`${bricolage.variable} ${plexSans.variable} ${plexMono.variable} h-full antialiased`}
+      className={`${inter.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col font-sans">
         {/* Runs before paint so a stored theme choice applies with no flash —
@@ -108,11 +89,10 @@ export default function RootLayout({
         />
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-ink"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-[var(--mint)] focus:px-4 focus:py-2 focus:font-semibold focus:text-[var(--mint-ink)]"
         >
           Skip to main content
         </a>
-        <AmbientWisps />
         <CartProvider>
           <ScrollProgress />
           <TopBar />
@@ -122,6 +102,7 @@ export default function RootLayout({
           </main>
           <Footer />
           <ConciergeWidget />
+          <MobileBar />
           <RevealObserver />
         </CartProvider>
       </body>

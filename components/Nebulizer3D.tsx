@@ -57,7 +57,7 @@ function Mist({ paused }: { paused: boolean }) {
   return (
     <instancedMesh ref={particlesRef} args={[undefined, undefined, PARTICLES]}>
       <sphereGeometry args={[1, 8, 8]} />
-      <meshStandardMaterial color="#eef1ee" emissive="#5cae8c" emissiveIntensity={0.3} transparent opacity={0.7} />
+      <meshStandardMaterial color="#eef1ee" emissive="#34f5c5" emissiveIntensity={0.3} transparent opacity={0.7} />
     </instancedMesh>
   );
 }
@@ -73,7 +73,7 @@ function Cup() {
       {/* liquid pool */}
       <mesh position={[0, -0.82, 0]}>
         <cylinderGeometry args={[0.3, 0.3, 0.06, 32]} />
-        <meshStandardMaterial color="#5cae8c" transparent opacity={0.6} />
+        <meshStandardMaterial color="#34f5c5" transparent opacity={0.6} />
       </mesh>
       {/* jet stem */}
       <mesh position={[0, -0.75, 0]}>
@@ -111,12 +111,12 @@ export default function Nebulizer3D({ paused = false }: { paused?: boolean }) {
   return (
     <Canvas camera={{ position: [0, 0.1, 5.2], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
-      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#fff3e2" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#5cae8c" />
+      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
       <Environment resolution={256}>
-        <Lightformer form="rect" intensity={2} color="#fff3e2" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#5cae8c" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#e08a4d" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
+        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>

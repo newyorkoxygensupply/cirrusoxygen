@@ -82,7 +82,7 @@ export function SearchClient() {
         <label htmlFor="search-input" className="sr-only">
           Search CIRRUS
         </label>
-        <div className="flex items-center gap-3 rounded-[3px] border border-border-strong px-4 py-3">
+        <div className="flex items-center gap-3 rounded-[.4rem] border border-border-strong px-4 py-3">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="shrink-0 text-muted">
             <circle cx="11" cy="11" r="7" />
             <path d="m21 21-4.35-4.35" strokeLinecap="round" />
@@ -98,7 +98,7 @@ export function SearchClient() {
           />
           <button
             type="submit"
-            className="shrink-0 cursor-pointer rounded-[3px] bg-accent px-4 py-1.5 text-[12px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+            className="shrink-0 cursor-pointer rounded-[.4rem] bg-accent px-4 py-1.5 text-[12px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
           >
             Search
           </button>
@@ -122,7 +122,7 @@ export function SearchClient() {
                 <Link
                   key={r.href}
                   href={r.href}
-                  className="group flex items-center justify-between gap-4 rounded-[3px] px-4 py-3 transition-colors hover:bg-surface-2"
+                  className="group flex items-center justify-between gap-4 rounded-[.4rem] px-4 py-3 transition-colors hover:bg-surface-2"
                 >
                   <div className="min-w-0">
                     <p className="truncate text-[14px] font-semibold">{r.title}</p>
@@ -136,7 +136,7 @@ export function SearchClient() {
               <button
                 type="button"
                 onClick={commit}
-                className="mt-2 flex cursor-pointer items-center justify-between rounded-[3px] border border-border-strong px-4 py-3 text-[13px] font-semibold text-accent transition-colors hover:border-accent"
+                className="mt-2 flex cursor-pointer items-center justify-between rounded-[.4rem] border border-border-strong px-4 py-3 text-[13px] font-semibold text-accent transition-colors hover:border-accent"
               >
                 See all results for &ldquo;{query}&rdquo;
                 <span aria-hidden="true">⏎</span>
@@ -170,7 +170,7 @@ export function SearchClient() {
               <h2 className="font-display mb-5 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
                 Products
               </h2>
-              <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+              <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
                 {fullProducts.map((p) => (
                   <Tilt key={p.slug}>
                     <Link
@@ -208,7 +208,7 @@ export function SearchClient() {
                   <Link
                     key={r.href}
                     href={r.href}
-                    className="group flex items-center justify-between gap-4 rounded-[3px] px-4 py-3 transition-colors hover:bg-surface-2"
+                    className="group flex items-center justify-between gap-4 rounded-[.4rem] px-4 py-3 transition-colors hover:bg-surface-2"
                   >
                     <div className="min-w-0">
                       <p className="truncate text-[14px] font-semibold">{r.title}</p>

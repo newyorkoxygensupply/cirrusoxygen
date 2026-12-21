@@ -10,7 +10,7 @@ export function CartClient() {
   if (lines.length === 0) {
     return (
       <div className="mx-auto max-w-[560px] px-8 py-28 text-center">
-        <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Cart</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Cart</p>
         <h1 className="font-display mt-4 text-[clamp(28px,4vw,40px)] font-semibold">Your cart is empty.</h1>
         <p className="mx-auto mt-4 max-w-[44ch] text-[15px] text-muted">
           Browse Oxygen or Sleep systems to add an item.
@@ -18,13 +18,13 @@ export function CartClient() {
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <Link
             href="/oxygen"
-            className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+            className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
           >
             Oxygen Systems
           </Link>
           <Link
             href="/sleep"
-            className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold"
+            className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
           >
             Sleep Systems
           </Link>
@@ -35,7 +35,7 @@ export function CartClient() {
 
   return (
     <div className="mx-auto max-w-[900px] px-8 py-16">
-      <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Cart</p>
+      <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Cart</p>
       <h1 className="font-display mt-3 text-[clamp(26px,3.6vw,38px)] font-semibold">
         {lines.reduce((n, l) => n + l.qty, 0)} item{lines.length === 1 && lines[0].qty === 1 ? "" : "s"}
       </h1>
@@ -44,7 +44,7 @@ export function CartClient() {
         {lines.map((l) => (
           <div key={l.slug} className="flex items-center gap-5 border-b border-border py-6">
             <div
-              className="h-20 w-20 shrink-0 rounded-[2px]"
+              className="h-20 w-20 shrink-0 rounded-[.4rem]"
               style={{
                 background:
                   "radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--accent) 18%, var(--surface-2)) 0%, var(--surface-2) 70%)",
@@ -60,7 +60,7 @@ export function CartClient() {
                 type="button"
                 aria-label={`Decrease quantity of ${l.name}`}
                 onClick={() => setQty(l.slug, l.qty - 1)}
-                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-[3px] border border-border-strong text-[15px] hover:border-text"
+                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-[.4rem] border border-border-strong text-[15px] hover:border-text"
               >
                 −
               </button>
@@ -69,7 +69,7 @@ export function CartClient() {
                 type="button"
                 aria-label={`Increase quantity of ${l.name}`}
                 onClick={() => setQty(l.slug, l.qty + 1)}
-                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-[3px] border border-border-strong text-[15px] hover:border-text"
+                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-[.4rem] border border-border-strong text-[15px] hover:border-text"
               >
                 +
               </button>
@@ -101,7 +101,7 @@ export function CartClient() {
         </p>
         <Link
           href="/checkout"
-          className="mt-5 inline-flex cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+          className="mt-5 inline-flex cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
         >
           Proceed to Checkout
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>

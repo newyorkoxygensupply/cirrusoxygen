@@ -20,7 +20,7 @@ export function ProductThumb({
 }) {
   if (image) {
     return (
-      <div className={`relative overflow-hidden rounded-[2px] bg-surface ${className}`}>
+      <div className={`relative overflow-hidden rounded-[.4rem] bg-surface ${className}`}>
         <Image
           src={image}
           alt={alt ?? name}
@@ -33,7 +33,7 @@ export function ProductThumb({
   }
   return (
     <div
-      className={`rounded-[2px] ${className}`}
+      className={`rounded-[.4rem] ${className}`}
       style={{
         background:
           "radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--accent) 18%, var(--surface-2)) 0%, var(--surface-2) 70%)",

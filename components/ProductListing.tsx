@@ -44,7 +44,7 @@ export function ProductListing({
       <Breadcrumbs crumbs={crumbs} />
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">{eyebrow}</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
           <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
             {title}
           </h1>
@@ -67,7 +67,7 @@ export function ProductListing({
         <section key={s.heading} className="border-b border-border px-8 py-24">
           <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-14 sm:grid-cols-2 sm:gap-20">
             <div data-reveal className={s.imageSide === "left" ? "order-2 sm:order-2" : "order-2 sm:order-1"}>
-              <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{s.eyebrow}</p>
+              <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{s.eyebrow}</p>
               <h2 className="font-display mt-2 text-[clamp(24px,3vw,36px)] font-semibold text-balance">
                 {s.heading}
               </h2>
@@ -87,7 +87,7 @@ export function ProductListing({
       <section className="px-8 py-16">
         <div className="mx-auto max-w-[1240px]">
           {products.length > 0 ? (
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
               {products.map((p) => (
                 <Tilt key={p.slug}>
                   <Link
@@ -124,7 +124,7 @@ export function ProductListing({
               ))}
             </div>
           ) : (
-            <div className="mx-auto max-w-[480px] rounded-[3px] border border-dashed border-border-strong px-8 py-16 text-center">
+            <div className="mx-auto max-w-[480px] rounded-[.4rem] border border-dashed border-border-strong px-8 py-16 text-center">
               <p className="text-[14px] text-muted">
                 This line is being fitted for the catalog now. In the meantime, our concierge team
                 can source a matching prescription order directly.

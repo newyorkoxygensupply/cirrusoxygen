@@ -60,7 +60,7 @@ export default function Page() {
       </EditorialSection>
 
       <EditorialSection heading="The policy, stated plainly">
-        <div className="rounded-[3px] border border-border-strong p-5 text-[14px]">
+        <div className="rounded-[.4rem] border border-border-strong p-5 text-[14px]">
           <p className="font-medium text-text">
             Currently we don&rsquo;t accept Insurance, Medicaid, or Medicare. All orders are
             self-pay.

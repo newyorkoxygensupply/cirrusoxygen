@@ -23,7 +23,7 @@ export default function Page() {
         <div className="mx-auto flex max-w-[420px] flex-col items-center gap-3">
           <Link
             href="/concierge"
-            className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+            className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
           >
             Talk to Concierge
           </Link>

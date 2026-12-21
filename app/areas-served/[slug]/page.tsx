@@ -229,7 +229,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">
             {city.state} &middot; Pop. {city.population.toLocaleString()}
           </p>
           <h1 className="font-display mt-4 text-[clamp(26px,4vw,40px)] font-semibold text-balance">
@@ -244,13 +244,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/oxygen"
-              className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px"
+              className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80"
             >
               Shop Oxygen
             </Link>
             <Link
               href="/concierge"
-              className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold transition-colors hover:bg-surface-2"
+              className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold transition-colors hover:bg-surface-2"
             >
               Talk to Concierge
             </Link>
@@ -281,7 +281,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         >
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 items-start gap-10 md:grid-cols-[1.1fr_1fr]">
             <div>
-              <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">{mod.eyebrow}</p>
+              <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">{mod.eyebrow}</p>
               <h2 className="font-display mt-2 text-[22px] font-semibold text-balance">{mod.title(city)}</h2>
               <p className="mt-4 max-w-[52ch] text-[14px] leading-relaxed text-muted">{mod.body(city)}</p>
               <Link
@@ -311,7 +311,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
               Frequently shipped to {city.city}
             </h2>
-            <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {featured.map((p) => (
                 <Link
                   key={p.slug}
@@ -351,7 +351,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           ["Same Concierge Line", "One specialist handles your order end to end, wherever it ships."],
         ].map(([k, v]) => (
           <div key={k} className="border-b border-border p-8 last:border-b-0 sm:border-r sm:border-b-0 last:sm:border-r-0">
-            <p className="font-mono text-[11px] tracking-[0.08em] text-accent uppercase">{k}</p>
+            <p className="font-mono text-[11px] tracking-[0.08em] text-muted uppercase">{k}</p>
             <p className="mt-2 text-[13px] text-muted">{v}</p>
           </div>
         ))}

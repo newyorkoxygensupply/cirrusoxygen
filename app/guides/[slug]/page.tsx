@@ -74,7 +74,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <Link
                 key={product.slug}
                 href={productHref(product)}
-                className="group flex cursor-pointer items-center gap-5 rounded-[3px] border border-border p-5 transition-colors hover:bg-surface-2"
+                className="group flex cursor-pointer items-center gap-5 rounded-[.4rem] border border-border p-5 transition-colors hover:bg-surface-2"
               >
                 <ProductThumb image={product.image} name={product.name} alt={productAltText(product)} className="h-16 w-16 shrink-0" sizes="64px" />
                 <div className="min-w-0 flex-1">

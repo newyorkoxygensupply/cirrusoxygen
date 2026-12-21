@@ -21,7 +21,7 @@ export function ClusterIndex({
     <section className="border-t border-border px-8 py-16">
       <div className="mx-auto max-w-[1240px]">
         <div data-reveal className="mb-8 max-w-[56ch]">
-          <p className="font-mono text-[11px] tracking-[0.1em] text-accent uppercase">
+          <p className="font-mono text-[11px] tracking-[0.1em] text-muted uppercase">
             The full library
           </p>
           <h2 className="font-display mt-2 text-[clamp(20px,2.6vw,28px)] font-semibold">{title}</h2>

@@ -1,10 +1,14 @@
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Tilt } from "@/components/Tilt";
+import { ProductThumb } from "@/components/ProductThumb";
+import { PRODUCTS, productHref } from "@/lib/products";
 import type { Crumb } from "@/lib/breadcrumbs";
 
 type SubLink = { label: string; href: string; desc: string };
 type Product = { name: string; spec: string; price: string; href: string };
+
+const imageFor = (href: string) => PRODUCTS.find((p) => productHref(p) === href)?.image;
 
 export function CategoryHub({
   eyebrow,
@@ -29,7 +33,7 @@ export function CategoryHub({
       {crumbs && <Breadcrumbs crumbs={crumbs} />}
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">{eyebrow}</p>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
           <h1 className="font-display mt-4 text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">
             {title}
           </h1>
@@ -76,21 +80,14 @@ export function CategoryHub({
           <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
             Available now
           </h2>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-3">
+          <div className="grid grid-cols-1 card-grid gap-3 sm:grid-cols-3">
             {products.map((p) => (
               <Tilt key={p.href}>
                 <Link
                   href={p.href}
                   className="group flex h-full cursor-pointer flex-col bg-surface p-7 transition-colors hover:bg-surface-2"
                 >
-                  <div
-                    className="mb-5 h-40 rounded-[2px]"
-                    style={{
-                      background:
-                        "radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--accent) 18%, var(--surface-2)) 0%, var(--surface-2) 70%)",
-                    }}
-                    aria-hidden="true"
-                  />
+                  <ProductThumb image={imageFor(p.href)} name={p.name} className="mb-5 h-40 w-full" />
                   <h3 className="text-[15px] font-semibold">{p.name}</h3>
                   <p className="mt-1.5 font-mono text-[12px] text-muted">{p.spec}</p>
                   <p className="mt-4 font-mono text-[16px] tabular-nums">{p.price}</p>

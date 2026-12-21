@@ -18,7 +18,7 @@ export function StubPage({
 }) {
   return (
     <div className="mx-auto max-w-[720px] px-8 py-28 text-center">
-      <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">{eyebrow}</p>
+      <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
       <h1 className="font-display mt-4 text-[clamp(28px,4vw,42px)] font-semibold text-balance">
         {title}
       </h1>

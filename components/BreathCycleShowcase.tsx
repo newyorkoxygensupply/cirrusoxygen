@@ -35,9 +35,9 @@ export function BreathCycleShowcase() {
       ref={ref}
       role="img"
       aria-label="Animated diagram of a ventilator breath cycle — decorative, not required to understand this page."
-      className="aspect-4/3 w-full overflow-hidden rounded-[3px]"
+      className="aspect-4/3 w-full overflow-hidden rounded-[.4rem]"
       style={{
-        background: "radial-gradient(circle at 50% 42%, #1c211f 0%, #0a0c0b 70%, #060706 100%)",
+        background: "radial-gradient(circle at 50% 42%, #16201d 0%, #050706 70%, #000000 100%)",
       }}
     >
       {shouldMount ? (

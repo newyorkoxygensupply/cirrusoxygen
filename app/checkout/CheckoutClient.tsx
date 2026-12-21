@@ -85,12 +85,12 @@ export function CheckoutClient() {
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="mx-auto text-accent">
             <path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Order Received</p>
+          <p className="mt-6 font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Order Received</p>
           <h1 className="font-display mt-4 text-[clamp(24px,3.2vw,34px)] font-semibold text-balance">
             Your concierge specialist will call within one business day.
           </h1>
           {orderNumber && (
-            <p className="mx-auto mt-5 inline-block rounded-[3px] border border-border-strong px-4 py-2 font-mono text-[13px] tracking-[0.06em]">
+            <p className="mx-auto mt-5 inline-block rounded-[.4rem] border border-border-strong px-4 py-2 font-mono text-[13px] tracking-[0.06em]">
               Order # <span className="font-semibold text-accent">{orderNumber}</span>
             </p>
           )}
@@ -101,7 +101,7 @@ export function CheckoutClient() {
           </p>
         </div>
 
-        <div className="mt-10 rounded-[3px] border border-border p-7">
+        <div className="mt-10 rounded-[.4rem] border border-border p-7">
           <h2 className="font-mono text-[11px] tracking-[0.08em] text-muted uppercase">Order details</h2>
           <div className="mt-5 flex flex-col gap-4 border-t border-border pt-5">
             {order.lines.map((l) => (
@@ -151,12 +151,12 @@ export function CheckoutClient() {
   if (lines.length === 0) {
     return (
       <div className="mx-auto max-w-[560px] px-8 py-28 text-center">
-        <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Checkout</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Checkout</p>
         <h1 className="font-display mt-4 text-[clamp(26px,3.6vw,38px)] font-semibold">Your cart is empty.</h1>
         <div className="mt-9">
           <Link
             href="/oxygen"
-            className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+            className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
           >
             Browse Oxygen Systems
           </Link>
@@ -168,7 +168,7 @@ export function CheckoutClient() {
   return (
     <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-12 px-8 py-16 md:grid-cols-[1.3fr_1fr]">
       <div>
-        <p className="font-mono text-[11px] tracking-[0.14em] text-accent uppercase">Checkout</p>
+        <p className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">Checkout</p>
         <h1 className="font-display mt-3 text-[clamp(24px,3vw,32px)] font-semibold">
           Request your order
         </h1>
@@ -210,7 +210,7 @@ export function CheckoutClient() {
               </legend>
               <label
                 htmlFor="rx-upload"
-                className="flex cursor-pointer flex-col items-center gap-2 rounded-[3px] border border-dashed border-border-strong px-6 py-8 text-center transition-colors hover:border-accent"
+                className="flex cursor-pointer flex-col items-center gap-2 rounded-[.4rem] border border-dashed border-border-strong px-6 py-8 text-center transition-colors hover:border-accent"
               >
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="text-muted">
                   <path d="M12 16V4m0 0 4 4m-4-4-4 4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" strokeLinecap="round" strokeLinejoin="round" />
@@ -247,7 +247,7 @@ export function CheckoutClient() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="mt-2 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[3px] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-transform hover:-translate-y-px disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+            className="mt-2 inline-flex w-fit cursor-pointer items-center gap-2 rounded-[.4rem] bg-accent px-7 py-3.5 text-[13px] font-semibold text-accent-ink transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
           >
             {status === "sending" ? "Submitting…" : "Submit Order Request"}
           </button>
@@ -259,7 +259,7 @@ export function CheckoutClient() {
         </form>
       </div>
 
-      <aside className="h-fit rounded-[3px] border border-border p-7">
+      <aside className="h-fit rounded-[.4rem] border border-border p-7">
         <h2 className="font-mono text-[11px] tracking-[0.08em] text-muted uppercase">Order summary</h2>
         <div className="mt-5 flex flex-col gap-4 border-t border-border pt-5">
           {lines.map((l) => (
@@ -303,7 +303,7 @@ function Field({
         name={id}
         type={type}
         required={required}
-        className="rounded-[3px] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
+        className="rounded-[.4rem] border border-border-strong bg-surface px-3.5 py-2.5 text-[14px] outline-none transition-colors focus:border-accent"
       />
     </div>
   );

@@ -21,7 +21,7 @@ export default function Page() {
       <section className="px-8 py-16 text-center">
         <Link
           href="/concierge"
-          className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+          className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
         >
           Request a sourcing quote
         </Link>

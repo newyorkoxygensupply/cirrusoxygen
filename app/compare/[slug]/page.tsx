@@ -83,7 +83,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         {guide && (
           <Link
             href={guide.href}
-            className="mt-5 flex cursor-pointer items-center justify-between gap-3 rounded-[3px] border border-border-strong bg-surface-2 px-4 py-3 transition-colors hover:border-accent"
+            className="mt-5 flex cursor-pointer items-center justify-between gap-3 rounded-[.4rem] border border-border-strong bg-surface-2 px-4 py-3 transition-colors hover:border-accent"
           >
             <span className="text-[12px] text-muted">
               Part of the series: <span className="font-semibold text-text">{guide.title}</span>
@@ -131,13 +131,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <div className="mt-10 flex flex-wrap gap-4 border-t border-border pt-8">
           <Link
             href={productHref(a)}
-            className="cursor-pointer rounded-[3px] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
+            className="cursor-pointer rounded-[.4rem] bg-accent px-6 py-3 text-[13px] font-semibold text-accent-ink"
           >
             View {a.name}
           </Link>
           <Link
             href={productHref(b)}
-            className="cursor-pointer rounded-[3px] border border-border-strong px-6 py-3 text-[13px] font-semibold"
+            className="cursor-pointer rounded-[.4rem] border border-border-strong px-6 py-3 text-[13px] font-semibold"
           >
             View {b.name}
           </Link>

@@ -86,7 +86,7 @@ function Regulator({ paused }: { paused: boolean }) {
       <group position={[0, 0.75, 0.42]}>
         <mesh ref={faceRef}>
           <circleGeometry args={[0.42, 48]} />
-          <meshStandardMaterial color="#0b0e0c" emissive="#5cae8c" emissiveIntensity={0.06} />
+          <meshStandardMaterial color="#0b0e0c" emissive="#34f5c5" emissiveIntensity={0.06} />
         </mesh>
         <mesh position={[0, 0, -0.01]}>
           <ringGeometry args={[0.42, 0.47, 48]} />
@@ -104,12 +104,12 @@ function Regulator({ paused }: { paused: boolean }) {
         <group ref={needleRef} position={[0, 0, 0.02]}>
           <mesh ref={needleMatRef} position={[0.16, 0, 0]} rotation={[0, 0, -Math.PI / 2]}>
             <coneGeometry args={[0.035, 0.34, 12]} />
-            <meshStandardMaterial color="#5cae8c" metalness={1} roughness={0.15} emissive="#5cae8c" emissiveIntensity={0.35} />
+            <meshStandardMaterial color="#34f5c5" metalness={1} roughness={0.15} emissive="#34f5c5" emissiveIntensity={0.35} />
           </mesh>
         </group>
         <mesh position={[0, 0, 0.03]}>
           <sphereGeometry args={[0.04, 16, 16]} />
-          <meshStandardMaterial color="#d4a256" metalness={1} roughness={0.1} />
+          <meshStandardMaterial color="#6aa8ff" metalness={1} roughness={0.1} />
         </mesh>
       </group>
 
@@ -143,12 +143,12 @@ export default function RegulatorGauge3D({ paused = false }: { paused?: boolean 
   return (
     <Canvas camera={{ position: [0, 0.1, 5.4], fov: 34 }} dpr={[1, 1.75]} gl={{ antialias: true, alpha: true }}>
       <ambientLight intensity={0.4} />
-      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#fff3e2" castShadow />
-      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#5cae8c" />
+      <directionalLight position={[3, 3, 4]} intensity={1.5} color="#ffffff" castShadow />
+      <directionalLight position={[-4, 1, -2]} intensity={0.6} color="#34f5c5" />
       <Environment resolution={256}>
-        <Lightformer form="rect" intensity={2} color="#fff3e2" position={[3, 2, 3]} scale={[4, 3, 1]} />
-        <Lightformer form="rect" intensity={1} color="#5cae8c" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
-        <Lightformer form="ring" intensity={1.2} color="#e08a4d" position={[0, -2, -4]} scale={5} />
+        <Lightformer form="rect" intensity={2} color="#ffffff" position={[3, 2, 3]} scale={[4, 3, 1]} />
+        <Lightformer form="rect" intensity={1} color="#34f5c5" position={[-3, -1, 2]} rotation={[0, Math.PI / 3, 0]} scale={[3, 3, 1]} />
+        <Lightformer form="ring" intensity={1.2} color="#6aa8ff" position={[0, -2, -4]} scale={5} />
       </Environment>
       <Scene paused={paused} />
     </Canvas>
