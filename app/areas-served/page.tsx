@@ -5,7 +5,7 @@ import { CITIES } from "@/lib/cities";
 export const metadata: Metadata = {
   alternates: { canonical: "/areas-served" },
   title: "Areas Served",
-  description: "CIRRUS ships oxygen concentrators, CPAP, and BiPAP systems nationwide. Orders ship within 24 hours of verification and arrive the next business day in the continental US, no local office required.",
+  description: "CIRRUS ships oxygen concentrators, CPAP, and BiPAP systems nationwide. Orders ship within 24 hours of verification and arrive the next business day in all 50 states, no local office required.",
 };
 
 export default function Page() {
@@ -27,7 +27,7 @@ export default function Page() {
           </h1>
           <p className="mx-auto mt-5 max-w-[58ch] text-[15px] leading-relaxed text-muted">
             CIRRUS is a direct-ship retailer, not a chain of local offices — we don&rsquo;t have a
-            branch in any of the cities listed below. What we do have is shipping within 24 hours to every one of them, next-business-day delivery across the continental US, the same prescription verification process, and the
+            branch in any of the cities listed below. What we do have is shipping within 24 hours to every one of them, next-business-day delivery in all 50 states, the same prescription verification process, and the
             same concierge line, regardless of where your order ships.
           </p>
         </div>

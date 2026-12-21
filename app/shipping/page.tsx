@@ -21,7 +21,7 @@ export default function Page() {
       <StatRow
         items={[
           ["24 hr", "To ship, once verified"],
-          ["Next day", "Business-day delivery, continental US"],
+          ["Next day", "Business-day delivery, all 50 states"],
           ["100%", "Signature required"],
           ["50 states", "Nationwide coverage"],
         ]}
@@ -29,7 +29,7 @@ export default function Page() {
 
       <EditorialSection heading="Timeline">
         <p>
-          Everything ships within 24 hours and arrives the next business day in the continental US. If your item needs a prescription, the clock starts once it&rsquo;s verified. Verification itself is typically finished within two hours during business
+          Everything ships within 24 hours and arrives the next business day, in all 50 states. If your item needs a prescription, the clock starts once it&rsquo;s verified. Verification itself is typically finished within two hours during business
           hours (see{" "}
           <a href="/prescription" className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
             prescription verification
@@ -47,8 +47,8 @@ export default function Page() {
 
       <EditorialSection heading="Coverage">
         <p>
-          We currently ship to all 50 states. Alaska, Hawaii, and US territories may see extended
-          transit windows of 5–8 business days. International shipping is not currently available —
+          We ship to all 50 states, and next-business-day delivery includes Alaska and Hawaii. US
+          territories may see extended transit windows of 5–8 business days. International shipping is not currently available —
           contact concierge for guidance on traveling internationally with an existing unit.
         </p>
       </EditorialSection>
