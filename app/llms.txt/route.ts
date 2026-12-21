@@ -33,6 +33,11 @@ export function GET() {
 - [CPAP Masks & Cleaners](${SITE_URL}/sleep/accessories): Full-face, nasal, and nasal pillow masks; sanitizers.
 - [Respiratory Accessories](${SITE_URL}/respiratory-accessories): Nebulizers, pulse oximeters, suction units.
 - [Oxygen & CPAP Rentals](${SITE_URL}/rentals): Weekly and monthly rentals of the same oxygen concentrators and CPAP/BiPAP machines sold elsewhere on the site, with a rent-vs-buy breakeven comparison.
+- [Refurbished Oxygen Concentrators](${SITE_URL}/oxygen/refurbished): Refurbished units next to the price of the same model new.
+- [10 Liter Oxygen Concentrators](${SITE_URL}/oxygen/10-liter-concentrators): High-flow home units, 2-10 LPM.
+- [Continuous Flow Portables](${SITE_URL}/oxygen/continuous-flow-portable): Battery-powered units with continuous flow up to 3 LPM.
+- [Travel CPAP](${SITE_URL}/sleep/travel-cpap): Small CPAP machines from 0.66 lbs.
+- [Oxygen Concentrator Rentals](${SITE_URL}/rentals/oxygen-concentrators) and [CPAP & BiPAP Rentals](${SITE_URL}/rentals/cpap-bipap): By the week or month.
 - [Ventilators](${SITE_URL}/ventilators): ICU, transport, and MRI-compatible ventilators from Hamilton Medical, Dräger, Getinge, Mindray, and Zoll — an institutional/clinical buyer category, distinct from the consumer oxygen and sleep lines. Total catalog: ${PRODUCTS.length} products.
 
 ## Company Policy

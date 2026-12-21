@@ -165,20 +165,6 @@ export const NEW_ARTICLES_2026_08: Article[] = [
 
   // ── Wearables & Continuous Monitoring (Health Technology) ─────────
   {
-    slug: "continuous-glucose-monitors-non-diabetics-worth-it",
-    title: "Continuous glucose monitors for non-diabetics: is the data actually useful?",
-    seoTitle: "Continuous glucose monitors for non-diabetics",
-    dek: "CGMs have moved from prescription-only diabetes tools to over-the-counter wellness devices — what the glucose data means if you don't have diabetes.",
-    date: "2026-07-19",
-    readTime: "5 min",
-    category: "Health Technology",
-    body: [
-      "Over-the-counter continuous glucose monitors, approved for adults without diabetes, track interstitial glucose in real time via a small sensor worn on the arm, sending readings to a phone app every few minutes. For someone without diabetes, the readings mostly confirm what dietary science already predicts — refined carbohydrates cause faster, larger glucose spikes than fiber-paired meals — but seeing it as personal, real-time data changes behavior for some users in ways abstract nutrition advice doesn't.",
-      "The limitation worth knowing: normal glucose variability in non-diabetic people is wider than most users expect, and a single post-meal spike that would be diagnostically meaningful in a diabetic patient is often just normal physiology in someone without insulin resistance. Interpreting CGM data without that context can create anxiety over readings that aren't clinically significant.",
-      "Where it has genuine value for non-diabetics: identifying personal patterns (a specific food that spikes you more than expected, the effect of exercise timing on post-meal glucose) and as an early-warning signal if patterns suggest developing insulin resistance — which is worth bringing to a physician rather than self-diagnosing from app data alone.",
-    ],
-  },
-  {
     slug: "cuffless-blood-pressure-monitoring-accuracy-2026",
     title: "Cuffless blood pressure monitors: the accuracy problem nobody's fully solved yet",
     seoTitle: "Cuffless blood pressure monitors",
@@ -518,20 +504,6 @@ export const NEW_ARTICLES_2026_08: Article[] = [
       "For someone who's experienced an AFib episode after drinking, the clinically relevant question isn't just whether to moderate future intake — it's whether the episode indicates an underlying arrhythmia susceptibility that alcohol simply unmasked, which is why a cardiology workup after a holiday-heart-type episode, rather than dismissing it as a one-off, is generally recommended.",
     ],
   },
-  {
-    slug: "orthostatic-hypotension-blood-pressure-standing-risk",
-    title: "Orthostatic hypotension: why a blood pressure drop when you stand up matters more than people think",
-    seoTitle: "Orthostatic hypotension",
-    dek: "It's often dismissed as harmless dizziness, but the condition carries independently documented fall and mortality risk.",
-    date: "2026-06-24",
-    readTime: "4 min",
-    category: "Heart Health",
-    body: [
-      "Orthostatic hypotension — a drop in blood pressure of a defined threshold (commonly 20 mmHg systolic or 10 mmHg diastolic) within a few minutes of standing — becomes more common with age, certain medications (particularly some blood pressure drugs, diuretics, and some antidepressants), and conditions like diabetes and Parkinson's disease that affect autonomic nervous system function. It's often brushed off as a minor annoyance, but epidemiological studies have linked it to elevated fall risk and, in some cohorts, elevated cardiovascular mortality independent of the underlying causes.",
-      "The mechanism connecting it to falls is straightforward — a transient drop in cerebral blood flow on standing produces lightheadedness or brief loss of balance, and in older adults this is a documented, specific contributor to fall-related injury, distinct from general balance decline.",
-      "It's diagnosed with a simple orthostatic vital signs check — blood pressure and heart rate measured lying down, then again at one and three minutes after standing — that most primary care visits can perform but don't always include unless specifically requested. For anyone experiencing dizziness on standing, particularly if on multiple medications, asking specifically for this check is a reasonable step rather than assuming it's a normal part of aging to tolerate.",
-    ],
-  },
 
   // ── Strength & Longevity Fitness (Fitness & Exercise) ──────────────
   {
@@ -574,20 +546,6 @@ export const NEW_ARTICLES_2026_08: Article[] = [
       "Sarcopenia — the progressive loss of skeletal muscle mass and strength associated with aging — is estimated to begin as early as the 30s in sedentary adults, with acceleration after age 60, and it's a meaningful driver of frailty, fall risk, and loss of functional independence in older age rather than a purely cosmetic concern. Unlike some age-related declines, the research on resistance training's protective effect against sarcopenia is unusually strong and consistent across studies.",
       "What distinguishes effective interventions in the trial data is intensity, not just activity in general — light activities like walking, while valuable for cardiovascular health, don't provide the same muscle-preserving stimulus as resistance training against meaningful load. Studies specifically comparing resistance training to other exercise modalities in older adults consistently find resistance training superior for preserving lean mass and functional strength.",
       "The encouraging finding across sarcopenia research is that resistance training remains effective at essentially any age — trials enrolling adults in their 80s and 90s have shown meaningful strength gains from structured resistance programs, which counters the common assumption that muscle loss in later life is simply something to manage rather than something trainable.",
-    ],
-  },
-  {
-    slug: "hiit-vs-steady-state-cardio-fat-loss-comparison",
-    title: "HIIT vs. steady-state cardio for fat loss: what the comparison trials actually show",
-    seoTitle: "HIIT vs. steady-state cardio for fat loss",
-    dek: "The 'HIIT burns more fat' claim is more nuanced in the research than the fitness-industry version — time efficiency and adherence turn out to matter more.",
-    date: "2026-06-20",
-    readTime: "4 min",
-    category: "Fitness & Exercise",
-    body: [
-      "Direct comparison trials between high-intensity interval training and moderate-intensity steady-state cardio, matched for total energy expenditure or time, generally find comparable fat loss outcomes between the two — the popular claim that HIIT burns dramatically more fat per session, independent of total work done, isn't strongly supported when studies control for total calories burned.",
-      "Where HIIT does show a real, replicated advantage is time efficiency: comparable fitness and body composition outcomes can often be achieved in meaningfully less total training time with HIIT, which is a genuine practical benefit for time-constrained individuals even if the per-minute physiological advantage is smaller than marketing suggests. There's also modest evidence for a small 'afterburn' effect (excess post-exercise oxygen consumption) that's somewhat larger after HIIT, though its contribution to total fat loss over weeks is smaller than often claimed.",
-      "The more decisive factor across the research than intensity choice specifically is adherence — the training approach someone will actually sustain consistently over months tends to outperform a theoretically superior protocol that gets abandoned after three weeks, which is a practical argument for choosing based on preference and sustainability rather than chasing marginal physiological differences.",
     ],
   },
   {

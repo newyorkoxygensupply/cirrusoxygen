@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ARTICLES, SERIES, getArticle } from "@/lib/journal";
+import { ARTICLES, SERIES, getArticle, relatedArticles, topicSlug } from "@/lib/journal";
 import { ArticleCover } from "@/components/ArticleCover";
+import { LivePrices } from "@/components/LivePrices";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
+import { metaDescription } from "@/lib/metadata";
 import { blogPostingJsonLd, breadcrumbJsonLd, howToJsonLd } from "@/lib/schema";
 
 // Genuinely procedural articles only — steps are drawn verbatim from each
@@ -52,6 +54,21 @@ const HOWTO_ARTICLES: Record<string, { name: string; steps: { title: string; bod
   },
 };
 
+/** Shop links, only for the topics that match what the catalog sells. */
+const SHOP_LINKS: Record<string, [label: string, href: string][]> = {
+  "Oxygen & Respiratory": [
+    ["Portable oxygen concentrators", "/oxygen/portable"],
+    ["Home concentrators", "/oxygen/stationary"],
+    ["Oxygen rentals", "/rentals/oxygen-concentrators"],
+  ],
+  "Sleep Health": [
+    ["CPAP machines", "/sleep/cpap"],
+    ["CPAP masks", "/sleep/accessories"],
+    ["CPAP rentals", "/rentals/cpap-bipap"],
+  ],
+  "Clinical & Institutional": [["Ventilators", "/ventilators"]],
+};
+
 export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }));
 }
@@ -71,15 +88,16 @@ export async function generateMetadata({
   if (!article) return {};
   const url = `/journal/${article.slug}`;
   const seoTitle = article.seoTitle ?? article.title;
+  const description = metaDescription(article.dek);
   return {
     title: seoTitle,
-    description: article.dek,
+    description,
     alternates: { canonical: url },
     openGraph: {
       type: "article",
       url,
       title: seoTitle,
-      description: article.dek,
+      description,
       publishedTime: article.date,
       modifiedTime: article.date,
       section: article.category,
@@ -88,7 +106,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: seoTitle,
-      description: article.dek,
+      description,
     },
   };
 }
@@ -98,11 +116,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const article = getArticle(slug);
   if (!article) return notFound();
 
-  const related = ARTICLES.filter((a) => a.category === article.category && a.slug !== article.slug).slice(0, 3);
+  const related = relatedArticles(article);
   const jsonLd = blogPostingJsonLd(article);
   const crumbsLd = breadcrumbJsonLd([
     { name: "Home", url: "/" },
     { name: "Journal", url: "/journal" },
+    { name: article.category, url: `/journal/topics/${topicSlug(article.category)}` },
     { name: article.title, url: `/journal/${article.slug}` },
   ]);
   const howTo = HOWTO_ARTICLES[article.slug];
@@ -122,9 +141,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             ← Journal
           </Link>
           <p className="mt-6 flex flex-wrap items-center gap-2 font-mono text-[11px] text-muted-2">
-            <span className="rounded-full border border-border-strong px-2.5 py-0.5 text-muted uppercase tracking-[0.04em]">
+            <Link
+              href={`/journal/topics/${topicSlug(article.category)}`}
+              className="cursor-pointer rounded-full border border-border-strong px-2.5 py-0.5 text-muted uppercase tracking-[0.04em] hover:border-accent hover:text-link"
+            >
               {article.category}
-            </span>
+            </Link>
             <span>
               {new Date(article.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
               <span className="mx-2">·</span>
@@ -159,6 +181,22 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <AutoLinkedBody paragraphs={article.body} />
           </div>
 
+          <LivePrices slug={article.slug} />
+
+          {SHOP_LINKS[article.category] && (
+            <p className="mt-10 border-t border-border pt-6 text-[14px] text-muted">
+              Shopping for equipment?{" "}
+              {SHOP_LINKS[article.category].map(([label, href], i) => (
+                <span key={href}>
+                  {i > 0 && " · "}
+                  <Link href={href} className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">
+                    {label}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
+
           <p className="mt-10 border-t border-border pt-6 text-[12px] text-muted-2">
             This article is general health information, not medical advice, and doesn&rsquo;t
             replace evaluation by your own physician. Talk to a doctor about anything specific to
@@ -188,7 +226,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           {related.length > 0 && (
             <div className="mt-12 border-t border-border pt-10">
               <h2 className="font-display mb-5 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-                More in {article.category}
+                Keep reading
               </h2>
               <div className="flex flex-col gap-4">
                 {related.map((r) => (

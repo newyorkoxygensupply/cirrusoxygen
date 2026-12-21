@@ -6,7 +6,7 @@ import { PinIndexValveShowcase } from "@/components/PinIndexValveShowcase";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/tanks" },
-  title: "Oxygen Tanks & Cylinders",
+  title: "Oxygen Tanks, Cylinders & Regulators",
   description: "Medical-grade oxygen tanks and cylinders in all sizes, from portable M4/M6 to large H-tanks, with regulators and accessories.",
 };
 

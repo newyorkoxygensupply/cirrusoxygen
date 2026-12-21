@@ -3,8 +3,8 @@ import { execFileSync } from "node:child_process";
 import { statSync } from "node:fs";
 import path from "node:path";
 import { PRODUCTS, productHref } from "@/lib/products";
-import { ARTICLES } from "@/lib/journal";
-import { CITIES } from "@/lib/cities";
+import { ARTICLES, CATEGORIES, topicSlug } from "@/lib/journal";
+import { CITIES, isIndexedCity } from "@/lib/cities";
 import { GLOSSARY } from "@/lib/glossary";
 import { COMPARISONS } from "@/lib/comparisons";
 import { GUIDES } from "@/lib/guides";
@@ -53,6 +53,13 @@ const PATHS: { path: string; priority: number; changeFrequency: "daily" | "weekl
   { path: "equipment", priority: 0.3, changeFrequency: "monthly" },
   { path: "equipment/mobility", priority: 0.2, changeFrequency: "monthly" },
   { path: "equipment/beds", priority: 0.2, changeFrequency: "monthly" },
+  { path: "oxygen/refurbished", priority: 0.8, changeFrequency: "weekly" },
+  { path: "oxygen/10-liter-concentrators", priority: 0.75, changeFrequency: "weekly" },
+  { path: "oxygen/continuous-flow-portable", priority: 0.75, changeFrequency: "weekly" },
+  { path: "sleep/travel-cpap", priority: 0.75, changeFrequency: "weekly" },
+  { path: "rentals", priority: 0.85, changeFrequency: "weekly" },
+  { path: "rentals/oxygen-concentrators", priority: 0.8, changeFrequency: "weekly" },
+  { path: "rentals/cpap-bipap", priority: 0.75, changeFrequency: "weekly" },
   { path: "shipping", priority: 0.3, changeFrequency: "monthly" },
   { path: "returns", priority: 0.3, changeFrequency: "monthly" },
   { path: "privacy", priority: 0.1, changeFrequency: "monthly" },
@@ -106,7 +113,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.4,
   }));
 
-  const cityEntries = CITIES.map((c) => ({
+  const topicEntries = CATEGORIES.map((c) => ({
+    url: `${SITE_URL}/journal/topics/${topicSlug(c)}`,
+    lastModified: new Date(Math.max(...ARTICLES.filter((a) => a.category === c).map((a) => +new Date(a.date)))),
+    changeFrequency: "weekly" as const,
+    priority: 0.45,
+  }));
+
+  const cityEntries = CITIES.filter((c) => isIndexedCity(c.slug)).map((c) => ({
     url: `${SITE_URL}/areas-served/${c.slug}`,
     lastModified: citiesFileDate,
     changeFrequency: "monthly" as const,
@@ -137,6 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticEntries,
     ...productEntries,
+    ...topicEntries,
     ...articleEntries,
     ...cityEntries,
     ...glossaryEntries,

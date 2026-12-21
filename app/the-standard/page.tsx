@@ -6,7 +6,7 @@ import { PRODUCTS } from "@/lib/products";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/the-standard" },
-  title: "The Standard",
+  title: "The CIRRUS Standard: Clear Specs, One Price",
   description: "Published specs, one clear self-pay price, plain labels on every refurbished and discontinued unit, and one specialist for your order.",
 };
 

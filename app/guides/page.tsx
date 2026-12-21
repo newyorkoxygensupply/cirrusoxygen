@@ -5,7 +5,7 @@ import { Tilt } from "@/components/Tilt";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/guides" },
-  title: "Buying Guides",
+  title: "Oxygen Concentrator & CPAP Buying Guides",
   description: "Practical, use-case buying guides for oxygen concentrators, CPAP machines, and masks — built around real catalog products.",
 };
 

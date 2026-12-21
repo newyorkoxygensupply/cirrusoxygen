@@ -5,7 +5,7 @@ import { MobilityGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/equipment/mobility" },
-  title: "Mobility",
+  title: "Wheelchairs & Mobility Aids",
   description: "Wheelchairs and mobility aids, sourced through our concierge team.",
 };
 

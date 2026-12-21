@@ -4,7 +4,7 @@ import { faqJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/faq" },
-  title: "FAQ",
+  title: "Oxygen & CPAP Buying Questions, Answered",
   description: "Answers on prescription verification, cash-pay policy, shipping, returns, and how CIRRUS actually works.",
 };
 

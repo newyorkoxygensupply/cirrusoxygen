@@ -47,20 +47,6 @@ export const NEW_ARTICLES_2026_08B: Article[] = [
     ],
   },
   {
-    slug: "pursed-lip-breathing-technique-copd-evidence",
-    title: "Pursed-lip breathing: the simple technique with measurable effects on COPD breathlessness",
-    seoTitle: "Pursed-lip breathing",
-    dek: "This free, immediately usable breathing technique has real physiological backing, not just anecdotal comfort.",
-    date: "2026-05-21",
-    readTime: "3 min",
-    category: "Oxygen & Respiratory",
-    body: [
-      "Pursed-lip breathing — inhaling through the nose and exhaling slowly through pursed lips, roughly twice as long as the inhale — is taught in pulmonary rehabilitation programs because it has measurable physiological effects in COPD patients: studies using respiratory monitoring have found it reduces respiratory rate, increases tidal volume, and improves oxygen saturation during breathlessness episodes for many patients.",
-      "The mechanism is mechanical rather than purely relaxation-based: the resistance created by pursed lips helps keep airways open longer during exhalation, reducing air trapping — a specific problem in obstructive lung disease where air gets trapped in the lungs because narrowed airways collapse before a full exhale completes.",
-      "It's most useful as an active tool during a breathlessness episode or before an exertional activity known to trigger symptoms (climbing stairs, for instance), rather than something to practice only in calm moments — pulmonary rehab programs typically coach patients to use it proactively before predictable triggers, not just reactively once breathless.",
-    ],
-  },
-  {
     slug: "portable-oxygen-concentrator-battery-life-real-world",
     title: "Why your portable oxygen concentrator's real battery runtime is shorter than the box says",
     seoTitle: "Why your portable oxygen concentrator's real battery",

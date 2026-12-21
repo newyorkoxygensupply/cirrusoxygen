@@ -4,8 +4,8 @@ import { CITIES } from "@/lib/cities";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/areas-served" },
-  title: "Areas Served",
-  description: "CIRRUS ships oxygen concentrators, CPAP, and BiPAP systems nationwide. Orders ship within 24 hours of verification and arrive the next business day in all 50 states, no local office required.",
+  title: "Oxygen & CPAP Delivery in All 50 States",
+  description: "Oxygen concentrators, CPAP and BiPAP machines shipped nationwide within 24 hours of verification and delivered the next business day in all 50 states.",
 };
 
 export default function Page() {

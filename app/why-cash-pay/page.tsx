@@ -5,8 +5,8 @@ import { DirectPriceGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/why-cash-pay" },
-  title: "Why Cash-Pay",
-  description: "The full reasoning behind not billing insurance, Medicaid, or Medicare — and what it buys you instead.",
+  title: "Buy Oxygen & CPAP Equipment Without Insurance",
+  description: "Why CIRRUS doesn't bill insurance, Medicaid or Medicare, and what you get instead: one clear price, no authorization wait and next-business-day delivery.",
 };
 
 export default function Page() {

@@ -5,7 +5,7 @@ import { Tilt } from "@/components/Tilt";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/glossary" },
-  title: "Glossary",
+  title: "Oxygen Therapy & CPAP Glossary",
   description: "Plain-language definitions for the oxygen therapy and CPAP/BiPAP terms used across CIRRUS — AHI, pulse dose, cmH2O, FEV1, and more.",
 };
 
