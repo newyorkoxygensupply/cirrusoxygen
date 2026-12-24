@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DELIVERY_PROMISE, CITIES, getCity, isIndexedCity, stateAbbr, type City } from "@/lib/cities";
 import { PRODUCTS, formatPrice, productAltText, productHref } from "@/lib/products";
+import { CITY_GUIDES } from "@/lib/city-guides";
+import { CityGuidePage } from "@/components/CityGuidePage";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
@@ -23,6 +25,16 @@ export async function generateMetadata({
   const { slug } = await params;
   const city = getCity(slug);
   if (!city) return {};
+  const guide = CITY_GUIDES[city.slug];
+  if (guide) {
+    const end = guide.intro.indexOf(". ", 60);
+    return {
+      title: `Oxygen Concentrators & CPAP Shipped to ${guide.name ?? city.city}, ${stateAbbr(city.state)}`,
+      description: end > 0 ? guide.intro.slice(0, end + 1) : guide.intro,
+      alternates: { canonical: `/areas-served/${city.slug}` },
+      ...(isIndexedCity(city.slug) ? {} : { robots: { index: false, follow: true } }),
+    };
+  }
   return {
     title: `Oxygen & CPAP Shipping to ${city.city}, ${stateAbbr(city.state)}`,
     description: `CIRRUS ships portable oxygen concentrators and CPAP/BiPAP systems to ${city.city}, ${city.state}, ${DELIVERY_PROMISE.toLowerCase()} Cash-pay, no insurance, no local office required.`,
@@ -198,6 +210,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     .slice(0, 8);
 
   const featured = featuredFor(city);
+  const guide = CITY_GUIDES[city.slug];
+  if (guide) {
+    const nearby = sameState.filter((c) => isIndexedCity(c.slug));
+    return <CityGuidePage city={city} guide={guide} products={featured} nearby={nearby} />;
+  }
   const faqs = faqFor(city);
 
   const crumbsLd = breadcrumbJsonLd([
