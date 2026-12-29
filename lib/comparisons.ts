@@ -22,7 +22,7 @@ export const COMPARISONS: Comparison[] = [
     slugB: "caire-freestyle-comfort",
     verdict: [
       "Both are FAA-approved portable concentrators from established manufacturers, and both show up repeatedly in this comparison for good reason — they're the two most commonly prescribed units in our portable line.",
-      "The practical difference for most buyers is pricing transparency: FreeStyle Comfort ships with a published price ($2,995); Rove 6 pricing is confirmed directly with your concierge specialist rather than listed. If a fixed number matters for budgeting up front, that alone may decide it before specs do.",
+      "The practical difference for most buyers is pricing transparency: FreeStyle Comfort ships with a published price ($3,745); Rove 6 pricing is confirmed directly with your concierge specialist rather than listed. If a fixed number matters for budgeting up front, that alone may decide it before specs do.",
       "Beyond price, the decision usually comes down to which one your prescribing physician and DME experience already trust — both are broadly comparable for daily ambulatory use, and neither is a clear technical upgrade over the other at this level of detail.",
     ],
   },
@@ -45,7 +45,7 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "oxygen-portable",
     slugB: "inogen-rove-6",
     verdict: [
-      "The Eclipse 5 sits in a different weight and price class than the Rove 6 — it's built for higher continuous-flow-equivalent prescriptions and is heavier and pricier ($3,200) as a result, not simply a more expensive version of the same thing.",
+      "The Eclipse 5 sits in a different weight and price class than the Rove 6 — it's built for higher continuous-flow-equivalent prescriptions and is heavier and pricier ($4,000) as a result, not simply a more expensive version of the same thing.",
       "Rove 6 is the lighter, more travel-oriented choice for pulse-dose prescriptions where portability is the priority day to day.",
       "If your prescription genuinely calls for the Eclipse 5's higher output capability, that clinical requirement should drive the choice — the two aren't interchangeable substitutes for each other despite both being \"portable\" concentrators.",
     ],
@@ -57,7 +57,7 @@ export const COMPARISONS: Comparison[] = [
     categoryB: "oxygen-stationary",
     slugB: "philips-everflo-q",
     verdict: [
-      "Both are budget-tier 5L continuous-flow home concentrators with the same 0.5–5 LPM flow range. The most visible difference here is price: Companion 5 is currently $995 (on sale from $1,095), EverFlo Q is $749.",
+      "Both are budget-tier 5L continuous-flow home concentrators with the same 0.5–5 LPM flow range. The most visible difference here is price: Companion 5 is $1,245, EverFlo Q is $749.",
       "On paper the EverFlo Q has a small edge: it is rated at 40 dBA and weighs 31 lbs, compared with 43.7 dBA at 3 LPM and 36 lbs for the Companion 5. Both carry a 3-year warranty.",
       "If price, weight or noise is the deciding factor, EverFlo Q is the stronger option. Philips has exited new US retail sales of most of its respiratory line, so Companion 5 may suit you better if ongoing manufacturer production matters to you.",
     ],
