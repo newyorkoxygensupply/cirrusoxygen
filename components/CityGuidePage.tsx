@@ -114,7 +114,8 @@ export function CityGuidePage({
             CIRRUS has no office in {name}. We ship to you within 24 hours of{" "}
             <Link href="/prescription" className={LINK}>verifying your prescription</Link>. {DELIVERY_PROMISE} Orders are
             self-pay, and a{" "}
-            <Link href="/concierge" className={LINK}>concierge specialist</Link> can answer questions before you buy. This page is general
+            <Link href="/concierge" className={LINK}>concierge specialist</Link>{" "}
+            can answer questions before you buy. This page is general
             information, so follow your doctor&rsquo;s advice and your device&rsquo;s manual.
           </p>
           {nearby.length > 0 && (
