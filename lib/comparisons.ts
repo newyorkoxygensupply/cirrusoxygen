@@ -7,6 +7,7 @@ export type Comparison = {
   slugA: string;
   categoryB: Category;
   slugB: string;
+  title: string; // how people search for the pair, without repeated brand or product type
   verdict: string[]; // genuinely written, not templated
 };
 
@@ -16,18 +17,20 @@ export type Comparison = {
 export const COMPARISONS: Comparison[] = [
   {
     slug: "inogen-rove-6-vs-caire-freestyle-comfort",
+    title: "Inogen Rove 6 vs. Caire FreeStyle Comfort",
     categoryA: "oxygen-portable",
     slugA: "inogen-rove-6",
     categoryB: "oxygen-portable",
     slugB: "caire-freestyle-comfort",
     verdict: [
       "Both are FAA-approved portable concentrators from established manufacturers, and both show up repeatedly in this comparison for good reason — they're the two most commonly prescribed units in our portable line.",
-      "The practical difference for most buyers is pricing transparency: FreeStyle Comfort ships with a published price ($2,995); Rove 6 pricing is confirmed directly with your concierge specialist rather than listed. If a fixed number matters for budgeting up front, that alone may decide it before specs do.",
+      "The practical difference for most buyers is pricing transparency: FreeStyle Comfort ships with a published price ($3,745); Rove 6 pricing is confirmed directly with your concierge specialist rather than listed. If a fixed number matters for budgeting up front, that alone may decide it before specs do.",
       "Beyond price, the decision usually comes down to which one your prescribing physician and DME experience already trust — both are broadly comparable for daily ambulatory use, and neither is a clear technical upgrade over the other at this level of detail.",
     ],
   },
   {
     slug: "oxygo-fit-plus-vs-oxygo-next-ng",
+    title: "OxyGo FIT+ vs. NEXT NG",
     categoryA: "oxygen-portable",
     slugA: "oxygo-fit-plus",
     categoryB: "oxygen-portable",
@@ -40,30 +43,33 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "caire-eclipse-5-vs-inogen-rove-6",
+    title: "Caire Eclipse 5 vs. Inogen Rove 6",
     categoryA: "oxygen-portable",
     slugA: "caire-eclipse-5",
     categoryB: "oxygen-portable",
     slugB: "inogen-rove-6",
     verdict: [
-      "The Eclipse 5 sits in a different weight and price class than the Rove 6 — it's built for higher continuous-flow-equivalent prescriptions and is heavier and pricier ($3,200) as a result, not simply a more expensive version of the same thing.",
+      "The Eclipse 5 sits in a different weight and price class than the Rove 6 — it's built for higher continuous-flow-equivalent prescriptions and is heavier and pricier ($4,000) as a result, not simply a more expensive version of the same thing.",
       "Rove 6 is the lighter, more travel-oriented choice for pulse-dose prescriptions where portability is the priority day to day.",
       "If your prescription genuinely calls for the Eclipse 5's higher output capability, that clinical requirement should drive the choice — the two aren't interchangeable substitutes for each other despite both being \"portable\" concentrators.",
     ],
   },
   {
     slug: "caire-companion-5-vs-philips-everflo-q",
+    title: "Caire Companion 5 vs. Philips EverFlo Q",
     categoryA: "oxygen-stationary",
     slugA: "caire-companion-5",
     categoryB: "oxygen-stationary",
     slugB: "philips-everflo-q",
     verdict: [
-      "Both are budget-tier 5L continuous-flow home concentrators with the same 0.5–5 LPM flow range. The most visible difference here is price: Companion 5 is currently $995 (on sale from $1,095), EverFlo Q is $749.",
+      "Both are budget-tier 5L continuous-flow home concentrators with the same 0.5–5 LPM flow range. The most visible difference here is price: Companion 5 is $1,245, EverFlo Q is $749.",
       "On paper the EverFlo Q has a small edge: it is rated at 40 dBA and weighs 31 lbs, compared with 43.7 dBA at 3 LPM and 36 lbs for the Companion 5. Both carry a 3-year warranty.",
       "If price, weight or noise is the deciding factor, EverFlo Q is the stronger option. Philips has exited new US retail sales of most of its respiratory line, so Companion 5 may suit you better if ongoing manufacturer production matters to you.",
     ],
   },
   {
     slug: "caire-newlife-intensity-10-vs-invacare-platinum-10",
+    title: "NewLife Intensity 10 vs. Platinum 10",
     categoryA: "oxygen-stationary",
     slugA: "caire-newlife-intensity-10",
     categoryB: "oxygen-stationary",
@@ -76,6 +82,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-airsense-11-autoset-vs-resmed-airsense-10-autoset",
+    title: "ResMed AirSense 11 vs. 10",
     categoryA: "sleep-cpap",
     slugA: "resmed-airsense-11-autoset",
     categoryB: "sleep-cpap",
@@ -88,6 +95,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-airsense-11-autoset-vs-philips-dreamstation-2",
+    title: "ResMed AirSense 11 vs. DreamStation 2",
     categoryA: "sleep-cpap",
     slugA: "resmed-airsense-11-autoset",
     categoryB: "sleep-cpap",
@@ -100,6 +108,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-airmini-vs-transcend-365-auto",
+    title: "ResMed AirMini vs. Transcend 365",
     categoryA: "sleep-travel",
     slugA: "resmed-airmini",
     categoryB: "sleep-travel",
@@ -112,6 +121,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-aircurve-10-vauto-vs-philips-dreamstation-bipap",
+    title: "AirCurve 10 VAuto vs. DreamStation BiPAP",
     categoryA: "sleep-bipap",
     slugA: "resmed-aircurve-10-vauto",
     categoryB: "sleep-bipap",
@@ -124,6 +134,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-astral-150-vs-resmed-stellar-150",
+    title: "ResMed Astral 150 vs. Stellar 150",
     categoryA: "sleep-bipap",
     slugA: "resmed-astral-150",
     categoryB: "sleep-bipap",
@@ -136,6 +147,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-airfit-f30-vs-resmed-airfit-f20",
+    title: "ResMed AirFit F30 vs. F20",
     categoryA: "sleep-mask",
     slugA: "resmed-airfit-f30",
     categoryB: "sleep-mask",
@@ -148,6 +160,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "resmed-airfit-p10-vs-fisher-paykel-brevida",
+    title: "AirFit P10 vs. Brevida",
     categoryA: "sleep-mask",
     slugA: "resmed-airfit-p10",
     categoryB: "sleep-mask",
@@ -160,6 +173,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "hamilton-c6-vs-draeger-evita-v800",
+    title: "Hamilton-C6 vs. Dräger Evita V800",
     categoryA: "ventilator",
     slugA: "hamilton-c6",
     categoryB: "ventilator",
@@ -172,6 +186,7 @@ export const COMPARISONS: Comparison[] = [
   },
   {
     slug: "zoll-z-vent-731-vs-zoll-emv-plus",
+    title: "Zoll Z Vent 731 vs. EMV+",
     categoryA: "ventilator",
     slugA: "zoll-z-vent-731",
     categoryB: "ventilator",

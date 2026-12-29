@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GUIDES, getGuide, resolveGuideProducts } from "@/lib/guides";
-import { formatPrice, productAltText, productHref } from "@/lib/products";
+import { formatPrice, getProduct, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
-import { breadcrumbJsonLd, itemListJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd } from "@/lib/schema";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -25,8 +25,8 @@ export async function generateMetadata({
   const g = getGuide(slug);
   if (!g) return {};
   return {
-    title: g.title,
-    description: g.dek,
+    title: g.seoTitle ?? g.title,
+    description: g.description ?? g.dek,
     alternates: { canonical: `/guides/${g.slug}` },
   };
 }
@@ -74,7 +74,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <Link
                 key={product.slug}
                 href={productHref(product)}
-                className="group flex cursor-pointer items-center gap-5 rounded-[.4rem] border border-border p-5 transition-colors hover:bg-surface-2"
+                className="group flex cursor-pointer flex-wrap items-center gap-x-5 gap-y-3 rounded-[.4rem] sm:flex-nowrap border border-border p-5 transition-colors hover:bg-surface-2"
               >
                 <ProductThumb image={product.image} name={product.name} alt={productAltText(product)} className="h-16 w-16 shrink-0" sizes="64px" />
                 <div className="min-w-0 flex-1">
@@ -82,7 +82,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   <h2 className="text-[15px] font-semibold">{product.name}</h2>
                   <p className="mt-1 text-[13px] text-muted">{note}</p>
                 </div>
-                <p className="shrink-0 font-mono text-[15px] tabular-nums">
+                <p className="w-full shrink-0 pl-[84px] font-mono text-[15px] tabular-nums sm:w-auto sm:pl-0">
                   {product.price === null ? (
                     "Call for Pricing"
                   ) : (
@@ -96,6 +96,61 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             ) : null
           )}
         </div>
+
+        {guide.table && (
+          <section className="mt-12">
+            <h2 className="font-display text-[20px] font-semibold text-balance">{guide.table.heading}</h2>
+            <div className="mt-4 overflow-x-auto" tabIndex={0} role="region" aria-label={guide.table.heading}>
+              <table className="w-full min-w-[620px] border-collapse text-left text-[13px]">
+                <thead>
+                  <tr>
+                    <th scope="col" className="border-b border-border py-3 pr-4 font-semibold">Model</th>
+                    {guide.table.columns.map(([label]) => (
+                      <th key={label} scope="col" className="border-b border-border py-3 pr-4 font-semibold">{label}</th>
+                    ))}
+                    <th scope="col" className="border-b border-border py-3 text-right font-semibold">Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {guide.table.slugs.map((s) => {
+                    const p = getProduct(guide.table!.category, s);
+                    if (!p) return null;
+                    return (
+                      <tr key={s}>
+                        <th scope="row" className="border-b border-border py-3 pr-4 font-semibold">
+                          <Link href={productHref(p)} className="cursor-pointer text-link underline underline-offset-2 hover:no-underline">{p.name}</Link>
+                        </th>
+                        {guide.table!.columns.map(([label, spec]) => (
+                          <td key={label} className="border-b border-border py-3 pr-4 text-muted tabular-nums">
+                            {p.specs?.find(([k]) => k === spec)?.[1] ?? "—"}
+                          </td>
+                        ))}
+                        <td className="border-b border-border py-3 text-right whitespace-nowrap tabular-nums">
+                          {p.price === null ? "Call" : formatPrice(p.price)}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
+        {guide.faqs && (
+          <section className="mt-12">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(guide.faqs)) }} />
+            <h2 className="font-display text-[20px] font-semibold text-balance">Common questions</h2>
+            <dl className="mt-4 flex flex-col gap-6">
+              {guide.faqs.map(([q, a]) => (
+                <div key={q}>
+                  <dt className="text-[15px] font-semibold">{q}</dt>
+                  <dd className="mt-1.5 text-[15px] leading-[1.75] text-muted">{a}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
 
         <p className="mt-10 border-t border-border pt-6 text-[14px] leading-relaxed text-muted">
           {guide.closing}
