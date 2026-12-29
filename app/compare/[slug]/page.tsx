@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { COMPARISONS, getComparison, guideForComparison, resolveComparison } from "@/lib/comparisons";
 import { formatPrice, productHref, weightPerBatteryHour } from "@/lib/products";
 import { breadcrumbJsonLd } from "@/lib/schema";
+import { metaDescription } from "@/lib/metadata";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
 
 export function generateStaticParams() {
@@ -26,8 +27,8 @@ export async function generateMetadata({
   const { a, b } = resolveComparison(c);
   if (!a || !b) return {};
   return {
-    title: `${a.name} vs. ${b.name}`,
-    description: `A real, honest comparison of the ${a.name} and ${b.name} — price, specs, and which one fits which prescription.`,
+    title: `${c.title}: Specs & Price`,
+    description: metaDescription(`${c.title}${a.price !== null && b.price !== null ? ` (${formatPrice(a.price)} and ${formatPrice(b.price)})` : ""}: see the differences side by side, and which one suits whom.`),
     alternates: { canonical: `/compare/${c.slug}` },
   };
 }
@@ -59,7 +60,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       b.price !== null ? `${formatPrice(b.price)}${b.compareAt ? ` (was ${formatPrice(b.compareAt)})` : ""}` : "Call for Pricing",
     ],
     ["Spec", a.spec ?? "—", b.spec ?? "—"],
-    ["FAA Approved", a.faaApproved ? "Yes" : "—", b.faaApproved ? "Yes" : "—"],
+    ...(a.faaApproved || b.faaApproved
+      ? ([["FAA Approved", a.faaApproved ? "Yes" : "—", b.faaApproved ? "Yes" : "—"]] as [string, string, string][])
+      : []),
     [
       "Condition",
       a.badge === "Refurbished" ? "Refurbished" : "New",
@@ -68,6 +71,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     ...(ratioA && ratioB
       ? ([["Weight per Hour of Runtime", `${ratioA.lbsPerHour} lbs/hr`, `${ratioB.lbsPerHour} lbs/hr`]] as [string, string, string][])
       : []),
+    // Every published spec either unit has, so the page answers the comparison itself.
+    ...[...new Set([...(a.specs ?? []), ...(b.specs ?? [])].map(([k]) => k))].map((k): [string, string, string] => [
+      k,
+      a.specs?.find(([l]) => l === k)?.[1] ?? "—",
+      b.specs?.find(([l]) => l === k)?.[1] ?? "—",
+    ]),
   ];
 
   return (
