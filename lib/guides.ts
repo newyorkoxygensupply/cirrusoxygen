@@ -102,8 +102,8 @@ export const GUIDES: Guide[] = [
       "A refurbished concentrator has been inspected, serviced, and tested before resale — a reasonable way to reduce cost if a new-unit warranty isn't the deciding factor for you. Confirm the specific warranty length with your concierge specialist, since it's typically shorter than on a new unit.",
     ],
     products: [
-      { category: "oxygen-stationary", slug: "refurbished-devilbiss-525ds", note: "Our lowest-priced refurbished stationary option." },
-      { category: "oxygen-stationary", slug: "refurbished-invacare-perfecto2-v", note: "A close second on price, similar 5L flow range." },
+      { category: "oxygen-stationary", slug: "refurbished-devilbiss-525ds", note: "Our lowest refurbished price on a home unit, shared with the EverFlo." },
+      { category: "oxygen-stationary", slug: "refurbished-invacare-perfecto2-v", note: "The next step up in price, with a similar 5L flow range." },
       { category: "oxygen-portable", slug: "refurbished-drive-devilbiss-igo2", note: "The most accessible refurbished portable option currently in stock." },
     ],
     closing: "Refurbished availability changes as units come in — ask your concierge specialist for current refurbished stock beyond what's listed here.",
