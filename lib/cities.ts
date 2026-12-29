@@ -11,8 +11,8 @@ export const DELIVERY_PROMISE = "Delivered the next business day.";
 /** How many city pages search engines may index, largest cities first. The
  * pages share almost all of their text, which Google's spam policy describes
  * as doorway pages, so they stay open to visitors but out of the index and the
- * sitemap. Raise this only for cities whose page says something of its own. */
-export const INDEXED_CITY_COUNT = 0;
+ * sitemap. Raise this only for cities with an entry in lib/city-guides.ts. */
+export const INDEXED_CITY_COUNT = 25;
 
 export const isIndexedCity = (slug: string) =>
   CITIES.findIndex((c) => c.slug === slug) < INDEXED_CITY_COUNT;
