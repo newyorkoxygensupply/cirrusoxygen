@@ -12,6 +12,8 @@ export type Article = {
    * renders `title` in full — this never changes visible article content,
    * only the title tag search engines show. Omit when `title` already fits. */
   seoTitle?: string;
+  /** Search-result description, when the dek is too long or indirect for one. */
+  description?: string;
   dek: string;
   date: string;
   readTime: string;
@@ -86,7 +88,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-concentrator-prescription-requirements",
     title: "Do you need a prescription for an oxygen concentrator? Yes — here's how it works",
-    seoTitle: "Do you need a prescription for an oxygen concentrator?",
+    seoTitle: "Oxygen Concentrator Prescription: Do You Need One?",
+    description: "Yes, every oxygen concentrator needs a prescription, new or used. What it has to say, how it is verified, and which accessories you can buy without one.",
     dek: "Concentrators are Class II medical devices, so the prescription isn't our policy — it's federal law. What verification actually looks like when you order.",
     date: "2026-06-30",
     readTime: "4 min",
@@ -102,14 +105,15 @@ export const ARTICLES: Article[] = [
   {
     slug: "how-loud-oxygen-concentrator-noise-levels",
     title: "How loud is an oxygen concentrator? Decibel ratings, translated into real rooms",
-    seoTitle: "How loud is an oxygen concentrator?",
+    seoTitle: "How Loud Is an Oxygen Concentrator? dB by Model",
+    description: "Most oxygen concentrators run at 37 to 58 decibels. Compare noise levels for portable and home models, and see how to make one quieter in a bedroom.",
     dek: "Spec sheets say 37 to 58 dBA. Here's what those numbers sound like in a bedroom, and why pulse and continuous units sound different in kind, not just degree.",
     date: "2026-06-22",
     readTime: "5 min",
     category: "Oxygen & Respiratory",
     series: "oxygen-guide",
     body: [
-      "Most oxygen concentrators run 37 to 58 dBA — roughly a quiet library at the low end and a running dishwasher at the high end. In our own catalog, portables span the GCE Zen-O lite at 37 dBA to the Philips SimplyGo at 43 dBA, with most units (Inogen Rove 4 and Rove 6, OxyGo NEXT NG and FIT+, Caire FreeStyle Comfort) sitting around 39 to 40. Home 5-liter units mostly rate between 40 and 45 dBA, and 10-liter machines run 55 to 58.",
+      "Most oxygen concentrators run 37 to 58 dBA — roughly a quiet library at the low end and a running dishwasher at the high end. In our own catalog, portables span the GCE Zen-O lite at 37 dBA to the Precision Medical EasyPulse POC 5 at 44 dBA, with most units (Inogen Rove 4 and Rove 6, OxyGo NEXT NG and FIT+, Caire FreeStyle Comfort) sitting around 39 to 40. Home 5-liter units mostly rate between 40 and 45 dBA, and 10-liter machines run 55 to 58.",
       "The number understates the real difference, which is the character of the sound. Pulse-dose portables produce a soft 'puff' with each breath — rhythmic, tied to your inhalation, and more noticeable in a silent room precisely because it's intermittent. Continuous-flow machines produce a steady white-noise hum that most people stop hearing within a week, the way you stop hearing a ceiling fan.",
       "For bedrooms, placement does more than model selection: a stationary unit doesn't need to be next to the bed. Standard tubing runs allow the machine to sit in a hallway or corner, which drops perceived loudness far more than three dBA on a spec sheet ever will. Hard floors reflect; rugs absorb; corners amplify.",
       "If sound is your deciding factor between two portables, compare their ratings at the setting you'll actually use — manufacturers typically quote the quietest setting, and both loudness and pitch rise as the compressor works harder at higher settings. It's one of the specs we list plainly on every product page, because it's one of the first things owners mention and the last thing most spec sheets make easy to find.",
@@ -435,16 +439,17 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-without-insurance-self-pay",
     title: "CPAP without insurance: what coverage actually requires, and what self-pay changes",
-    seoTitle: "CPAP without insurance",
+    seoTitle: "CPAP Without Insurance: What It Costs",
+    description: "CPAP machines cost $549 to $949 here without insurance, and masks $79 to $199. How self-pay compares with insurance rental and its usage rules.",
     dek: "Insurance CPAP coverage comes with a usage contract most people discover after signing. The honest comparison with just buying the machine.",
     date: "2026-07-10",
     readTime: "5 min",
     category: "Sleep Health",
     series: "cpap-guide",
     body: [
-      "CPAP without insurance means buying the machine outright instead of getting it through a contracted supplier's rental-with-compliance-monitoring arrangement — in our catalog that's $599 to $949 for a proven auto-CPAP, owned from day one, with no usage reporting to anyone. Insurance coverage is real, but it's conditional: Medicare requires at least 4 hours per night on 70% of nights in a 30-day window during the first 90 days, and commercial insurers commonly mirror that bar. Miss it and coverage can unwind.",
+      "CPAP without insurance means buying the machine outright instead of getting it through a contracted supplier's rental-with-compliance-monitoring arrangement — in our catalog that's $549 to $949 for a CPAP machine, owned from day one, with no usage reporting to anyone. Insurance coverage is real, but it's conditional: Medicare requires at least 4 hours per night on 70% of nights in a 30-day window during the first 90 days, and commercial insurers commonly mirror that bar. Miss it and coverage can unwind.",
       "Miss the compliance window and the arrangement can unwind: coverage for the machine ends, and depending on the plan you may owe rental charges or return the unit. None of this makes insurance coverage a bad deal — for many people it works exactly as designed — but it is a monitored usage contract, not a purchase, and the distinction matters most in the difficult first weeks when usage is hardest to sustain.",
-      "The self-pay math is more approachable in sleep than almost anywhere else in medical equipment: in our catalog, proven auto-CPAPs run $599–$949 — the ResMed AirSense 11 AutoSet, the current benchmark machine, is $949 — and masks are $79–$199. That's the entire setup, owned outright, with no usage reporting to anyone but you and your own physician, and no supplier relationship to maintain.",
+      "The self-pay math is more approachable in sleep than almost anywhere else in medical equipment: in our catalog, CPAP machines run $549–$949 — the ResMed AirSense 11 AutoSet, the current benchmark machine, is $949 — and masks are $79–$199. That's the entire setup, owned outright, with no usage reporting to anyone but you and your own physician, and no supplier relationship to maintain.",
       "CIRRUS doesn't bill insurance, Medicaid, or Medicare — by design, and we say so everywhere. If your deductible is high, your plan's DME benefit is rental-based, or you simply don't want your nightly hours adjudicated, buying outright is often the calmer path; if you have strong first-dollar DME coverage, use it. The honest answer is that this one genuinely depends on your plan — and we'd rather you do that math than skip it.",
     ],
     sources: [
@@ -2074,7 +2079,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "ventilator-service-contracts-biomed",
     title: "What a ventilator service plan actually covers — and what biomed keeps in-house",
-    seoTitle: "What a ventilator service plan actually covers",
+    seoTitle: "Ventilator Service Contracts: Plans and Coverage",
+    description: "Compare ventilator service plans: full service, maintenance only, and shared with your biomed team. What each covers, plus loaners, parts and software.",
     dek: "Preventive maintenance, life-limited parts, loaners, and software: the four questions that decide whether a service contract earns its line item.",
     date: "2026-05-15",
     readTime: "5 min",
@@ -2121,7 +2127,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "asthma-vs-copd-key-differences",
     title: "Asthma vs. COPD: the differences that actually change treatment",
-    seoTitle: "Asthma vs. COPD",
+    seoTitle: "Asthma vs. COPD: Key Differences Explained",
+    description: "Asthma narrowing is usually reversible, and COPD damage mostly isn't. How they differ in age of onset, testing, treatment and the need for home oxygen.",
     dek: "Both narrow the airways. Only one is generally reversible. The distinction most people blur together is the one that determines whether a rescue inhaler alone is enough, or whether oxygen becomes part of the picture at all.",
     date: "2026-07-12",
     readTime: "4 min",
@@ -2136,7 +2143,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-conserving-device-technology-explained",
     title: "Oxygen-conserving devices: how pulse-dose delivery stretches a tank's supply",
-    seoTitle: "Oxygen-conserving devices",
+    seoTitle: "Oxygen Conserving Devices: How Pulse Dose Works",
+    description: "An oxygen conserving device releases oxygen only as you breathe in, so a small tank lasts longer. How it works, and when continuous flow is needed instead.",
     dek: "A continuous-flow tank and a pulse-dose conserving device can deliver the same clinical benefit from wildly different amounts of gas. The mechanism is simpler than it sounds, and understanding it explains most portable equipment decisions.",
     date: "2026-07-13",
     readTime: "5 min",
@@ -2166,7 +2174,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-concentrator-troubleshooting-common-issues",
     title: "Oxygen concentrator troubleshooting: the alarms and issues that don't mean it's broken",
-    seoTitle: "Oxygen concentrator troubleshooting",
+    seoTitle: "Oxygen Concentrator Alarms and Problems: What to Check",
+    description: "Low purity, blocked tubing and overheating cause many oxygen concentrator alarms. What to check first, and when to call for service.",
     dek: "A purity alarm, a low-battery chirp, and an actual malfunction produce different responses — but only if you know which is which. The short list of what to check before assuming the machine needs service.",
     date: "2026-07-15",
     readTime: "5 min",
@@ -2196,7 +2205,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-humidifier-bottle-when-you-need-one",
     title: "Oxygen humidifier bottles: when you actually need one, and when you don't",
-    seoTitle: "Oxygen humidifier bottles",
+    seoTitle: "Oxygen Humidifier Bottle: When Do You Need One?",
+    description: "Most people on less than about 4 liters a minute don't need a humidifier bottle. When it helps, why most portables can't use one, and how to keep it clean.",
     dek: "Humidifier bottles are standard equipment for some prescriptions and unnecessary clutter for others. The flow-rate threshold that actually determines which category you're in.",
     date: "2026-07-17",
     readTime: "4 min",
@@ -2211,7 +2221,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-therapy-weaning-protocol-how-it-works",
     title: "Weaning off oxygen therapy: how the process actually works, and who's a candidate",
-    seoTitle: "Weaning off oxygen therapy",
+    seoTitle: "Weaning Off Oxygen Therapy: How It Works",
+    description: "Some people can come off home oxygen after an illness. How doctors test you at rest and walking, lower the flow in steps, and decide if it is safe.",
     dek: "Supplemental oxygen isn't automatically permanent. For the right patients — usually those started during an acute illness rather than progressive chronic lung disease — there's a structured path off it.",
     date: "2026-07-18",
     readTime: "5 min",
@@ -2226,7 +2237,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "selling-secondhand-oxygen-concentrator-market",
     title: "The market for used oxygen concentrators: what's worth buying, and what isn't",
-    seoTitle: "The market for used oxygen concentrators",
+    seoTitle: "Buying a Used Oxygen Concentrator: What to Check",
+    description: "Sieve bed hours, service history and parts support decide whether a used oxygen concentrator is a bargain. What to ask before you buy one.",
     dek: "A secondhand concentrator can be a genuine bargain or a false economy, and the difference usually comes down to sieve bed hours and whether it's a manufacturer-refurbished unit or a private resale with no service history.",
     date: "2026-07-19",
     readTime: "5 min",
@@ -2288,7 +2300,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-humidifier-chamber-troubleshooting",
     title: "CPAP humidifier chamber problems: mineral buildup, leaks, and the fixes that actually work",
-    seoTitle: "CPAP humidifier chamber problems",
+    seoTitle: "CPAP Water Chamber Problems: Residue and Leaks",
+    description: "White residue in a CPAP water chamber is mineral scale from tap water. How to prevent it, why chambers leak, and what to check if you feel no moisture.",
     dek: "White residue in the water chamber, water pooling where it shouldn't, and a humidifier that seems to do nothing at all — the three most common humidifier complaints, and what's actually behind each one.",
     date: "2026-07-13",
     readTime: "4 min",
@@ -3102,7 +3115,8 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-power-outage-planning-caregivers",
     title: "Power outage planning for oxygen-dependent patients: what caregivers need in place",
-    seoTitle: "Power outage planning for oxygen-dependent patients",
+    seoTitle: "Home Oxygen Power Outage Plan for Caregivers",
+    description: "A concentrator stops when the power does. How to plan backup oxygen, work out battery hours, register with your utility and write a plan anyone can follow.",
     dek: "For an oxygen-dependent patient, a power outage is a genuine emergency requiring a specific plan established well before it happens, not improvised in the moment.",
     date: "2026-07-27",
     readTime: "5 min",

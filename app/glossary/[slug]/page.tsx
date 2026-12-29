@@ -23,7 +23,7 @@ export async function generateMetadata({
   const g = getGlossaryTerm(slug);
   if (!g) return {};
   return {
-    title: `${g.term}: Meaning`,
+    title: g.seoTitle ?? `${g.term}: Meaning`,
     description: metaDescription(g.definition[0]),
     alternates: { canonical: `/glossary/${g.slug}` },
   };

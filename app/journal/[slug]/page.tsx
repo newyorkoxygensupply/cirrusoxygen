@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ARTICLES, SERIES, getArticle, relatedArticles, topicSlug } from "@/lib/journal";
 import { ArticleCover } from "@/components/ArticleCover";
-import { LivePrices } from "@/components/LivePrices";
+import { LivePrices, NoiseTable } from "@/components/LivePrices";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
 import { metaDescription } from "@/lib/metadata";
 import { blogPostingJsonLd, breadcrumbJsonLd, howToJsonLd } from "@/lib/schema";
@@ -88,7 +88,7 @@ export async function generateMetadata({
   if (!article) return {};
   const url = `/journal/${article.slug}`;
   const seoTitle = article.seoTitle ?? article.title;
-  const description = metaDescription(article.dek);
+  const description = article.description ?? metaDescription(article.dek);
   return {
     title: seoTitle,
     description,
@@ -182,6 +182,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </div>
 
           <LivePrices slug={article.slug} />
+          <NoiseTable slug={article.slug} />
 
           {SHOP_LINKS[article.category] && (
             <p className="mt-10 border-t border-border pt-6 text-[14px] text-muted">
