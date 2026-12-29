@@ -5,9 +5,15 @@ export type GuideProductRef = { category: Category; slug: string; note: string }
 export type Guide = {
   slug: string;
   title: string;
+  /** For the browser tab and search results, when it should differ from the title. */
+  seoTitle?: string;
+  description?: string;
   dek: string;
   intro: string[];
   products: GuideProductRef[];
+  /** Comparison table. Values come from each product's own specs in the catalog. */
+  table?: { heading: string; category: Category; slugs: string[]; columns: [label: string, spec: string][] };
+  faqs?: [question: string, answer: string][];
   closing: string;
 };
 
@@ -28,16 +34,34 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "best-lightweight-portable-oxygen-concentrator-daily-carry",
-    title: "Best Lightweight Portable Oxygen Concentrator for Daily Carry",
-    dek: "For everyday ambulatory use, weight on your shoulder matters more than maximum battery runtime.",
+    title: "Best Lightweight Portable Oxygen Concentrators for Daily Carry",
+    seoTitle: "Lightest Portable Oxygen Concentrators, Ranked by Weight",
+    description: "The lightest portable oxygen concentrators weigh 2.8 to 2.9 pounds. Compare 10 models by weight, flow settings, battery life and price.",
+    dek: "The lightest portable oxygen concentrator we carry is the OxyGo FIT, at 2.8 pounds with its battery. The Inogen Rove 4 and OxyGo FIT+ are next, at 2.9 pounds.",
     intro: [
-      "If a concentrator is coming with you most of the day, every pound matters more than it does for occasional travel. This is a different priority ranking than the travel guide above — daily comfort over maximum battery capacity.",
+      "If a concentrator goes with you most of the day, every pound counts. But the lightest models also have the fewest flow settings, so start with your prescription and then choose the lightest unit that covers it.",
+      "Every model here delivers pulse dose oxygen, a puff each time you breathe in. If your prescription calls for continuous flow, none of these will do, and you need a larger portable.",
     ],
     products: [
-      { category: "oxygen-portable", slug: "oxygo-fit-plus", note: "2.9 lbs with a single battery and 4 pulse settings, within a tenth of a pound of the lightest unit in our catalog." },
-      { category: "oxygen-portable", slug: "inogen-rove-6", note: "A heavier but still genuinely portable option, worth considering if your prescription needs settings beyond what FIT+ offers." },
+      { category: "oxygen-portable", slug: "oxygo-fit", note: "The lightest we carry, at 2.8 lbs. It has 3 pulse settings, so it suits lower prescriptions." },
+      { category: "oxygen-portable", slug: "inogen-rove-4", note: "2.9 lbs with 4 pulse settings, and up to 5.75 hours at setting 1 on the extended battery." },
+      { category: "oxygen-portable", slug: "oxygo-fit-plus", note: "2.9 lbs with 4 pulse settings. The double battery brings it to 3.4 lbs." },
+      { category: "oxygen-portable", slug: "oxygo-next", note: "4.7 lbs with 6 pulse settings, for prescriptions the smaller units can't cover." },
+      { category: "oxygen-portable", slug: "caire-freestyle-comfort", note: "5 lbs, with 8 to 16 hours of battery. The pick when time away from an outlet matters more than the last two pounds." },
     ],
-    closing: "Weight differences of a pound or two sound minor on paper but are noticeable after a full day of wear — if you can, ask your concierge specialist about a trial period before committing.",
+    table: {
+      heading: "Portable concentrators compared, lightest first",
+      category: "oxygen-portable",
+      slugs: ["oxygo-fit", "inogen-rove-4", "oxygo-fit-plus", "oxygo-next", "inogen-rove-6", "oxygo-next-ng", "drive-devilbiss-igo2", "caire-freestyle-comfort", "gce-zen-o-lite", "resmed-mobi"],
+      columns: [["Weight", "Weight"], ["Settings", "Flow Settings"], ["Battery", "Battery Life"]],
+    },
+    faqs: [
+      ["What is the lightest portable oxygen concentrator?", "In our catalog it is the OxyGo FIT, at 2.8 pounds with its single battery. The Inogen Rove 4 and OxyGo FIT+ follow at 2.9 pounds."],
+      ["Which portable oxygen concentrators weigh under 5 pounds?", "Seven that we carry: the OxyGo FIT (2.8 lbs), Inogen Rove 4 (2.9), OxyGo FIT+ (2.9), OxyGo NEXT (4.7), Inogen Rove 6 (4.8), OxyGo NEXT NG (4.8) and Drive DeVilbiss iGo2 (4.95)."],
+      ["Do lighter concentrators give less oxygen?", "The lightest ones have fewer settings: 3 on the OxyGo FIT and 4 on the Rove 4 and FIT+, against 6 on the Rove 6. A setting number is not the same as liters per minute and varies between brands, so ask your prescriber which settings you need."],
+      ["Is there a lightweight portable with continuous flow?", "Not in this weight class. The portables we carry that deliver up to 3 liters a minute of continuous flow weigh 16.7 pounds or more."],
+    ],
+    closing: "A pound or two sounds minor on paper, but you notice it after a full day of wear. Several of these can be rented first, which is the simplest way to find out.",
   },
   {
     slug: "best-cpap-mask-for-side-sleepers",
@@ -82,15 +106,30 @@ export const GUIDES: Guide[] = [
   {
     slug: "best-stationary-oxygen-concentrator-for-home-use",
     title: "Best Stationary Oxygen Concentrator for Home Use",
-    dek: "The right stationary unit depends almost entirely on your prescribed LPM range, not brand preference.",
+    seoTitle: "Best Home Oxygen Concentrators Compared: 5L and 10L",
+    description: "Compare 9 home oxygen concentrators by flow, weight, noise and price, from $649. See which suits 2, 5 or 10 liters a minute, and which run quietest.",
+    dek: "For most prescriptions up to 5 liters a minute, start with the Philips EverFlo Q: 31 pounds, 40 dBA and $749. Above 5 liters you need a 10 liter unit.",
     intro: [
-      "Stationary concentrators split cleanly into two flow classes — 5L units for lower-to-moderate prescriptions, and 10L units for higher-flow needs. Start with your prescribed range, then compare price within that class.",
+      "Your prescribed flow decides most of this. Home concentrators come in two main sizes: 5 liter units for low to moderate prescriptions, and 10 liter units for higher ones. Find your size first, then compare noise, weight and price within it.",
+      "Noise matters more than people expect, because the machine often runs in the room where you sleep. Among the units here, ratings go from 40 to just under 58 decibels.",
     ],
     products: [
-      { category: "oxygen-stationary", slug: "philips-everflo-q", note: "5L unit (0.5–5 LPM) at a quiet 40 dBA, currently our lowest-priced new 5L option." },
-      { category: "oxygen-stationary", slug: "caire-companion-5", note: "5L unit with the same 0.5–5 LPM range as the EverFlo Q and a 3-year warranty." },
-      { category: "oxygen-stationary", slug: "invacare-platinum-10", note: "10L unit (2–10 LPM), our lower-priced option in the high-flow class." },
-      { category: "oxygen-stationary", slug: "caire-newlife-intensity-10", note: "10L unit, the alternative high-flow option if Platinum 10 isn't the right fit." },
+      { category: "oxygen-stationary", slug: "philips-everflo-q", note: "0.5 to 5 LPM at a quiet 40 dBA, and 31 lbs. It ties for our lowest price on a new 5 liter unit." },
+      { category: "oxygen-stationary", slug: "caire-companion-5", note: "The same 0.5 to 5 LPM range as the EverFlo Q, with a 3-year warranty. Caire still makes it, while Philips has left most of this market in the US." },
+      { category: "oxygen-stationary", slug: "invacare-platinum-10", note: "2 to 10 LPM, and the lower-priced of our two 10 liter units." },
+      { category: "oxygen-stationary", slug: "caire-newlife-intensity-10", note: "2 to 10 LPM at 55 dBA, the other 10 liter choice." },
+    ],
+    table: {
+      heading: "Home concentrators compared",
+      category: "oxygen-stationary",
+      slugs: ["philips-simplyflo", "philips-everflo-q", "philips-everflo", "drive-devilbiss-525ds", "invacare-perfecto2-v", "caire-companion-5", "inogen-voxi-5", "invacare-platinum-10", "caire-newlife-intensity-10"],
+      columns: [["Flow", "Flow Rate"], ["Weight", "Weight"], ["Noise", "Noise Level"]],
+    },
+    faqs: [
+      ["What size home oxygen concentrator do I need?", "It depends on the flow your doctor prescribed. A 5 liter unit covers prescriptions up to 5 liters a minute. Above that you need a 10 liter unit, which weighs more, sounds louder and uses more power."],
+      ["Which home oxygen concentrator is the quietest?", "The Philips EverFlo Q and Invacare Perfecto2 V are both rated at 40 dBA, the lowest rating among the home units we carry that publish one. The 10 liter models run at about 55 to 58 dBA."],
+      ["How much does a home oxygen concentrator cost?", "New ones in our catalog run from $649 for the Philips SimplyFlo, which goes up to 2 liters a minute, to $1,995 for the 10 liter Caire NewLife Intensity 10. Several 5 liter models are $749. Refurbished units start at $599."],
+      ["Do I need a prescription for a home oxygen concentrator?", "Yes. Oxygen concentrators are prescription devices, new or refurbished. We verify your prescription before the unit ships."],
     ],
     closing: "See our Companion 5 vs. EverFlo Q and NewLife Intensity 10 vs. Platinum 10 comparisons for the detailed differences within each class.",
   },
@@ -110,15 +149,32 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "best-minimal-contact-cpap-mask",
-    title: "Best Minimal-Contact CPAP Mask",
-    dek: "For anyone who's struggled with a full-face mask, these are the least bulky options in our catalog.",
+    title: "Best Minimal-Contact CPAP Masks",
+    seoTitle: "Best Minimal-Contact CPAP Masks for Claustrophobia",
+    description: "The least bulky CPAP masks if a full-face mask feels claustrophobic. Compare nasal pillow, nasal cradle and under-nose masks by style, size and price.",
+    dek: "If a full-face mask feels claustrophobic, start with a nasal pillow mask. It seals at the nostrils and leaves the rest of your face clear.",
     intro: [
-      "Minimal-contact nasal pillow masks seal directly at the nostril rather than covering the outside of the nose — the lowest-profile option available, and often the first thing worth trying for anyone who finds a full-face mask claustrophobic.",
+      "CPAP masks come in a few sizes of coverage. Nasal pillows touch the least, sealing right at the nostrils. A nasal cradle sits just under the nose. A standard full-face mask covers the nose and mouth.",
+      "The smaller styles only work if you breathe through your nose while you sleep. If you breathe through your mouth, a full-face mask with an under-nose cushion, such as the AirFit F30, keeps the bridge of your nose clear.",
     ],
     products: [
       { category: "sleep-mask", slug: "resmed-airfit-p10", note: "QuietAir woven-mesh venting for quieter exhaust." },
       { category: "sleep-mask", slug: "f-p-brevida", note: "AirPillow seal, our lowest-priced nasal pillow option." },
+      { category: "sleep-mask", slug: "resmed-airfit-p30i", note: "Nasal pillows with the hose at the top of your head, so nothing hangs in front of your face." },
       { category: "sleep-mask", slug: "resmed-airfit-n30i", note: "A nasal cradle style with top-of-head tube routing, for those who want a bit more nasal coverage than a pillow style." },
+      { category: "sleep-mask", slug: "resmed-airfit-f30", note: "A full-face mask with an under-nose cushion, for people who breathe through their mouth." },
+    ],
+    table: {
+      heading: "Low-profile masks compared",
+      category: "sleep-mask",
+      slugs: ["f-p-brevida", "resmed-airfit-p10", "resmed-airfit-p30i", "resmed-airfit-n30i", "philips-dreamwear-nasal", "resmed-airfit-n30", "resmed-airfit-f30"],
+      columns: [["Style", "Type"], ["Hose", "Tube Connection"]],
+    },
+    faqs: [
+      ["What is the least bulky type of CPAP mask?", "A nasal pillow mask. It seals at the nostrils, with no cushion over the bridge of the nose or the mouth. The ResMed AirFit P10 and Fisher & Paykel Brevida are two examples."],
+      ["What CPAP mask is best for claustrophobia?", "Many people start with nasal pillows, because they leave the eyes, cheeks and mouth clear. A mask with the hose at the top of the head, such as the AirFit P30i, also keeps the tube out of view."],
+      ["Can I use a minimal-contact mask if I breathe through my mouth?", "Nasal pillows and nasal cradles leave the mouth uncovered, so air can escape. A full-face mask with an under-nose cushion, such as the AirFit F30, is the lower-profile choice. Ask your sleep clinician if you aren't sure how you breathe at night."],
+      ["Do I need a prescription to buy a CPAP mask?", "Not for the masks we sell. The CPAP machine itself does need one."],
     ],
     closing: "All sales are final, so it's worth talking sizing through with your concierge specialist before you order rather than reading specs alone.",
   },
