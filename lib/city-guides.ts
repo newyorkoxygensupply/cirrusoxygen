@@ -93,7 +93,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     "sections": [
       {
         "title": "Cold weather habits",
-        "body": "Many portable units are rated to run at 41°F and above. Carry yours under or close to your coat with the vents clear, keep the spare battery in an inside pocket, and let a cold unit warm up indoors before you start it."
+        "body": "Many portable units are rated to run at 41°F and above. Carry yours close to your body but never cover the vents, keep the spare battery in an inside pocket, and let a cold unit warm up indoors before you start it."
       },
       {
         "title": "Dry radiators, wet hoses",
@@ -128,7 +128,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
       },
       {
         "title": "Two companies, two calls",
-        "body": "CenterPoint restores the lines, but you buy electricity from a retail provider. Ask your provider about critical care or chronic condition status, and still keep your own backup, because neither one guarantees power."
+        "body": "CenterPoint restores the lines, but you buy electricity from a retail provider. Texas has critical care and chronic condition status for homes with medical equipment. Your doctor completes part of the form and sends it to CenterPoint. Neither status guarantees power, so keep your own backup."
       }
     ],
     "question": {
@@ -228,7 +228,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     "sections": [
       {
         "title": "Safety shutoffs in the backcountry",
-        "body": "SDG&E can cut power in high fire risk areas during strong, dry winds. Ask about its Medical Baseline program, which includes extra shutoff notices, and keep a charged battery ready each fall."
+        "body": "SDG&E can cut power in high fire risk areas during strong, dry winds. Ask about its Medical Baseline program, which can add extra shutoff notices, and keep a charged battery ready each fall."
       },
       {
         "title": "Going up to Julian",
@@ -279,7 +279,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
         "elevationFt": 62
       }
     ],
-    "power": "PG&E delivers power; San José Clean Energy supplies most homes",
+    "power": "PG&E delivers power; San José Clean Energy is the default supplier",
     "headline": "Quiet oxygen and CPAP for home offices",
     "intro": "Plenty of San Jose residents work from home, and a stationary concentrator humming beside a video call is a real complaint. Noise deserves as much attention as liters per minute.",
     "sections": [
@@ -383,7 +383,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
         "elevationFt": 13
       }
     ],
-    "power": "PG&E delivers power; CleanPowerSF supplies most homes",
+    "power": "PG&E delivers power; your supplier is CleanPowerSF or PG&E",
     "headline": "Oxygen and CPAP for hills and fog",
     "intro": "A walk of three blocks in San Francisco can include a climb most cities would build an elevator for. Oxygen needs often rise with effort, so the hill matters more than the distance.",
     "sections": [
@@ -419,7 +419,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
       },
       {
         "title": "Heat and outages together",
-        "body": "In June 2022, storms followed by extreme heat left parts of Columbus without power on some of the hottest days of the year. A CPAP battery covers a night or two, depending on whether the humidifier is on."
+        "body": "In June 2022, storms followed by extreme heat left parts of Columbus without power on some of the hottest days of the year. A CPAP battery can cover a night or more, depending on its size, your pressure and whether the humidifier is on."
       }
     ],
     "question": {
@@ -461,7 +461,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
         "elevationFt": 606
       }
     ],
-    "power": "Oncor runs the lines; your retail provider sends the bill",
+    "power": "Oncor runs the lines in most of the city; your retail provider sends the bill",
     "headline": "Oxygen and CPAP for outdoor heat and big venues",
     "intro": "Between the Stockyards, the stock show and a long summer, a day out in Fort Worth means heat, dust and a lot of walking. Pick a portable unit for that day, not for the sofa.",
     "sections": [
@@ -471,7 +471,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
       },
       {
         "title": "Stay clear of the grill",
-        "body": "Oxygen makes fires start faster and burn hotter. Turn it off and move well away from smokers, pits, campfires and anyone smoking, and remember that clothing holds extra oxygen for a while."
+        "body": "Oxygen makes fires start faster and burn hotter. While you use it, stay well away from smokers, pits, campfires and anyone smoking, and remember that clothing holds extra oxygen for a while."
       }
     ],
     "question": {
@@ -535,7 +535,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     "airports": [
       {
         "code": "MEM",
-        "name": "Memphis International",
+        "name": "Frederick W. Smith International",
         "elevationFt": 341
       }
     ],
@@ -628,7 +628,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     "sections": [
       {
         "title": "Getting through screening",
-        "body": "Carry a copy of your prescription and the manual's page on X-ray safety. Tell the officer it's medical equipment before it goes on the belt, and ask for a hand check if you can't be disconnected."
+        "body": "Carry a copy of your prescription and the manual's page on X-ray safety. Tell the officer it's medical equipment before it goes on the belt, and say whether you can safely disconnect. If you can't, TSA tests it for traces of explosives instead."
       },
       {
         "title": "Storm outages",
@@ -637,7 +637,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     ],
     "question": {
       "q": "Can a portable concentrator go through an X-ray?",
-      "a": "The device usually can, but you may need oxygen while it's scanned. Ask TSA or building security for options before you disconnect."
+      "a": "The device usually can, but you may need oxygen while it's scanned. Ask your doctor beforehand whether a short break is safe, and tell the officer if it isn't."
     }
   },
   "boston-massachusetts": {

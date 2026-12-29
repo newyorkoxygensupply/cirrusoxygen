@@ -8,6 +8,12 @@ import { CityGuidePage } from "@/components/CityGuidePage";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
+// Guides past INDEXED_CITY_COUNT have not had their local facts checked, so those
+// cities keep the general page until they do.
+function checkedGuide(slug: string) {
+  return isIndexedCity(slug) ? CITY_GUIDES[slug] : undefined;
+}
+
 export function generateStaticParams() {
   return CITIES.map((c) => ({ slug: c.slug }));
 }
@@ -25,12 +31,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const city = getCity(slug);
   if (!city) return {};
-  const guide = CITY_GUIDES[city.slug];
+  const guide = checkedGuide(city.slug);
   if (guide) {
     const end = guide.intro.indexOf(". ", 60);
+    const lead = end > 0 ? guide.intro.slice(0, end + 1) : guide.intro;
+    const ships = `Oxygen and CPAP equipment shipped to ${guide.name ?? city.city} within 24 hours of prescription verification.`;
     return {
       title: `Oxygen Concentrators & CPAP Shipped to ${guide.name ?? city.city}, ${stateAbbr(city.state)}`,
-      description: end > 0 ? guide.intro.slice(0, end + 1) : guide.intro,
+      description: lead.length < 120 ? `${ships} ${lead}` : lead,
       alternates: { canonical: `/areas-served/${city.slug}` },
       ...(isIndexedCity(city.slug) ? {} : { robots: { index: false, follow: true } }),
     };
@@ -210,7 +218,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     .slice(0, 8);
 
   const featured = featuredFor(city);
-  const guide = CITY_GUIDES[city.slug];
+  const guide = checkedGuide(city.slug);
   if (guide) {
     const nearby = sameState.filter((c) => isIndexedCity(c.slug));
     return <CityGuidePage city={city} guide={guide} products={featured} nearby={nearby} />;
