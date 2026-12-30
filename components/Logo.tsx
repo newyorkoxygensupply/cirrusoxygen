@@ -1,49 +1,60 @@
+import { useId } from "react";
+
 /**
- * The CIRRUS mark: three wisp strokes echoing actual cirrus clouds — thin,
- * high-altitude streaks that (unlike lower clouds) catch warm light first at
- * sunset while the sky around them stays cool. The two upper wisps take
- * the text colour; the lowest one alone carries the orange accent, like a cirrus
- * streak lit from below — a real, specific idea, not a decorative gradient.
+ * The CIRRUS "Horizon" mark: a full disc (a breath of oxygen) crossed by two
+ * cirrus wisps, in the same blue-to-orange spectrum as the home page headline.
+ * Two cuts of the same drawing: below 32px the wisps are wider so they stay open.
+ * The app icons and share images use the same drawing.
  */
+const MARK_PATH =
+  "M4 50C4 24.59 24.59 4 50 4C67.41 4 82.55 13.67 90.37 27.93C65.1 24.34 43.81 28.57 27 45.3C49.47 35.56 71.25 35.38 95.22 41.54C95.73 44.28 96 47.11 96 50C96 75.41 75.41 96 50 96C31.22 96 15.08 84.75 7.93 68.62C32.6 60.14 54.78 59.46 75 63.1C55.51 50.64 30.99 48.67 4.48 56.7C4.17 54.51 4 52.27 4 50Z";
+const MARK_PATH_SMALL =
+  "M4 50C4 24.59 24.59 4 50 4C66.56 4 81.07 12.75 89.17 25.87C64.43 22.86 43.54 28.02 27 45.9C49.57 36.62 71.43 36.71 95.52 43.35C95.84 45.52 96 47.74 96 50C96 75.41 75.41 96 50 96C31.79 96 16.06 85.42 8.6 70.07C33 61.42 54.96 60.5 75 63.3C55.46 49.62 30.86 47.35 4.27 55.01C4.09 53.37 4 51.69 4 50Z";
+
+/** LogoMark for `ImageResponse` share images, which can't read CSS variables. */
+export function ShareImageMark({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="4 4 92 92">
+      <defs>
+        <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="14" y1="20" x2="86" y2="82">
+          <stop offset="0" stopColor="#2997ff" />
+          <stop offset=".4" stopColor="#bf5af2" />
+          <stop offset=".7" stopColor="#ff375f" />
+          <stop offset="1" stopColor="#ff9f0a" />
+        </linearGradient>
+      </defs>
+      <path d={MARK_PATH} fill="url(#spectrum)" />
+    </svg>
+  );
+}
+
 export function LogoMark({ size = 24, className = "" }: { size?: number; className?: string }) {
+  // Each copy needs its own gradient id: header and footer both draw the mark.
+  const gradientId = useId();
   return (
     <svg
       width={size}
-      height={(size * 26) / 34}
-      viewBox="0 0 34 26"
-      fill="none"
-      className={className}
+      height={size}
+      viewBox="4 4 92 92"
+      className={`shrink-0 ${className}`}
       aria-hidden="true"
     >
-      <path
-        d="M3 7.5C9 2.5 19 2.5 31 7"
-        stroke="currentColor"
-        className="text-text"
-        strokeWidth="3.1"
-        strokeLinecap="round"
-      />
-      <path
-        d="M6.5 14.5C11.5 11 19.5 11 26.5 14"
-        stroke="currentColor"
-        className="text-text"
-        strokeWidth="2.5"
-        strokeLinecap="round"
-        opacity="0.62"
-      />
-      <path
-        d="M10 21.5C13.7 19.3 18.7 19.3 23 21"
-        stroke="currentColor"
-        className="text-accent-warm"
-        strokeWidth="2.1"
-        strokeLinecap="round"
-      />
+      <defs>
+        <linearGradient id={gradientId} gradientUnits="userSpaceOnUse" x1="14" y1="20" x2="86" y2="82">
+          <stop stopColor="var(--pop-blue)" />
+          <stop offset=".4" stopColor="var(--pop-violet)" />
+          <stop offset=".7" stopColor="var(--pop-pink)" />
+          <stop offset="1" stopColor="var(--pop-orange)" />
+        </linearGradient>
+      </defs>
+      <path d={size < 32 ? MARK_PATH_SMALL : MARK_PATH} fill={`url(#${gradientId})`} />
     </svg>
   );
 }
 
 /**
- * The 404/error illustration: the same three wisp strokes as LogoMark, but
- * drifted apart — the formation has scattered rather than swept together.
+ * The 404/error illustration: cirrus wisps like the two that cross LogoMark,
+ * but drifted apart — scattered rather than swept together.
  * One idea, extended, instead of a generic broken-robot or torn-paper
  * cliché. Framed in the same "instrument dial" rings used for editorial
  * hero icons, so an error page still reads as part of one visual system.
@@ -83,9 +94,7 @@ export function Logo({ className = "", iconSize = 24 }: { className?: string; ic
   return (
     <span className={`inline-flex items-center gap-2 ${className}`}>
       <LogoMark size={iconSize} />
-      <span className="font-display font-bold tracking-tight">
-        CIRRUS<span className="text-accent-warm">.</span>
-      </span>
+      <span className="font-display font-bold tracking-tight">CIRRUS</span>
     </span>
   );
 }

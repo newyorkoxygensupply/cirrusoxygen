@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { ShareImageMark } from "@/components/Logo";
 import { ARTICLES, getArticle } from "@/lib/journal";
 
 export const size = { width: 1200, height: 630 };
@@ -40,8 +41,9 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", fontSize: 32, fontWeight: 700, color: "#14171a" }}>
-          CIRRUS<span style={{ color: `hsl(${hue} 40% 32%)` }}>.</span>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 32, fontWeight: 700, color: "#14171a" }}>
+          <ShareImageMark size={40} />
+          CIRRUS
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           {article && (
