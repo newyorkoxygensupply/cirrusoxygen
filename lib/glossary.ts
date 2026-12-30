@@ -1,6 +1,8 @@
 export type GlossaryTerm = {
   slug: string;
   term: string;
+  /** Search-result title, when people look the term up in other words. */
+  seoTitle?: string;
   definition: string[];
   relatedHref?: string;
   relatedLabel?: string;
@@ -48,8 +50,9 @@ export const GLOSSARY: GlossaryTerm[] = [
   {
     slug: "cmh2o",
     term: "cmH₂O (Centimeters of Water Pressure)",
+    seoTitle: "cmH2O Meaning and Full Form in Medicine",
     definition: [
-      "The pressure unit used for CPAP and BiPAP prescriptions — the amount of air pressure, measured in centimeters of water displacement, delivered to keep the airway open.",
+      "cmH₂O stands for centimeters of water, a unit of pressure. One cmH₂O is the pressure at the bottom of a column of water one centimeter deep. In medicine it measures breathing pressures, such as the air pressure a CPAP, BiPAP or ventilator delivers.",
       "Typical CPAP prescriptions range from 4–20 cmH₂O. BiPAP prescriptions specify two separate numbers: IPAP (inhale pressure) and EPAP (exhale pressure), since bi-level devices deliver different pressure for each phase of breathing.",
     ],
     relatedHref: "/sleep/bipap-apap",
@@ -269,8 +272,9 @@ export const GLOSSARY: GlossaryTerm[] = [
   {
     slug: "rx-required",
     term: "Rx (Prescription) Required",
+    seoTitle: "What Does \"Rx Required\" Mean?",
     definition: [
-      "Indicates a device is a regulated medical device under FDA rules, requiring a valid, verified prescription before it can be sold and shipped — applies to all oxygen concentrators and CPAP/BiPAP devices, regardless of insurance or payment method.",
+      "\"Rx required\" means you need a prescription from a licensed clinician before the item can be sold to you. Rx is the standard abbreviation for prescription.","For medical equipment, it applies to oxygen concentrators, CPAP and BiPAP machines and ventilators, whether you pay yourself or use insurance.",
     ],
     relatedHref: "/prescription",
     relatedLabel: "Prescription Verification",
