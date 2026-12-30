@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { ShareImageMark } from "@/components/Logo";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -19,13 +20,9 @@ export default async function Image() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <svg width="46" height="35" viewBox="0 0 34 26" fill="none">
-            <path d="M3 7.5C9 2.5 19 2.5 31 7" stroke="#f5f5f7" strokeWidth="3.1" strokeLinecap="round" />
-            <path d="M6.5 14.5C11.5 11 19.5 11 26.5 14" stroke="#f5f5f7" strokeWidth="2.5" strokeLinecap="round" opacity="0.62" />
-            <path d="M10 21.5C13.7 19.3 18.7 19.3 23 21" stroke="#ff9f0a" strokeWidth="2.1" strokeLinecap="round" />
-          </svg>
+          <ShareImageMark size={48} />
           <div style={{ display: "flex", fontSize: 40, fontWeight: 700, color: "#f5f5f7" }}>
-            CIRRUS<span style={{ color: "#ff9f0a" }}>.</span>
+            CIRRUS
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
