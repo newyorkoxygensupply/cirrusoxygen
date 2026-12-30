@@ -41,11 +41,11 @@ const PITCHES: Record<string, [headline: string, line: string]> = {
   "caire-home-concentrator-10l-monthly-rental": ["Ten liters. Tremendous power.", "High-flow oxygen up to 10 LPM, for as long as you need it."],
 
   // Tanks
-  "m6-cylinder-regulator": ["2.3 pounds. Ready to roll.", "165 liters in lightweight aluminum, with the regulator included."],
+  "m6-cylinder-regulator": ["2.3 pounds. Easy to carry.", "165 liters in lightweight aluminum, with the regulator included."],
   "m9-cylinder-conserving-regulator": ["More oxygen. Made to last.", "248 liters with a six-setting conserving regulator."],
   "m4-mini-tank-regulator-kit": ["Our smallest tank. Big peace of mind.", "An ultra-compact cylinder with its regulator kit."],
   "d-size-cylinder-cart": ["Roll with it.", "425 liters on a wheeled cart that comes in the box."],
-  "e-size-cylinder-setup": ["Everything you need. Nothing to hunt for.", "A complete 679-liter setup with flow from 0.5 to 15 LPM."],
+  "e-size-cylinder-setup": ["The complete E-size setup.", "Holds 679 liters once filled, with flow from 0.5 to 15 LPM."],
   "m-size-high-capacity-cylinder": ["3,455 liters of confidence.", "High-capacity steel, backed for 10 years."],
   "h-size-jumbo-cylinder": ["Our biggest tank. By far.", "6,910 liters in steel, backed for 10 years."],
   "cga-870-regulator-flow-meter": ["Precise flow. Built in brass.", "0 to 15 LPM on a standard CGA 870 yoke."],

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { PRODUCTS, compatibleAccessories, formatPrice, productAltText, productHref, productSection, type Product } from "@/lib/products";
+import { PRODUCTS, compatibleAccessories, formatPrice, productAltText, productHref, productSection, shipsEmpty, type Product } from "@/lib/products";
 import { highlightsFor, pitchFor } from "@/lib/pitch";
 import { productGraphJsonLd } from "@/lib/schema";
 import { useCart } from "@/lib/cart-context";
@@ -25,6 +25,13 @@ function faqForProduct(p: Product): [string, string][] {
           `No — this item doesn't require a prescription to order.`,
         ]
   );
+
+  if (shipsEmpty(p)) {
+    faqs.push([
+      `Does the ${p.name} come filled with oxygen?`,
+      `No. It ships empty, and you have it filled locally by a medical oxygen supplier. They will ask for a prescription for the oxygen. Call them before you order, because some only exchange their own tanks and won't fill one you own.`,
+    ]);
+  }
 
   if (["oxygen-portable", "oxygen-stationary", "oxygen-rental"].includes(p.category)) {
     faqs.push(
@@ -250,7 +257,16 @@ export function ProductDetail({ product }: { product: Product }) {
               </span>
             </div>
           ) : (
-            <p className="mt-5 text-[12px] text-muted">No prescription required for this item.</p>
+            <p className="mt-5 text-[12px] text-muted">
+              {shipsEmpty(product) ? (
+                <>
+                  <strong className="text-text">Ships empty.</strong> You don&rsquo;t need a prescription to buy the tank, but
+                  a supplier will ask for one to fill it.
+                </>
+              ) : (
+                "No prescription required for this item."
+              )}
+            </p>
           )}
           {product.faaApproved && (
             <p className="mt-2 text-[12px] text-muted">FAA travel-approved.</p>

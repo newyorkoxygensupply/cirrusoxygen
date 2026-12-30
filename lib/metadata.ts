@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { formatPrice, productHref, type Category, type Product } from "./products";
+import { formatPrice, productHref, shipsEmpty, type Category, type Product } from "./products";
 
 /** Shorten to a whole word (or sentence) within the length Google shows. */
 export function metaDescription(text: string, max = 158): string {
@@ -49,7 +49,7 @@ export function productDescription(p: Product): string {
     `${p.name}${p.price !== null ? `, ${formatPrice(p.price)}` : ""}${specs ? `: ${specs}` : ""}.`,
     p.faaApproved ? "FAA-approved for air travel." : "",
     "Ships within 24 hours, delivered next business day.",
-    p.rxRequired ? "Prescription required, no insurance needed." : "No prescription needed.",
+    p.rxRequired ? "Prescription required, no insurance needed." : shipsEmpty(p) ? "Ships empty, no prescription needed." : "No prescription needed.",
   ].filter(Boolean);
   // Keep whole sentences only; drop from the end until it fits.
   let out = "";

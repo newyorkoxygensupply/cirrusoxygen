@@ -30,6 +30,10 @@ export type Product = {
   specs?: [string, string][]; // real, disclosed full spec table — never fabricated
 };
 
+/** Oxygen cylinders are sold empty. The buyer has them filled locally. */
+export const shipsEmpty = (p: Product) =>
+  p.category === "oxygen-tank" && /-(cylinder|tank)(-|$)/.test(p.slug) && !/^(dual-tank|h-tank)-/.test(p.slug);
+
 export const CATEGORY_META: Record<Category, { label: string; base: string }> = {
   "oxygen-portable": { label: "Portable Oxygen Concentrators", base: "/oxygen/portable" },
   "oxygen-stationary": { label: "Stationary Oxygen Concentrators", base: "/oxygen/stationary" },
