@@ -237,9 +237,11 @@ export const GLOSSARY: GlossaryTerm[] = [
   },
   {
     slug: "adaptive-support-ventilation-asv",
-    term: "Adaptive Support Ventilation (ASV)",
+    term: "Adaptive Servo-Ventilation (ASV)",
+    seoTitle: "Adaptive Servo-Ventilation (ASV): Meaning & Safety",
     definition: [
-      "A bi-level therapy mode that continuously adjusts pressure support breath-by-breath in response to a patient's own breathing pattern — commonly used for central and complex sleep apnea, where standard CPAP or fixed bi-level therapy is often insufficient.",
+      "A bilevel therapy that adjusts pressure support breath by breath to keep breathing steady. It is used for some types of central and complex sleep apnea, where standard CPAP or fixed bilevel therapy may not be enough.",
+      "The same initials are used for Adaptive Support Ventilation, a different mode found on Hamilton Medical hospital ventilators.",
     ],
     relatedHref: "/sleep/bipap-apap/resmed-aircurve-10-asv",
     relatedLabel: "ResMed AirCurve 10 ASV",
@@ -292,7 +294,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     slug: "battery-capacity-wh",
     term: "Battery Capacity (Wh)",
     definition: [
-      "Battery energy capacity measured in watt-hours — relevant for portable oxygen concentrators and CPAP because airlines cap carry-on lithium battery capacity at 160 Wh without prior airline approval, which extended batteries on some devices can exceed.",
+      "Battery energy capacity measured in watt-hours — relevant for portable oxygen concentrators and CPAP because the FAA limits what you can fly with. Lithium-ion batteries up to 100 Wh are allowed, 101 to 160 Wh needs the airline's approval with no more than two spares, and anything over 160 Wh is not allowed. Extended batteries on some devices can exceed 100 Wh.",
     ],
     relatedHref: "/journal/faa-approved-oxygen-what-it-actually-means",
     relatedLabel: "FAA-Approved Oxygen: What It Actually Means",
@@ -354,7 +356,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     slug: "tidal-volume",
     term: "Tidal Volume",
     definition: [
-      "The volume of air moved in a single normal breath, measured in milliliters — a core setting on a mechanical ventilator, prescribed per kilogram of the patient's body weight rather than as a fixed number across all patients.",
+      "The volume of air moved in a single normal breath, measured in milliliters — a core setting on a mechanical ventilator, prescribed per kilogram of the patient's predicted body weight rather than as a fixed number across all patients.",
     ],
     relatedHref: "/ventilators",
     relatedLabel: "Ventilators",

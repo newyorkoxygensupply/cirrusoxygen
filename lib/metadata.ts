@@ -24,6 +24,11 @@ const VENTILATOR_SLUGS = new Set(["resmed-astral-150", "resmed-astral-100"]);
 
 const SUFFIX = " | CIRRUS".length;
 
+/** Adds " | CIRRUS" only when the whole title still fits in a search result. */
+export function fitTitle(title: string): string | { absolute: string } {
+  return title.length + SUFFIX > 60 ? { absolute: title } : title;
+}
+
 export function productTitle(p: Product): string {
   const name = p.name.replace(/ - (Weekly|Monthly) Rental$/, " $1 Rental");
   const noun = VENTILATOR_SLUGS.has(p.slug) ? "Ventilator" : TITLE_NOUN[p.category]?.short;
@@ -68,7 +73,7 @@ export function productMetadata(p: Product): Metadata {
   const url = productHref(p);
   const title = productTitle(p);
   const description = productDescription(p);
-  const images = p.image ? [{ url: p.image, alt: `${p.name} — ${p.brand}` }] : undefined;
+  const images = p.image ? [{ url: p.image, alt: `${p.name} — ${p.brand}` }] : [{ url: "/opengraph-image", alt: "CIRRUS" }];
   return {
     title,
     description,
@@ -78,13 +83,13 @@ export function productMetadata(p: Product): Metadata {
       url,
       title,
       description,
-      ...(images ? { images } : {}),
+      images,
     },
     twitter: {
-      card: images ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title,
       description,
-      ...(images ? { images: images.map((i) => i.url) } : {}),
+      images: images.map((i) => i.url),
     },
   };
 }

@@ -144,7 +144,7 @@ function ProductCard({ product: p }: { product: Product }) {
     <Link href={productHref(p)} className="cx-card rv">
       <span className="ph">
         {p.slug === "inogen-rove-6" ? (
-          <video src="/videos/inogen-rove-6.mp4" autoPlay muted loop playsInline aria-label={p.name} />
+          <video src="/videos/inogen-rove-6-web.mp4" autoPlay muted loop playsInline aria-label={p.name} />
         ) : (
           p.image && <Image src={p.image} alt={p.name} fill sizes="(min-width: 832px) 33vw, 100vw" />
         )}

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { metaDescription } from "@/lib/metadata";
+import { fitTitle, metaDescription } from "@/lib/metadata";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GLOSSARY, getGlossaryTerm } from "@/lib/glossary";
 import { breadcrumbJsonLd, SITE_URL } from "@/lib/schema";
+import { IN_PRACTICE, articlesAbout, relatedTerms } from "@/lib/glossary-more";
 
 export function generateStaticParams() {
   return GLOSSARY.map((g) => ({ slug: g.slug }));
@@ -23,7 +24,7 @@ export async function generateMetadata({
   const g = getGlossaryTerm(slug);
   if (!g) return {};
   return {
-    title: g.seoTitle ?? `${g.term}: Meaning`,
+    title: fitTitle(g.seoTitle ?? `${g.term}: Meaning`),
     description: metaDescription(g.definition[0]),
     alternates: { canonical: `/glossary/${g.slug}` },
   };
@@ -66,6 +67,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const g = getGlossaryTerm(slug);
   if (!g) return notFound();
 
+  const inPractice = IN_PRACTICE[g.slug] ?? [];
+  const terms = relatedTerms(g);
+  const articles = articlesAbout(g);
   const sameAs = TERM_SAME_AS[g.slug];
   const jsonLd = {
     "@context": "https://schema.org",
@@ -98,6 +102,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <p key={i}>{p}</p>
           ))}
         </div>
+        {inPractice.length > 0 && (
+          <section className="mt-10">
+            <h2 className="font-display text-[18px] font-semibold">In practice</h2>
+            <div className="mt-3 flex flex-col gap-4 text-[15px] leading-[1.75] text-muted">
+              {inPractice.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          </section>
+        )}
         {g.relatedHref && (
           <Link
             href={g.relatedHref}
@@ -106,6 +120,40 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             {g.relatedLabel} →
           </Link>
         )}
+        {articles.length > 0 && (
+          <section className="mt-12 border-t border-border pt-8">
+            <h2 className="font-display text-[18px] font-semibold">Read more</h2>
+            <ul className="mt-4 flex flex-col gap-3">
+              {articles.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/journal/${a.slug}`} className="cursor-pointer text-[14px] font-semibold transition-colors hover:text-link">
+                    {a.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {terms.length > 0 && (
+          <section className="mt-10 border-t border-border pt-8">
+            <h2 className="font-display text-[18px] font-semibold">Related terms</h2>
+            <ul className="mt-4 flex flex-wrap gap-2.5">
+              {terms.map((t) => (
+                <li key={t.slug}>
+                  <Link
+                    href={`/glossary/${t.slug}`}
+                    className="inline-block cursor-pointer rounded-full border border-border-strong px-4 py-2 text-[13px] font-medium transition-colors hover:border-accent hover:text-link"
+                  >
+                    {t.term}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        <p className="mt-10 border-t border-border pt-6 text-[12px] text-muted-2">
+          General information, not medical advice. Ask your clinician about your own diagnosis, settings or equipment.
+        </p>
       </div>
     </div>
   );

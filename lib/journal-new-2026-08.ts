@@ -11,7 +11,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "glp-1-drugs-oxygen-therapy-copd-patients",
     title: "GLP-1 drugs and oxygen therapy: what COPD patients on semaglutide should know",
-    seoTitle: "GLP-1 drugs and oxygen therapy",
+    seoTitle: "GLP-1 Drugs and COPD: What Oxygen Patients Should Know",
     dek: "Weight loss from GLP-1 agonists changes oxygen demand, medication dosing, and sometimes the flow rate a concentrator needs to deliver — here's what actually shifts.",
     date: "2026-07-30",
     readTime: "5 min",
@@ -25,7 +25,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "tirzepatide-vs-semaglutide-differences-2026",
     title: "Tirzepatide vs. semaglutide: how the two leading GLP-1 drugs actually differ",
-    seoTitle: "Tirzepatide vs. semaglutide",
+    seoTitle: "Tirzepatide vs. Semaglutide: How They Differ",
     dek: "Both suppress appetite through incretin pathways, but they're not interchangeable — the dual-agonist mechanism behind tirzepatide changes the numbers.",
     date: "2026-07-29",
     readTime: "4 min",
@@ -53,7 +53,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "glp-1-shortage-compounded-alternatives-safety",
     title: "Compounded GLP-1 drugs: what the safety data actually says",
-    seoTitle: "Compounded GLP-1 drugs",
+    seoTitle: "Compounded GLP-1 drugs: what the safety data actually says",
     dek: "Shortages pushed patients toward compounded semaglutide and tirzepatide — the FDA's own adverse event data tells a specific, not generic, cautionary story.",
     date: "2026-07-27",
     readTime: "5 min",
@@ -81,7 +81,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "glp-1-gastroparesis-risk-explained",
     title: "GLP-1 drugs and gastroparesis: separating a rare risk from routine nausea",
-    seoTitle: "GLP-1 drugs and gastroparesis",
+    seoTitle: "GLP-1 Drugs and Gastroparesis: How Real Is the Risk?",
     dek: "Most GI side effects on semaglutide are dose-related and transient. A small number of cases are something else entirely.",
     date: "2026-07-25",
     readTime: "4 min",
@@ -109,7 +109,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "glp-1-drugs-kidney-disease-protection-data",
     title: "GLP-1 drugs and kidney protection: what the FLOW trial found",
-    seoTitle: "GLP-1 drugs and kidney protection",
+    seoTitle: "GLP-1 drugs and kidney protection: what the FLOW trial found",
     dek: "Semaglutide's kidney-outcomes trial in type 2 diabetes with chronic kidney disease stopped early — for the right reason.",
     date: "2026-07-23",
     readTime: "4 min",
@@ -123,7 +123,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "stopping-glp-1-drugs-weight-regain-timeline",
     title: "What happens when you stop GLP-1 drugs — the weight-regain timeline",
-    seoTitle: "What happens when you stop GLP-1 drugs",
+    seoTitle: "Stopping GLP-1 Drugs: The Weight-Regain Timeline",
     dek: "Trial withdrawal data is specific about how much weight comes back and how fast, once semaglutide or tirzepatide stops.",
     date: "2026-07-22",
     readTime: "4 min",
@@ -137,7 +137,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "glp-1-drugs-alcohol-cravings-addiction-research",
     title: "The unexpected finding: GLP-1 drugs and reduced alcohol cravings",
-    seoTitle: "The unexpected finding",
+    seoTitle: "GLP-1 Drugs and Alcohol Cravings: The Research",
     dek: "Semaglutide wasn't developed for addiction, but self-reported and early trial data both point to a real effect on drinking behavior.",
     date: "2026-07-21",
     readTime: "4 min",
@@ -151,7 +151,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "microdosing-glp-1-off-label-risks",
     title: "Microdosing GLP-1 drugs: what the off-label trend gets wrong",
-    seoTitle: "Microdosing GLP-1 drugs",
+    seoTitle: "Microdosing GLP-1 drugs: what the off-label trend gets wrong",
     dek: "Taking less than the approved dose isn't a hack — it changes both the efficacy and the safety profile in ways patients don't always anticipate.",
     date: "2026-07-20",
     readTime: "4 min",
@@ -167,7 +167,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "cuffless-blood-pressure-monitoring-accuracy-2026",
     title: "Cuffless blood pressure monitors: the accuracy problem nobody's fully solved yet",
-    seoTitle: "Cuffless blood pressure monitors",
+    seoTitle: "Cuffless Blood Pressure Monitors: Are They Accurate?",
     dek: "Wrist and finger-based BP sensors are convenient, but the calibration and validation data tells a more cautious story than the marketing.",
     date: "2026-07-18",
     readTime: "5 min",
@@ -181,7 +181,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "smart-ring-vs-smartwatch-sleep-tracking-accuracy",
     title: "Smart ring vs. smartwatch: which actually tracks sleep more accurately?",
-    seoTitle: "Smart ring vs. smartwatch",
+    seoTitle: "Smart Ring vs. Smartwatch: Which Tracks Sleep Better?",
     dek: "Both use similar sensors, but form factor changes what the data captures — and where each one tends to get sleep stages wrong.",
     date: "2026-07-17",
     readTime: "4 min",
@@ -195,7 +195,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "wearable-ecg-atrial-fibrillation-detection-limits",
     title: "Wearable ECG for atrial fibrillation: what it catches and what it misses",
-    seoTitle: "Wearable ECG for atrial fibrillation",
+    seoTitle: "Can a Smartwatch ECG Detect AFib? What It Misses",
     dek: "Single-lead ECG on a smartwatch is a real screening tool, with real, well-documented limits on what it can rule out.",
     date: "2026-07-16",
     readTime: "5 min",
@@ -209,7 +209,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "pulse-oximeter-wearables-continuous-spo2-monitoring",
     title: "Continuous SpO2 wearables: useful trend data, not a medical pulse oximeter",
-    seoTitle: "Continuous SpO2 wearables",
+    seoTitle: "SpO2 Wearables vs. Medical Pulse Oximeters",
     dek: "Overnight blood-oxygen tracking on consumer devices is genuinely informative for trends — and genuinely unreliable for the absolute number.",
     date: "2026-07-15",
     readTime: "4 min",
@@ -279,7 +279,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "remote-patient-monitoring-medicare-reimbursement-2026",
     title: "How Medicare reimbursement for remote patient monitoring actually works in 2026",
-    seoTitle: "How Medicare reimbursement",
+    seoTitle: "Medicare Reimbursement for Remote Patient Monitoring",
     dek: "RPM billing codes have expanded what's reimbursable — the practical breakdown of what qualifies and what doesn't.",
     date: "2026-07-10",
     readTime: "5 min",
@@ -295,7 +295,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "sleep-debt-cant-be-fully-repaid-research",
     title: "Can you actually repay sleep debt? What the recovery-sleep research shows",
-    seoTitle: "Can you actually repay sleep debt?",
+    seoTitle: "Can You Catch Up on Sleep? What Research Shows",
     dek: "Catching up on weekend sleep helps some markers and not others — the research is specific about which deficits linger.",
     date: "2026-07-09",
     readTime: "4 min",
@@ -323,7 +323,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "blue-light-glasses-sleep-evidence-weak",
     title: "Blue-light blocking glasses for sleep: the evidence is weaker than the marketing",
-    seoTitle: "Blue-light blocking glasses for sleep",
+    seoTitle: "Do Blue-Light Glasses Help Sleep? The Evidence Is Weak",
     dek: "The blue-light-disrupts-sleep mechanism is real physiology. Whether consumer glasses meaningfully counteract it is a separate, less settled question.",
     date: "2026-07-07",
     readTime: "4 min",
@@ -337,7 +337,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "sleep-restriction-therapy-insomnia-cbt-i",
     title: "Sleep restriction therapy: the counterintuitive CBT-I technique that works better than sleeping pills",
-    seoTitle: "Sleep restriction therapy",
+    seoTitle: "Sleep Restriction Therapy for Insomnia (CBT-I)",
     dek: "Deliberately reducing time in bed sounds backwards for insomnia — the mechanism and the trial data explain why it's a first-line treatment.",
     date: "2026-07-06",
     readTime: "5 min",
@@ -351,7 +351,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "napping-science-optimal-duration-timing",
     title: "The science of napping: optimal duration, timing, and who should avoid it",
-    seoTitle: "The science of napping",
+    seoTitle: "How Long Should a Nap Be? Best Duration and Timing",
     dek: "A 20-minute nap and a 90-minute nap produce different physiological effects — the research on timing is specific enough to act on.",
     date: "2026-07-05",
     readTime: "4 min",
@@ -379,7 +379,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "orthosomnia-sleep-tracker-anxiety-diagnosis",
     title: "Orthosomnia: when sleep tracking itself becomes the sleep problem",
-    seoTitle: "Orthosomnia",
+    seoTitle: "Orthosomnia: When Sleep Tracking Hurts Your Sleep",
     dek: "Sleep clinicians have a name now for anxiety driven by obsessive attention to wearable sleep scores — and it's a real presenting complaint.",
     date: "2026-07-03",
     readTime: "4 min",
@@ -393,7 +393,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "sleep-apnea-women-underdiagnosis-symptom-differences",
     title: "Sleep apnea and menopause: how the hormonal shift changes underdiagnosis risk",
-    seoTitle: "Sleep apnea and menopause",
+    seoTitle: "Sleep Apnea and Menopause: Why Women Go Undiagnosed",
     dek: "Diagnostic criteria and physician suspicion were built around a male-typical presentation, and the data on the gap is stark.",
     date: "2026-07-02",
     readTime: "5 min",
@@ -407,7 +407,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "circadian-rhythm-shift-work-health-risks-mitigation",
     title: "Shift work and circadian disruption: the measurable health risks and what actually mitigates them",
-    seoTitle: "Shift work and circadian disruption",
+    seoTitle: "Shift Work Health Risks and What Reduces Them",
     dek: "Chronic circadian misalignment carries specific, studied health consequences — and specific, evidence-based mitigation strategies.",
     date: "2026-07-01",
     readTime: "5 min",
@@ -423,7 +423,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "lp-a-lipoprotein-a-cardiovascular-risk-testing",
     title: "Lipoprotein(a): the cardiovascular risk factor most people have never been tested for",
-    seoTitle: "Lipoprotein(a)",
+    seoTitle: "Lipoprotein(a) Test: The Heart Risk Few Have Checked",
     dek: "Lp(a) is largely genetically determined, isn't affected by diet or exercise, and isn't part of a standard lipid panel — here's why it matters anyway.",
     date: "2026-06-30",
     readTime: "5 min",
@@ -437,7 +437,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "coronary-calcium-score-ct-scan-worth-getting",
     title: "Coronary calcium scoring: when a CT scan tells you more than a cholesterol test",
-    seoTitle: "Coronary calcium scoring",
+    seoTitle: "Is a Coronary Calcium Score CT Scan Worth It?",
     dek: "A CAC score directly visualizes plaque rather than inferring risk from blood markers — here's who it's most useful for.",
     date: "2026-06-29",
     readTime: "4 min",
@@ -465,7 +465,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "vo2-max-strongest-predictor-longevity-research",
     title: "VO2 max as a longevity predictor: what the largest cohort studies actually found",
-    seoTitle: "VO2 max as a longevity predictor",
+    seoTitle: "VO2 Max and Longevity: What Cohort Studies Found",
     dek: "Cardiorespiratory fitness has emerged as one of the strongest independent predictors of mortality risk in large population studies — stronger than several traditional risk factors.",
     date: "2026-06-27",
     readTime: "5 min",
@@ -479,7 +479,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "resting-heart-rate-recovery-fitness-marker",
     title: "Heart rate recovery after exercise: an underused fitness and mortality marker",
-    seoTitle: "Heart rate recovery after exercise",
+    seoTitle: "Heart Rate Recovery After Exercise: What It Tells You",
     dek: "How quickly your heart rate drops after stopping exercise is a distinct, independently predictive measurement from resting heart rate alone.",
     date: "2026-06-26",
     readTime: "4 min",
@@ -493,7 +493,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "atrial-fibrillation-alcohol-holiday-heart-syndrome",
     title: "'Holiday heart syndrome': the real link between binge drinking and atrial fibrillation",
-    seoTitle: "'Holiday heart syndrome'",
+    seoTitle: "Holiday Heart Syndrome: Binge Drinking and AFib",
     dek: "The connection between acute alcohol intake and AFib episodes has a name and a documented mechanism, not just anecdote.",
     date: "2026-06-25",
     readTime: "4 min",
@@ -509,7 +509,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "grip-strength-mortality-predictor-research",
     title: "Grip strength as a mortality predictor: what large studies found and why it matters",
-    seoTitle: "Grip strength as a mortality predictor",
+    seoTitle: "Grip Strength and Longevity: What Large Studies Found",
     dek: "A simple dynamometer squeeze test has emerged as a surprisingly robust marker of overall health in population research.",
     date: "2026-06-23",
     readTime: "4 min",
@@ -523,7 +523,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "progressive-overload-principle-explained-beginners",
     title: "Progressive overload, explained: the one training principle that actually drives strength gains",
-    seoTitle: "Progressive overload, explained",
+    seoTitle: "Progressive Overload for Beginners, Explained",
     dek: "Most training plateaus trace back to violating this single principle — here's the physiology behind why it works.",
     date: "2026-06-22",
     readTime: "4 min",
@@ -537,7 +537,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "sarcopenia-age-related-muscle-loss-prevention",
     title: "Sarcopenia: the age-related muscle loss that's more preventable than most people realize",
-    seoTitle: "Sarcopenia",
+    seoTitle: "Sarcopenia: How to Prevent Age-Related Muscle Loss",
     dek: "Muscle mass decline after age 30 is real and measurable — the research on preventing it is more actionable than the 'inevitable aging' framing suggests.",
     date: "2026-06-21",
     readTime: "5 min",
@@ -551,7 +551,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "creatine-monohydrate-benefits-beyond-muscle-cognitive",
     title: "Creatine's benefits beyond muscle: what the cognitive and brain-health research shows",
-    seoTitle: "Creatine's benefits beyond muscle",
+    seoTitle: "Creatine and the Brain: Benefits Beyond Muscle",
     dek: "Creatine's strength and power benefits are well established. The newer research on cognitive function is a genuinely different application.",
     date: "2026-06-19",
     readTime: "4 min",
@@ -565,7 +565,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "walking-10000-steps-myth-actual-research",
     title: "The 10,000 steps myth: what step-count mortality research actually found",
-    seoTitle: "The 10,000 steps myth",
+    seoTitle: "The 10,000 Steps Myth: What Mortality Research Found",
     dek: "The number's origin was a 1960s marketing campaign, not a research finding — here's what the real epidemiological data shows instead.",
     date: "2026-06-18",
     readTime: "4 min",
@@ -595,7 +595,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "protein-timing-anabolic-window-myth-research",
     title: "The 'anabolic window' myth: what protein timing research actually supports",
-    seoTitle: "The 'anabolic window' myth",
+    seoTitle: "Anabolic Window: Does Protein Timing Matter?",
     dek: "The idea that protein must be consumed within 30-60 minutes post-workout to count has been substantially walked back by newer research.",
     date: "2026-06-16",
     readTime: "4 min",
@@ -609,7 +609,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "gut-microbiome-diversity-diet-fiber-research",
     title: "Gut microbiome diversity: what actually changes it, according to controlled trials",
-    seoTitle: "Gut microbiome diversity",
+    seoTitle: "How to Improve Gut Microbiome Diversity: Trial Evidence",
     dek: "Microbiome science has moved past correlation studies into controlled dietary interventions — the fiber-diversity findings are among the clearest.",
     date: "2026-06-15",
     readTime: "5 min",
@@ -623,7 +623,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "intermittent-fasting-time-restricted-eating-evidence",
     title: "Time-restricted eating: what the controlled trials show versus the popular claims",
-    seoTitle: "Time-restricted eating",
+    seoTitle: "Time-Restricted Eating: What Controlled Trials Show",
     dek: "Intermittent fasting's benefits in trials are real but more modest, and more explainable by simple calorie reduction, than the metabolic-magic framing suggests.",
     date: "2026-06-14",
     readTime: "5 min",
@@ -637,7 +637,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "sodium-salt-sensitivity-individual-variation-research",
     title: "Salt sensitivity isn't universal — the individual variation research behind sodium guidelines",
-    seoTitle: "Salt sensitivity isn't universal",
+    seoTitle: "Salt Sensitivity: Why Sodium Affects People Differently",
     dek: "Blood pressure response to sodium intake varies significantly between individuals, and genetics and other factors explain a meaningful part of why.",
     date: "2026-06-13",
     readTime: "4 min",
@@ -651,7 +651,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "omega-3-fish-oil-supplements-evidence-cardiovascular",
     title: "Fish oil supplements and heart health: what the largest cardiovascular trials actually found",
-    seoTitle: "Fish oil supplements and heart health",
+    seoTitle: "Does Fish Oil Help Your Heart? What Big Trials Found",
     dek: "Omega-3 supplementation's cardiovascular benefit is more contested in large trial data than the supplement aisle suggests.",
     date: "2026-06-12",
     readTime: "5 min",
@@ -695,7 +695,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "lung-cancer-screening-low-dose-ct-eligibility",
     title: "Low-dose CT lung cancer screening: who's actually eligible and why the criteria are so specific",
-    seoTitle: "Low-dose CT lung cancer screening",
+    seoTitle: "Who Is Eligible for Low-Dose CT Lung Screening?",
     dek: "Lung cancer screening isn't for everyone with any smoking history — the eligibility criteria reflect a specific risk-benefit calculation.",
     date: "2026-06-09",
     readTime: "4 min",
@@ -709,7 +709,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "breast-density-mammogram-supplemental-screening",
     title: "Dense breast tissue and mammography: why supplemental screening is now federally required disclosure",
-    seoTitle: "Dense breast tissue and mammography",
+    seoTitle: "Dense Breast Tissue: When You Need More Than a Mammogram",
     dek: "Dense breast tissue both increases cancer risk and reduces mammogram sensitivity — a double effect that new federal notification rules are built around.",
     date: "2026-06-08",
     readTime: "4 min",
@@ -723,7 +723,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "skin-cancer-melanoma-early-detection-abcde-rule",
     title: "The ABCDE rule for melanoma self-checks — and its real limits",
-    seoTitle: "The ABCDE rule for melanoma self-checks",
+    seoTitle: "The ABCDE rule for melanoma self-checks — and its real limits",
     dek: "The mnemonic dermatologists teach for spotting suspicious moles is genuinely useful, with specific gaps worth knowing about.",
     date: "2026-06-07",
     readTime: "4 min",
@@ -739,7 +739,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "biological-age-testing-epigenetic-clocks-explained",
     title: "Epigenetic age tests: what a 'biological age' number actually measures",
-    seoTitle: "Epigenetic age tests",
+    seoTitle: "Epigenetic Clocks: What Biological Age Tests Measure",
     dek: "DNA methylation clocks promise a more accurate age than your birth certificate — the underlying science and its real limitations.",
     date: "2026-06-06",
     readTime: "5 min",
@@ -753,7 +753,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "nad-precursors-nmn-nr-supplements-evidence-review",
     title: "NAD+ precursor supplements (NMN, NR): what human trials actually show so far",
-    seoTitle: "NAD+ precursor supplements (NMN, NR)",
+    seoTitle: "NMN and NR (NAD+) Supplements: What Trials Show",
     dek: "The cellular-aging science behind NAD+ decline is well established. The human-trial evidence for supplementing it is considerably earlier stage.",
     date: "2026-06-05",
     readTime: "5 min",
@@ -767,7 +767,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "rapamycin-off-label-longevity-use-risks",
     title: "Off-label rapamycin for longevity: what the research supports and what the risks actually are",
-    seoTitle: "Off-label rapamycin for longevity",
+    seoTitle: "Rapamycin for Longevity: Evidence and Risks",
     dek: "An immunosuppressant drug has become a fixture in longevity circles based on real animal data — the human safety picture for off-label longevity dosing is different from its approved use.",
     date: "2026-06-04",
     readTime: "5 min",
@@ -781,7 +781,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "cold-exposure-cryotherapy-recovery-evidence-review",
     title: "Cold exposure and cryotherapy: separating the recovery benefits from the overhyped claims",
-    seoTitle: "Cold exposure and cryotherapy",
+    seoTitle: "Cryotherapy and Cold Exposure: Does It Aid Recovery?",
     dek: "Ice baths and cryo chambers have real, specific evidence for some outcomes and notably weaker evidence for others often claimed.",
     date: "2026-06-03",
     readTime: "4 min",
@@ -811,7 +811,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "caregiver-burnout-warning-signs-when-to-get-help",
     title: "Caregiver burnout: the specific warning signs that mean it's time to get outside help",
-    seoTitle: "Caregiver burnout",
+    seoTitle: "Caregiver Burnout: Warning Signs and When to Get Help",
     dek: "Burnout in caregivers has documented physiological markers, not just emotional exhaustion — here's what the research says to watch for.",
     date: "2026-06-01",
     readTime: "5 min",
@@ -825,7 +825,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "fall-prevention-home-modifications-elderly-evidence",
     title: "Fall prevention at home: which modifications the research actually shows reduce falls",
-    seoTitle: "Fall prevention at home",
+    seoTitle: "Fall Prevention at Home: Modifications That Work",
     dek: "Not every commonly recommended home safety change has equal evidence behind it — here's what's been formally studied.",
     date: "2026-05-31",
     readTime: "5 min",
@@ -839,7 +839,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "medication-management-elderly-polypharmacy-risks",
     title: "Polypharmacy in older adults: why the number of medications itself becomes a risk factor",
-    seoTitle: "Polypharmacy in older adults",
+    seoTitle: "Polypharmacy in Older Adults: Risks of Many Medications",
     dek: "Beyond individual drug side effects, taking multiple medications simultaneously creates interaction risks that grow non-linearly with each addition.",
     date: "2026-05-30",
     readTime: "5 min",
@@ -867,7 +867,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "respiratory-therapist-vs-pulmonologist-role-differences",
     title: "Respiratory therapist vs. pulmonologist: understanding who does what in respiratory care",
-    seoTitle: "Respiratory therapist vs. pulmonologist",
+    seoTitle: "Respiratory Therapist vs. Pulmonologist: Who Does What",
     dek: "Both are essential to managing chronic respiratory conditions, but their training, scope, and role in your care are genuinely different.",
     date: "2026-05-28",
     readTime: "4 min",
@@ -883,7 +883,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "ai-radiology-diagnostic-accuracy-second-reader",
     title: "AI as a 'second reader' in radiology: what the accuracy studies actually show",
-    seoTitle: "AI as a 'second reader' in radiology",
+    seoTitle: "AI in Radiology: How Accurate Is a Second Reader?",
     dek: "AI-assisted image analysis is increasingly used alongside radiologists, not to replace them — the evidence explains why that specific model works.",
     date: "2026-05-27",
     readTime: "5 min",
@@ -897,7 +897,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "digital-therapeutics-fda-cleared-prescription-apps",
     title: "Digital therapeutics: what an FDA-cleared 'prescription app' actually means",
-    seoTitle: "Digital therapeutics",
+    seoTitle: "Digital Therapeutics: FDA-Cleared Prescription Apps",
     dek: "A growing category of software has cleared the same regulatory bar as medical devices — the clearance is more specific than 'FDA approved app.'",
     date: "2026-05-26",
     readTime: "4 min",
@@ -911,7 +911,7 @@ export const NEW_ARTICLES_2026_08: Article[] = [
   {
     slug: "genetic-testing-pharmacogenomics-medication-response",
     title: "Pharmacogenomic testing: how genetics can predict medication response and side effects",
-    seoTitle: "Pharmacogenomic testing",
+    seoTitle: "Pharmacogenomic Testing: Genes and Medication Response",
     dek: "Certain gene variants measurably change how people metabolize common drugs — testing for them is moving from research into routine clinical use for specific medication classes.",
     date: "2026-05-25",
     readTime: "5 min",

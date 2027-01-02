@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/drager" },
   title: "Dräger Ventilators — ICU, Transport & Neonatal",
   description:
-    "The Dräger lineup CIRRUS carries: Evita V800/V600/Infinity V500 ICU ventilators, Savina 300, Oxylog 3000 Plus and VE300 transport ventilators, and the Babylog VN800/VN500 neonatal line.",
+    "Dräger ventilators: Evita V800 and V600, Savina 300, Oxylog transport models and Babylog neonatal units. Compare specs and prices for clinical buyers.",
 };
 
 const FAQS: BrandFaq[] = [

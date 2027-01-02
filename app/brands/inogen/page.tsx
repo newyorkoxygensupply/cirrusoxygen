@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/inogen" },
   title: "Inogen Oxygen Concentrators — Portable & Stationary",
   description:
-    "Every current Inogen model, cash-pay: Rove 6, Rove 4, One G5, At Home GS-100, Voxi 5, refurbished units, batteries, and rentals. Ships within 24 hours, delivered the next business day.",
+    "Inogen oxygen concentrators: Rove 6, Rove 4, One G5, Voxi 5 and At Home, plus refurbished units, batteries and rentals. Ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

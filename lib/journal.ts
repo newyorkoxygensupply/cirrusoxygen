@@ -138,7 +138,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "portable-oxygen-concentrator-battery-life",
     title: "Portable oxygen battery life: what the spec sheet says vs. what your setting does to it",
-    seoTitle: "Portable oxygen battery life",
+    seoTitle: "Portable Oxygen Concentrator Battery Life by Setting",
     dek: "The headline number is measured at the lowest common setting. The variable that actually governs your runtime is the one you can't change: your prescription.",
     date: "2026-06-05",
     readTime: "5 min",
@@ -170,7 +170,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "portable-vs-home-oxygen-concentrator",
     title: "Portable vs. home oxygen concentrator: who genuinely needs both",
-    seoTitle: "Portable vs. home oxygen concentrator",
+    seoTitle: "Portable vs. Home Oxygen Concentrator: Need Both?",
     dek: "One is built to move; the other is built to run all night at higher flows for a third of the price. The two-machine answer is common because the machines are genuinely different tools.",
     date: "2026-05-19",
     readTime: "5 min",
@@ -283,7 +283,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "understanding-oxygen-saturation-spo2",
     title: "Understanding oxygen saturation (SpO2) and when to worry",
-    seoTitle: "Understanding oxygen saturation",
+    seoTitle: "Understanding oxygen saturation (SpO2) and when to worry",
     dek: "Pulse oximeters put a number on your doorstep every morning now. Here's what that number is actually measuring.",
     date: "2026-03-10",
     readTime: "5 min",
@@ -313,7 +313,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "copd-stages-gold-criteria-explained",
     title: "COPD stages explained: the GOLD criteria in plain language",
-    seoTitle: "COPD stages explained",
+    seoTitle: "COPD stages explained: the GOLD criteria in plain language",
     dek: "Your pulmonologist may reference a \"GOLD stage.\" Here's what that grading system is actually measuring.",
     date: "2026-02-27",
     readTime: "6 min",
@@ -331,7 +331,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "high-altitude-living-chronic-lung-condition",
     title: "Living at high altitude with a chronic lung condition",
-    seoTitle: "Living at high altitude",
+    seoTitle: "Living at high altitude with a chronic lung condition",
     dek: "Thinner air at elevation changes the oxygen math for everyone. Here's what actually shifts for someone with COPD or a similar diagnosis.",
     date: "2026-02-20",
     readTime: "5 min",
@@ -346,7 +346,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pulmonary-rehabilitation-what-to-expect",
     title: "Pulmonary rehabilitation: what a typical program actually includes",
-    seoTitle: "Pulmonary rehabilitation",
+    seoTitle: "Pulmonary Rehabilitation: What to Expect in a Program",
     dek: "It's not just a treadmill with an oxygen tank attached. Here's the structure behind a real program.",
     date: "2026-02-14",
     readTime: "5 min",
@@ -361,7 +361,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "air-travel-with-copd-oxygen-requirements",
     title: "Air travel with COPD: oxygen requirements and airline policies",
-    seoTitle: "Air travel with COPD",
+    seoTitle: "Air travel with COPD: oxygen requirements and airline policies",
     dek: "Cabin pressurization isn't sea level. Here's how airlines and physicians actually calculate in-flight oxygen needs.",
     date: "2026-02-08",
     readTime: "6 min",
@@ -376,7 +376,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "home-oxygen-safety-flames-flammability",
     title: "Home oxygen therapy: the safety rules around flames and flammability",
-    seoTitle: "Home oxygen therapy",
+    seoTitle: "Home Oxygen Safety Rules: Flames and Flammability",
     dek: "Oxygen itself doesn't burn — but it changes how everything around it does. Here's the actual mechanism behind the warning labels.",
     date: "2026-02-01",
     readTime: "4 min",
@@ -391,7 +391,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "nocturnal-hypoxemia-why-oxygen-needs-change-sleep",
     title: "Nocturnal hypoxemia: why oxygen needs can change while you sleep",
-    seoTitle: "Nocturnal hypoxemia",
+    seoTitle: "Nocturnal Hypoxemia: Why Oxygen Drops During Sleep",
     dek: "Some patients need supplemental oxygen only at night. Here's the physiology behind that split prescription.",
     date: "2026-01-25",
     readTime: "5 min",
@@ -406,7 +406,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "bronchodilators-vs-steroids-copd-inhalers",
     title: "Bronchodilators vs. steroids: how COPD inhalers actually work differently",
-    seoTitle: "Bronchodilators vs. steroids",
+    seoTitle: "COPD Inhalers: Bronchodilators vs. Steroids",
     dek: "Two different colored inhalers, two entirely different jobs. Here's the mechanism behind each.",
     date: "2026-01-18",
     readTime: "5 min",
@@ -421,7 +421,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pulse-dose-vs-continuous-flow-oxygen",
     title: "Pulse dose vs. continuous flow oxygen: which prescriptions call for which",
-    seoTitle: "Pulse dose vs. continuous flow oxygen",
+    seoTitle: "Pulse Dose vs. Continuous Flow Oxygen: Which Do You Need?",
     dek: "The two delivery methods aren't interchangeable, and the difference explains why some patients can't use certain portable units.",
     date: "2026-01-12",
     readTime: "5 min",
@@ -475,7 +475,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "how-to-clean-cpap-equipment-schedule",
     title: "How to clean CPAP equipment: the schedule that matters and the gadgets that don't",
-    seoTitle: "How to clean CPAP equipment",
+    seoTitle: "How to Clean a CPAP Machine: Daily & Weekly Schedule",
     dek: "Mild soap, warm water, and a drying rack outperform most of what's marketed at CPAP owners. What the FDA actually says about ozone and UV sanitizers.",
     date: "2026-06-24",
     readTime: "5 min",
@@ -494,7 +494,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "travel-cpap-tsa-airlines-second-machine",
     title: "Traveling with a CPAP: TSA rules, airline logistics, and when a second machine earns its keep",
-    seoTitle: "Traveling with a CPAP",
+    seoTitle: "Traveling With a CPAP: TSA and Airline Rules",
     dek: "The machine doesn't count against your carry-on, the water rule has an exemption, and the travel-CPAP question is really a frequency question.",
     date: "2026-06-17",
     readTime: "5 min",
@@ -513,7 +513,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-first-30-days-adjustment",
     title: "Your first 30 days on CPAP: what's normal, what's fixable, and when to call",
-    seoTitle: "Your first 30 days on CPAP",
+    seoTitle: "First 30 Days on CPAP: What's Normal, What's Fixable",
     dek: "Most CPAP abandonment happens in the first month, over problems with names and fixes. A triage guide for the adjustment window.",
     date: "2026-06-08",
     readTime: "6 min",
@@ -529,7 +529,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-machine-cost-price-ranges",
     title: "How much does a CPAP machine cost? Real prices, new, from a real catalog",
-    seoTitle: "How much does a CPAP machine cost?",
+    seoTitle: "How Much Does a CPAP Machine Cost Without Insurance?",
     dek: "From our own shelves today: $599 to $949 for proven auto machines, $79 to $199 for masks. What moves the price, and what doesn't.",
     date: "2026-05-30",
     readTime: "5 min",
@@ -545,7 +545,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-vs-bipap-vs-apap-which-machine",
     title: "CPAP vs. APAP vs. BiPAP: which machine your prescription actually points to",
-    seoTitle: "CPAP vs. APAP vs. BiPAP",
+    seoTitle: "CPAP vs. APAP vs. BiPAP: Which Machine Do You Need?",
     dek: "One pressure, a pressure range, or two pressures. The three-letter alphabet decoded, and why you can't trade up the ladder on your own.",
     date: "2026-05-22",
     readTime: "5 min",
@@ -561,7 +561,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "how-cpap-machines-work-pressure-not-oxygen",
     title: "How a CPAP machine actually works: pressurized air, not oxygen",
-    seoTitle: "How a CPAP machine actually works",
+    seoTitle: "How a CPAP machine actually works: pressurized air, not oxygen",
     dek: "The most common misconception in sleep therapy, corrected: a CPAP is an air splint for your airway, and the physics is almost embarrassingly simple.",
     date: "2026-05-14",
     readTime: "5 min",
@@ -596,7 +596,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "why-your-mask-doesnt-fit-yet",
     title: "Why your mask doesn't fit yet (and it's probably not the size)",
-    seoTitle: "Why your mask doesn't fit yet",
+    seoTitle: "Why your mask doesn't fit yet (and it's probably not the size)",
     dek: "Most first-week mask leaks trace back to headgear tension, not cushion size. A quick way to tell the difference.",
     date: "2026-01-30",
     readTime: "4 min",
@@ -640,7 +640,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ahi-number-explained-mild-moderate-severe",
     title: "The AHI number explained: mild, moderate, and severe sleep apnea",
-    seoTitle: "The AHI number explained",
+    seoTitle: "AHI Score Explained: Mild, Moderate, Severe Sleep Apnea",
     dek: "Your sleep study report boils down to one number. Here's what it's actually counting.",
     date: "2026-02-18",
     readTime: "4 min",
@@ -657,7 +657,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-compliance-data-what-your-machine-tracks",
     title: "CPAP compliance data: what your machine is actually tracking",
-    seoTitle: "CPAP compliance data",
+    seoTitle: "CPAP compliance data: what your machine is actually tracking",
     dek: "That SD card or app isn't just for troubleshooting. Here's what insurers, physicians, and the device itself are measuring.",
     date: "2026-02-11",
     readTime: "5 min",
@@ -676,7 +676,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "central-vs-obstructive-sleep-apnea",
     title: "Central vs. obstructive sleep apnea: the difference that changes treatment",
-    seoTitle: "Central vs. obstructive sleep apnea",
+    seoTitle: "Central vs. Obstructive Sleep Apnea: Key Differences",
     dek: "One is a plumbing problem. The other is a signaling problem. The distinction changes which device actually helps.",
     date: "2026-02-04",
     readTime: "5 min",
@@ -712,7 +712,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "blue-light-and-sleep-how-much-it-matters",
     title: "Blue light and sleep: how much does it really matter?",
-    seoTitle: "Blue light and sleep",
+    seoTitle: "Blue light and sleep: how much does it really matter?",
     dek: "It's become shorthand for \"put your phone away.\" The actual mechanism is narrower than the popular version.",
     date: "2026-01-21",
     readTime: "4 min",
@@ -755,7 +755,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "insomnia-vs-sleep-apnea-how-to-tell",
     title: "Insomnia vs. sleep apnea: how to tell the difference",
-    seoTitle: "Insomnia vs. sleep apnea",
+    seoTitle: "Insomnia vs. sleep apnea: how to tell the difference",
     dek: "Both produce daytime exhaustion. The distinguishing symptom is often what's happening at the moment sleep breaks down.",
     date: "2026-01-02",
     readTime: "5 min",
@@ -807,7 +807,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "strength-training-after-50",
     title: "Strength training after 50: what changes and what doesn't",
-    seoTitle: "Strength training after 50",
+    seoTitle: "Strength training after 50: what changes and what doesn't",
     dek: "The core principles of building strength don't expire at any age. What changes is recovery time and injury margin.",
     date: "2026-02-28",
     readTime: "6 min",
@@ -836,7 +836,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "progressive-overload-one-principle-builds-muscle",
     title: "Progressive overload: the one principle that actually builds muscle",
-    seoTitle: "Progressive overload",
+    seoTitle: "Progressive Overload: The Principle That Builds Muscle",
     dek: "Every effective strength program, regardless of style, is built on the same underlying mechanism.",
     date: "2026-02-15",
     readTime: "4 min",
@@ -851,7 +851,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "recovery-days-training-variable-not-day-off",
     title: "Recovery days: why rest is a training variable, not a day off",
-    seoTitle: "Recovery days",
+    seoTitle: "Recovery days: why rest is a training variable, not a day off",
     dek: "The adaptation that makes you stronger doesn't happen during the workout. It happens after.",
     date: "2026-02-09",
     readTime: "4 min",
@@ -883,7 +883,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "walking-10000-steps-where-the-number-came-from",
     title: "Walking 10,000 steps: where the number actually came from",
-    seoTitle: "Walking 10,000 steps",
+    seoTitle: "Walking 10,000 steps: where the number actually came from",
     dek: "It's cited as if it were a clinical guideline. The origin story is a lot more marketing than medicine.",
     date: "2026-01-27",
     readTime: "4 min",
@@ -898,7 +898,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "mobility-training-flexibility-vs-control",
     title: "Mobility training: the difference between flexibility and control",
-    seoTitle: "Mobility training",
+    seoTitle: "Mobility vs. Flexibility: What's the Difference?",
     dek: "Being able to touch your toes and being able to use that range of motion under load are two different capacities.",
     date: "2026-01-20",
     readTime: "4 min",
@@ -913,7 +913,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "nasal-breathing-exercise-trend-explained",
     title: "Breathing technique during exercise: the nasal breathing trend explained",
-    seoTitle: "Breathing technique during exercise",
+    seoTitle: "Nasal Breathing During Exercise: Does It Help?",
     dek: "Breathing exclusively through your nose during a workout sounds like a minor detail. The physiological case behind it is more specific than that.",
     date: "2026-01-13",
     readTime: "5 min",
@@ -930,7 +930,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "protein-intake-aging-muscle",
     title: "Protein intake and aging muscle: how much is actually enough",
-    seoTitle: "Protein intake and aging muscle",
+    seoTitle: "Protein intake and aging muscle: how much is actually enough",
     dek: "The standard recommendation was calculated to prevent deficiency, not to optimize muscle retention later in life.",
     date: "2026-03-09",
     readTime: "5 min",
@@ -945,7 +945,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "mediterranean-diet-what-evidence-supports",
     title: "The Mediterranean diet: what the evidence actually supports",
-    seoTitle: "The Mediterranean diet",
+    seoTitle: "The Mediterranean diet: what the evidence actually supports",
     dek: "It's one of the most-studied eating patterns in nutrition science. Here's what's actually well-established versus assumed.",
     date: "2026-03-02",
     readTime: "6 min",
@@ -963,7 +963,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "intermittent-fasting-science-vs-hype",
     title: "Intermittent fasting: separating the science from the hype",
-    seoTitle: "Intermittent fasting",
+    seoTitle: "Intermittent fasting: separating the science from the hype",
     dek: "It's one of the most polarizing topics in nutrition. Here's what controlled trials actually show, separate from the anecdotes.",
     date: "2026-02-24",
     readTime: "6 min",
@@ -981,7 +981,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ultra-processed-foods-what-classification-means",
     title: "Ultra-processed foods: what the classification actually means",
-    seoTitle: "Ultra-processed foods",
+    seoTitle: "Ultra-processed foods: what the classification actually means",
     dek: "It's become a catch-all term for \"bad food.\" The actual classification system is more specific than that.",
     date: "2026-02-17",
     readTime: "5 min",
@@ -996,7 +996,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "fiber-gut-microbiome-connection",
     title: "Fiber and the gut microbiome: the connection explained",
-    seoTitle: "Fiber and the gut microbiome",
+    seoTitle: "Fiber and the gut microbiome: the connection explained",
     dek: "Fiber's benefit isn't just about digestion — a meaningful part of the effect happens through what your gut bacteria do with it.",
     date: "2026-02-10",
     readTime: "5 min",
@@ -1025,7 +1025,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "anti-inflammatory-eating-chronic-respiratory-conditions",
     title: "Anti-inflammatory eating patterns for chronic respiratory conditions",
-    seoTitle: "Anti-inflammatory eating patterns",
+    seoTitle: "Anti-Inflammatory Diet for Chronic Lung Conditions",
     dek: "Diet doesn't replace medication for COPD or asthma, but the inflammation connection is more direct than many patients realize.",
     date: "2026-01-26",
     readTime: "5 min",
@@ -1040,7 +1040,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hydration-myths-how-much-water-you-need",
     title: "Hydration myths: how much water do you actually need",
-    seoTitle: "Hydration myths",
+    seoTitle: "Hydration myths: how much water do you actually need",
     dek: "The \"eight glasses a day\" rule has no clear scientific origin. Here's a more useful way to think about it.",
     date: "2026-01-19",
     readTime: "4 min",
@@ -1085,7 +1085,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "blood-pressure-categories-explained",
     title: "Blood pressure categories explained: what the numbers mean",
-    seoTitle: "Blood pressure categories explained",
+    seoTitle: "Blood pressure categories explained: what the numbers mean",
     dek: "Two numbers on a cuff reading get compared to a chart most people have never actually seen explained.",
     date: "2026-03-11",
     readTime: "5 min",
@@ -1117,7 +1117,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cholesterol-panels-ldl-hdl-triglycerides",
     title: "Cholesterol panels: LDL, HDL, and triglycerides in plain language",
-    seoTitle: "Cholesterol panels",
+    seoTitle: "How to Read a Cholesterol Panel: LDL, HDL, Triglycerides",
     dek: "A standard lipid panel reports several numbers that don't all mean the same thing for your risk.",
     date: "2026-02-26",
     readTime: "6 min",
@@ -1149,7 +1149,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "heart-rate-variability-what-wearables-measure",
     title: "Heart rate variability: what wearables are actually measuring",
-    seoTitle: "Heart rate variability",
+    seoTitle: "Heart rate variability: what wearables are actually measuring",
     dek: "HRV shows up on nearly every fitness wearable's dashboard now. Here's what the number actually represents.",
     date: "2026-02-12",
     readTime: "5 min",
@@ -1164,7 +1164,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "heart-lung-connection-chronic-respiratory-disease",
     title: "The heart-lung connection in chronic respiratory disease",
-    seoTitle: "The heart-lung connection",
+    seoTitle: "The heart-lung connection in chronic respiratory disease",
     dek: "COPD and heart disease are frequently discussed separately, but the physiological relationship between them runs both directions.",
     date: "2026-02-05",
     readTime: "5 min",
@@ -1221,7 +1221,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "exercise-intensity-heart-health-finding-the-zone",
     title: "Exercise intensity and heart health: finding the right zone",
-    seoTitle: "Exercise intensity and heart health",
+    seoTitle: "Exercise intensity and heart health: finding the right zone",
     dek: "More intense isn't automatically better for cardiovascular benefit. The research points to a specific dose-response relationship.",
     date: "2026-01-09",
     readTime: "5 min",
@@ -1238,7 +1238,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "glp1-medications-explained-semaglutide-tirzepatide",
     title: "GLP-1 medications explained: how semaglutide and tirzepatide work",
-    seoTitle: "GLP-1 medications explained",
+    seoTitle: "How GLP-1 Medications Work: Semaglutide & Tirzepatide",
     dek: "These drugs have reshaped the weight management conversation. Here's the actual mechanism behind the headlines.",
     date: "2026-03-13",
     readTime: "6 min",
@@ -1256,7 +1256,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "weight-loss-sleep-apnea-reinforcing-relationship",
     title: "Weight loss and sleep apnea: the reinforcing relationship",
-    seoTitle: "Weight loss and sleep apnea",
+    seoTitle: "Weight loss and sleep apnea: the reinforcing relationship",
     dek: "Excess weight is a major sleep apnea risk factor, and untreated sleep apnea itself makes weight loss harder. Here's the two-way mechanism.",
     date: "2026-03-01",
     readTime: "5 min",
@@ -1369,7 +1369,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "weight-loss-respiratory-function-obesity",
     title: "Weight loss and respiratory function in obesity-related breathing issues",
-    seoTitle: "Weight loss and respiratory function",
+    seoTitle: "Obesity and Breathing: How Weight Loss Helps Your Lungs",
     dek: "Excess weight affects breathing mechanics directly, independent of any separate lung disease. Here's how — and how it can reverse.",
     date: "2026-01-03",
     readTime: "5 min",
@@ -1386,7 +1386,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pulse-oximeters-how-they-work-accuracy-limits",
     title: "Pulse oximeters: how they work and their real accuracy limits",
-    seoTitle: "Pulse oximeters",
+    seoTitle: "Pulse oximeters: how they work and their real accuracy limits",
     dek: "A clip-on fingertip device became a household item during the pandemic. Here's what it can and can't reliably tell you.",
     date: "2026-03-07",
     readTime: "5 min",
@@ -1431,7 +1431,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "wearable-ecg-features-what-they-can-diagnose",
     title: "Wearable ECG features: what they can and can't diagnose",
-    seoTitle: "Wearable ECG features",
+    seoTitle: "Wearable ECG features: what they can and can't diagnose",
     dek: "A single-lead ECG on your wrist is a genuinely useful screening tool with real, specific limits.",
     date: "2026-02-13",
     readTime: "5 min",
@@ -1460,7 +1460,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "remote-patient-monitoring-copd-chf",
     title: "Remote patient monitoring for COPD and heart failure",
-    seoTitle: "Remote patient monitoring for COPD",
+    seoTitle: "Remote patient monitoring for COPD and heart failure",
     dek: "Connected devices at home are increasingly part of chronic disease management, not just fitness tracking.",
     date: "2026-01-31",
     readTime: "5 min",
@@ -1475,7 +1475,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ai-in-medical-imaging-where-its-actually-used",
     title: "AI in medical imaging: where it's actually being used today",
-    seoTitle: "AI in medical imaging",
+    seoTitle: "AI in medical imaging: where it's actually being used today",
     dek: "The headlines suggest AI is diagnosing everything already. The current real-world deployment is narrower and more specific.",
     date: "2026-01-24",
     readTime: "6 min",
@@ -1490,7 +1490,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "health-data-privacy-what-wearable-companies-do",
     title: "Health data privacy: what wearable companies do with your data",
-    seoTitle: "Health data privacy",
+    seoTitle: "Health data privacy: what wearable companies do with your data",
     dek: "Your sleep, heart rate, and activity data is genuinely valuable — and often not protected the way medical records are.",
     date: "2026-01-14",
     readTime: "5 min",
@@ -1519,7 +1519,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "quantified-self-movement-practical-limits",
     title: "The quantified self movement and its practical limits",
-    seoTitle: "The quantified self movement",
+    seoTitle: "The quantified self movement and its practical limits",
     dek: "Tracking everything sounds like it should produce better health outcomes. The relationship between data volume and behavior change is less direct than that.",
     date: "2026-01-04",
     readTime: "5 min",
@@ -1536,7 +1536,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "lung-cancer-screening-guidelines-low-dose-ct",
     title: "Lung cancer screening guidelines: who qualifies for low-dose CT",
-    seoTitle: "Lung cancer screening guidelines",
+    seoTitle: "Lung Cancer Screening Guidelines: Low-Dose CT",
     dek: "Screening isn't recommended for everyone. Here's who current guidelines actually cover, and why.",
     date: "2026-03-15",
     readTime: "5 min",
@@ -1571,7 +1571,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "screening-vs-diagnostic-tests-difference",
     title: "The difference between screening and diagnostic tests",
-    seoTitle: "The difference between screening",
+    seoTitle: "The difference between screening and diagnostic tests",
     dek: "The two terms get used interchangeably in casual conversation, but the distinction has real implications for insurance coverage and what a result means.",
     date: "2026-02-19",
     readTime: "4 min",
@@ -1586,7 +1586,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "family-history-genetic-counseling",
     title: "Family history and when genetic counseling makes sense",
-    seoTitle: "Family history",
+    seoTitle: "Family history and when genetic counseling makes sense",
     dek: "Not every family history of cancer warrants genetic testing. Here's the pattern that typically does.",
     date: "2026-02-11",
     readTime: "5 min",
@@ -1601,7 +1601,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "skin-checks-what-dermatologist-looks-for",
     title: "Skin checks: what a dermatologist actually looks for",
-    seoTitle: "Skin checks",
+    seoTitle: "Skin checks: what a dermatologist actually looks for",
     dek: "The \"ABCDE\" rule gets cited often. Here's what's actually behind each letter, and what dermatologists check beyond it.",
     date: "2026-02-04",
     readTime: "5 min",
@@ -1630,7 +1630,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "smoking-cessation-lung-cancer-risk-timeline",
     title: "Smoking cessation and lung cancer risk reduction timeline",
-    seoTitle: "Smoking cessation",
+    seoTitle: "Smoking cessation and lung cancer risk reduction timeline",
     dek: "Risk doesn't reset to zero immediately after quitting, but the reduction curve is more encouraging than many assume.",
     date: "2026-01-20",
     readTime: "5 min",
@@ -1689,7 +1689,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "blue-zones-what-longest-lived-populations-share",
     title: "Blue Zones: what the longest-lived populations actually have in common",
-    seoTitle: "Blue Zones",
+    seoTitle: "Blue Zones: What the Longest-Lived People Share",
     dek: "The regions studied for exceptional longevity share several lifestyle patterns — and a few caveats worth knowing about the research itself.",
     date: "2026-03-13",
     readTime: "6 min",
@@ -1704,7 +1704,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cold-exposure-sauna-what-research-shows",
     title: "Cold exposure and sauna: what the research shows so far",
-    seoTitle: "Cold exposure and sauna",
+    seoTitle: "Cold exposure and sauna: what the research shows so far",
     dek: "Both have surged in popularity as longevity practices. Here's what's actually been studied, separate from anecdote.",
     date: "2026-03-03",
     readTime: "6 min",
@@ -1733,7 +1733,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "sleep-quality-longevity-lever-not-just-comfort",
     title: "Sleep quality as a longevity lever, not just a comfort issue",
-    seoTitle: "Sleep quality as a longevity lever",
+    seoTitle: "Sleep quality as a longevity lever, not just a comfort issue",
     dek: "Poor sleep gets treated as a quality-of-life complaint. The longevity research treats it as a measurable risk factor in its own right.",
     date: "2026-02-16",
     readTime: "5 min",
@@ -1748,7 +1748,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "grip-strength-balance-healthy-aging",
     title: "The role of grip strength and balance in healthy aging",
-    seoTitle: "The role of grip strength and balance",
+    seoTitle: "The role of grip strength and balance in healthy aging",
     dek: "Two simple physical measures turn out to predict a surprising amount about long-term independence.",
     date: "2026-02-08",
     readTime: "5 min",
@@ -1805,7 +1805,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "fasting-mimicking-diets-whats-been-studied",
     title: "Fasting-mimicking diets: what's actually been studied",
-    seoTitle: "Fasting-mimicking diets",
+    seoTitle: "Fasting-mimicking diets: what's actually been studied",
     dek: "A structured, periodic low-calorie diet designed to simulate fasting effects while still eating. Here's the actual evidence behind it.",
     date: "2026-01-09",
     readTime: "5 min",
@@ -1820,7 +1820,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "biological-age-tests-how-they-work-limits",
     title: "Biological age tests: how they work and their limits",
-    seoTitle: "Biological age tests",
+    seoTitle: "Biological age tests: how they work and their limits",
     dek: "A test claims to tell you your body is younger or older than your birth certificate. Here's what's actually being measured.",
     date: "2026-01-02",
     readTime: "5 min",
@@ -1851,7 +1851,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "setting-up-home-for-oxygen-therapy",
     title: "Setting up a home for a family member on oxygen therapy",
-    seoTitle: "Setting up a home",
+    seoTitle: "Setting up a home for a family member on oxygen therapy",
     dek: "A few practical changes make a meaningful difference beyond the equipment itself.",
     date: "2026-03-02",
     readTime: "5 min",
@@ -1866,7 +1866,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "talking-to-new-pulmonologist-questions-worth-asking",
     title: "Talking to a new pulmonologist: questions worth asking",
-    seoTitle: "Talking to a new pulmonologist",
+    seoTitle: "Talking to a new pulmonologist: questions worth asking",
     dek: "A first specialist appointment goes faster than expected. A short prepared list makes it more useful.",
     date: "2026-02-22",
     readTime: "4 min",
@@ -1895,7 +1895,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "traveling-with-loved-one-medical-equipment",
     title: "Traveling with a loved one who uses medical equipment",
-    seoTitle: "Traveling",
+    seoTitle: "Traveling with a loved one who uses medical equipment",
     dek: "Trip planning changes meaningfully when portable oxygen, CPAP, or other equipment is part of the itinerary.",
     date: "2026-02-09",
     readTime: "5 min",
@@ -1910,7 +1910,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "emergency-preparedness-oxygen-dependent-patients",
     title: "Emergency preparedness for oxygen-dependent patients",
-    seoTitle: "Emergency preparedness",
+    seoTitle: "Emergency preparedness for oxygen-dependent patients",
     dek: "A power outage or evacuation order is a fundamentally different event for someone dependent on electrically powered equipment.",
     date: "2026-02-01",
     readTime: "5 min",
@@ -1983,7 +1983,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ventilator-classes-icu-transport-mri-explained",
     title: "ICU, transport, MRI-conditional: how the ventilator market actually segments",
-    seoTitle: "ICU, transport, MRI-conditional",
+    seoTitle: "Types of Ventilators: ICU, Transport, MRI-Conditional",
     dek: "A $12,500 transport unit and a $58,000 MRI-conditional platform aren't competitors — they're different tools. The segmentation, decoded for procurement.",
     date: "2026-07-09",
     readTime: "6 min",
@@ -2015,7 +2015,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "transport-ventilator-specs-that-matter",
     title: "Transport ventilators: the specs that matter when the wall outlet disappears",
-    seoTitle: "Transport ventilators",
+    seoTitle: "Transport Ventilator Specs That Matter Most",
     dek: "Battery autonomy, weight, ruggedness, and gas independence — the four constraints that define the class, and how to read them like an EMS director.",
     date: "2026-06-20",
     readTime: "5 min",
@@ -2047,7 +2047,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ventilator-fleet-standardization",
     title: "Fleet standardization: why hospitals buy the same ventilator twelve times",
-    seoTitle: "Fleet standardization",
+    seoTitle: "Ventilator Fleet Standardization: Why Hospitals Do It",
     dek: "The unit price matters less than the twelfth unit's training cost. The compounding logic behind single-platform fleets — and its honest limits.",
     date: "2026-06-02",
     readTime: "5 min",
@@ -2096,7 +2096,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ventilator-consumables-circuits-budgeting",
     title: "Circuits, filters, sensors: budgeting ventilator consumables before the PO",
-    seoTitle: "Circuits, filters, sensors",
+    seoTitle: "Ventilator Consumables: Budgeting Circuits & Filters",
     dek: "The purchase order is the visible cost. The recurring one arrives monthly, per machine, forever — and it's decided by which platform you standardize on.",
     date: "2026-05-06",
     readTime: "5 min",
@@ -2159,7 +2159,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "portable-oxygen-international-travel-customs",
     title: "Flying internationally with a portable oxygen concentrator: customs, voltage, and airline paperwork",
-    seoTitle: "Flying internationally",
+    seoTitle: "Flying Internationally With a Portable Oxygen Concentrator",
     dek: "TSA rules get most of the attention. The parts that actually derail international oxygen travel are customs declarations, foreign voltage, and airline-specific medical clearance forms that need to be filed well before departure.",
     date: "2026-07-14",
     readTime: "5 min",
@@ -2190,7 +2190,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "nasal-cannula-skin-breakdown-prevention",
     title: "Nasal cannula skin breakdown: why it happens and how to actually prevent it",
-    seoTitle: "Nasal cannula skin breakdown",
+    seoTitle: "Nasal Cannula Sores: How to Prevent Skin Breakdown",
     dek: "Sore ears and a raw upper lip from a cannula aren't an unavoidable cost of long-term oxygen use. The friction points are predictable, and so are the fixes.",
     date: "2026-07-16",
     readTime: "4 min",
@@ -2253,7 +2253,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "oxygen-concentrator-power-consumption-backup-planning",
     title: "Oxygen concentrator power consumption: sizing a generator or battery backup that actually works",
-    seoTitle: "Oxygen concentrator power consumption",
+    seoTitle: "Oxygen Concentrator Power Use: Generator & Battery Sizing",
     dek: "An oxygen concentrator is not a device you want discovering the hard way that your backup power can't run. The wattage math, and why continuous-flow and portable units have very different backup power needs.",
     date: "2026-07-20",
     readTime: "5 min",
@@ -2268,7 +2268,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-alternatives-oral-appliance-inspire-positional",
     title: "CPAP alternatives: oral appliances, the Inspire implant, and positional therapy compared",
-    seoTitle: "CPAP alternatives",
+    seoTitle: "CPAP Alternatives: Oral Appliance, Inspire, Positional",
     dek: "CPAP is the most effective treatment for most sleep apnea, but it isn't the only one. What actually separates candidates for an oral appliance, a surgical implant, or simple positional therapy.",
     date: "2026-07-11",
     readTime: "6 min",
@@ -2284,7 +2284,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-mask-types-full-face-nasal-pillow-compared",
     title: "Full face, nasal, or nasal pillow: choosing a CPAP mask type that actually fits how you sleep",
-    seoTitle: "Full face, nasal, or nasal pillow",
+    seoTitle: "CPAP Mask Types: Full Face vs. Nasal vs. Nasal Pillow",
     dek: "Mask type is the single biggest lever on CPAP comfort, and it's frequently chosen by default rather than by the sleep habits that actually determine which one works.",
     date: "2026-07-12",
     readTime: "5 min",
@@ -2317,7 +2317,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "sharing-cpap-compliance-data-with-doctor-insurance",
     title: "Sharing your CPAP compliance data: what your doctor sees, and what insurance requires",
-    seoTitle: "Sharing your CPAP compliance data",
+    seoTitle: "CPAP Compliance Data: What Doctors and Insurers See",
     dek: "Your machine is already tracking far more than most patients realize. What that data actually shows a clinician, and the specific compliance threshold insurance uses to decide whether it keeps paying.",
     date: "2026-07-14",
     readTime: "5 min",
@@ -2333,7 +2333,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pediatric-sleep-apnea-signs-parents-should-know",
     title: "Pediatric sleep apnea: the signs parents miss, and when to ask for a sleep study",
-    seoTitle: "Pediatric sleep apnea",
+    seoTitle: "Sleep Apnea in Children: Signs Parents Miss",
     dek: "Snoring reads as harmless in kids far more often than it should. The behavioral signs that actually point toward pediatric OSA look nothing like adult daytime sleepiness.",
     date: "2026-07-15",
     readTime: "5 min",
@@ -2348,7 +2348,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "sleep-apnea-dementia-cognitive-decline-risk",
     title: "Sleep apnea and cognitive decline: what the research actually shows about the dementia link",
-    seoTitle: "Sleep apnea and cognitive decline",
+    seoTitle: "Does Sleep Apnea Raise Dementia Risk? The Research",
     dek: "The association between untreated OSA and later cognitive decline is real and increasingly well-documented. What's less settled is how much of it reverses with treatment, and how much reflects damage already done.",
     date: "2026-07-16",
     readTime: "5 min",
@@ -2363,7 +2363,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "restless-legs-syndrome-overview",
     title: "Restless legs syndrome: what it is, and why it's often mistaken for something else",
-    seoTitle: "Restless legs syndrome",
+    seoTitle: "Restless Legs Syndrome: What It Is, What It Isn't",
     dek: "RLS is a distinct neurological condition, not a symptom of anxiety or poor sleep hygiene, and it responds to treatments that look nothing like standard sleep advice.",
     date: "2026-07-17",
     readTime: "4 min",
@@ -2378,7 +2378,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "narcolepsy-vs-sleep-apnea-how-to-tell",
     title: "Narcolepsy vs. sleep apnea: two different diagnoses that produce the same daytime exhaustion",
-    seoTitle: "Narcolepsy vs. sleep apnea",
+    seoTitle: "Narcolepsy vs. Sleep Apnea: How to Tell Them Apart",
     dek: "Both cause overwhelming daytime sleepiness. The tests that tell them apart, and why treating one when the other is the actual cause leaves the exhaustion unresolved.",
     date: "2026-07-18",
     readTime: "5 min",
@@ -2393,7 +2393,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cpap-tubing-rainout-condensation-fix",
     title: "CPAP rainout: why water collects in your tubing, and the settings that actually stop it",
-    seoTitle: "CPAP rainout",
+    seoTitle: "CPAP Rainout: How to Stop Water in Your Tubing",
     dek: "Waking up to water gurgling through the hose has a specific cause — a temperature gradient between heated humidified air and a cooler room — and specific fixes, not just 'turn the humidifier down.'",
     date: "2026-07-19",
     readTime: "4 min",
@@ -2409,7 +2409,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "oral-appliance-therapy-vs-cpap-cost-comparison",
     title: "Oral appliance therapy vs. CPAP: the real cost comparison over a full treatment course",
-    seoTitle: "Oral appliance therapy vs. CPAP",
+    seoTitle: "Oral Appliance vs. CPAP: Real Cost Comparison",
     dek: "A CPAP machine costs more upfront than most oral appliances. Once ongoing supply replacement and appliance adjustment fees enter the picture, the multi-year total tells a different story.",
     date: "2026-07-20",
     readTime: "5 min",
@@ -2425,7 +2425,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "exercising-with-supplemental-oxygen-therapy",
     title: "Exercising with supplemental oxygen: what changes when you train on prescribed flow",
-    seoTitle: "Exercising with supplemental oxygen",
+    seoTitle: "Exercising With Supplemental Oxygen: What Changes",
     dek: "Exercising on oxygen isn't just normal exercise with a cannula attached. What actually changes about pacing, equipment, and monitoring when supplemental oxygen becomes part of the workout.",
     date: "2026-07-21",
     readTime: "5 min",
@@ -2440,7 +2440,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "continuing-pulmonary-rehab-exercises-at-home",
     title: "Continuing pulmonary rehab at home: the exercises that actually carry over",
-    seoTitle: "Continuing pulmonary rehab at home",
+    seoTitle: "Pulmonary Rehab Exercises to Continue at Home",
     dek: "A structured pulmonary rehab program ends, but the disease doesn't. The specific exercises and habits worth continuing independently, and the ones that genuinely need a supervised setting.",
     date: "2026-07-22",
     readTime: "5 min",
@@ -2455,7 +2455,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pursed-lip-breathing-technique-how-it-works",
     title: "Pursed-lip breathing: the technique that actually slows air trapping in COPD",
-    seoTitle: "Pursed-lip breathing",
+    seoTitle: "Pursed-Lip Breathing for COPD: How to Do It and Why",
     dek: "Breathing out through pursed lips looks like a small thing. The mechanism behind why it measurably reduces breathlessness in COPD is more specific than 'it's calming.'",
     date: "2026-07-23",
     readTime: "4 min",
@@ -2470,7 +2470,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "diaphragmatic-breathing-technique-guide",
     title: "Diaphragmatic breathing: retraining the muscle most people stop using correctly",
-    seoTitle: "Diaphragmatic breathing",
+    seoTitle: "Diaphragmatic Breathing: How to Do It Correctly",
     dek: "Chronic lung disease and general poor breathing habits both push people toward shallow chest breathing. Retraining the diaphragm is a specific, learnable skill, not a vague relaxation exercise.",
     date: "2026-07-24",
     readTime: "4 min",
@@ -2485,7 +2485,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "water-aerobics-swimming-copd-benefits",
     title: "Water aerobics and swimming for COPD: why the humidity helps and what to watch for",
-    seoTitle: "Water aerobics and swimming for COPD",
+    seoTitle: "Swimming and Water Aerobics With COPD: Benefits & Risks",
     dek: "Pool-based exercise offers a specific respiratory advantage for many COPD patients that dry-land exercise doesn't. What makes it work, and the precautions that actually matter.",
     date: "2026-07-25",
     readTime: "4 min",
@@ -2500,7 +2500,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "exercise-induced-bronchospasm-explained",
     title: "Exercise-induced bronchospasm: why some lungs react to exertion, and how it's managed",
-    seoTitle: "Exercise-induced bronchospasm",
+    seoTitle: "Exercise-Induced Bronchospasm: Causes and Management",
     dek: "A cough or tightness that shows up specifically during or after exercise, in people who otherwise breathe fine, points toward a distinct and well-understood condition with a straightforward management approach.",
     date: "2026-07-26",
     readTime: "4 min",
@@ -2515,7 +2515,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "six-minute-walk-test-what-it-measures",
     title: "The six-minute walk test: what it actually measures, and why pulmonologists keep ordering it",
-    seoTitle: "The six-minute walk test",
+    seoTitle: "Six-Minute Walk Test: What It Measures and Why",
     dek: "A simple hallway walk timed for six minutes produces a surprisingly durable, clinically meaningful number. What it's actually capturing that a treadmill stress test or spirometry alone doesn't.",
     date: "2026-07-27",
     readTime: "4 min",
@@ -2530,7 +2530,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "incentive-spirometer-proper-use-guide",
     title: "Incentive spirometers: the proper technique, and why the number on the ball matters",
-    seoTitle: "Incentive spirometers",
+    seoTitle: "How to Use an Incentive Spirometer Correctly",
     dek: "Handed out after nearly every hospital surgery, incentive spirometers are frequently used incorrectly in ways that quietly defeat their purpose. The technique that actually makes them effective.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -2545,7 +2545,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "energy-conservation-pacing-techniques-copd",
     title: "Energy conservation and pacing: the techniques that actually reduce breathlessness",
-    seoTitle: "Energy conservation and pacing",
+    seoTitle: "Energy Conservation Techniques for COPD Breathlessness",
     dek: "Pacing isn't just doing less. It's a specific, learnable set of techniques for spreading effort across a day so breathlessness doesn't compound task after task.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -2560,7 +2560,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "chair-based-exercise-limited-mobility-guide",
     title: "Chair-based exercise: a real program for limited mobility, not a warm-up",
-    seoTitle: "Chair-based exercise",
+    seoTitle: "Chair Exercises for Limited Mobility: A Real Program",
     dek: "Seated exercise gets treated as a lesser substitute for real training. For patients with genuine mobility limits, a properly structured chair-based program delivers real cardiovascular and strength benefit.",
     date: "2026-07-30",
     readTime: "4 min",
@@ -2605,7 +2605,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "meal-prep-limited-mobility-patients-guide",
     title: "Meal prep for limited mobility: a system that doesn't assume a full kitchen day",
-    seoTitle: "Meal prep for limited mobility",
+    seoTitle: "Meal Prep With Limited Mobility: A Practical System",
     dek: "Standard meal-prep advice assumes standing at a counter for hours. A genuinely workable system for limited energy or mobility looks different in nearly every step.",
     date: "2026-07-23",
     readTime: "5 min",
@@ -2620,7 +2620,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "diuretics-potassium-diet-interactions",
     title: "Diuretics and diet: the potassium interactions worth understanding",
-    seoTitle: "Diuretics and diet",
+    seoTitle: "Diuretics and Potassium: Diet Interactions to Know",
     dek: "Not all diuretics affect potassium the same way, and the dietary advice that's right for one type is wrong for another. The distinction that actually matters for anyone on this medication class.",
     date: "2026-07-24",
     readTime: "4 min",
@@ -2635,7 +2635,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "small-frequent-meals-copd-breathing",
     title: "Small, frequent meals and COPD: why a full stomach makes breathing harder",
-    seoTitle: "Small, frequent meals and COPD",
+    seoTitle: "COPD and Eating: Why Small, Frequent Meals Help",
     dek: "Large meals genuinely compete with breathing mechanics in advanced COPD. The mechanical reason why, and the practical meal structure that actually helps.",
     date: "2026-07-25",
     readTime: "4 min",
@@ -2650,7 +2650,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "weight-loss-diet-during-oxygen-therapy",
     title: "Losing weight on oxygen therapy: the diet considerations that actually apply",
-    seoTitle: "Losing weight on oxygen therapy",
+    seoTitle: "Losing Weight While on Oxygen Therapy: Diet Guide",
     dek: "Being on supplemental oxygen doesn't change the basic physics of weight loss, but it does change some of the practical considerations around how to pursue it safely.",
     date: "2026-07-26",
     readTime: "4 min",
@@ -2665,7 +2665,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "caffeine-heart-medication-interactions",
     title: "Caffeine and heart medications: the interactions worth asking your doctor about",
-    seoTitle: "Caffeine and heart medications",
+    seoTitle: "Caffeine and Heart Medication: Interactions to Ask About",
     dek: "Caffeine's interaction with cardiac medications is more specific and more medication-dependent than the general advice to 'cut back on caffeine' suggests.",
     date: "2026-07-27",
     readTime: "4 min",
@@ -2680,7 +2680,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "magnesium-muscle-sleep-connection",
     title: "Magnesium: what it actually does for muscle cramps and sleep, and what's overstated",
-    seoTitle: "Magnesium",
+    seoTitle: "Magnesium for Muscle Cramps and Sleep: Does It Work?",
     dek: "Magnesium supplements get marketed as a fix for nearly everything sleep- and muscle-related. What the evidence actually supports, separated from the broader supplement-aisle claims.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -2695,7 +2695,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "plant-based-diet-older-adults-considerations",
     title: "Plant-based eating for older adults: the nutrients that need deliberate attention",
-    seoTitle: "Plant-based eating for older adults",
+    seoTitle: "Plant-Based Diets for Older Adults: Nutrients to Watch",
     dek: "A plant-based diet can work well at any age, but a few specific nutrients require more deliberate planning for older adults than general plant-based guidance usually emphasizes.",
     date: "2026-07-29",
     readTime: "4 min",
@@ -2710,7 +2710,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "reading-supplement-labels-critically-guide",
     title: "Reading a supplement label critically: what the claims on the bottle actually mean",
-    seoTitle: "Reading a supplement label critically",
+    seoTitle: "How to Read a Supplement Label Critically",
     dek: "Supplement labels use specific regulatory language that sounds like medical endorsement but legally means something much narrower. How to actually read one.",
     date: "2026-07-30",
     readTime: "5 min",
@@ -2740,7 +2740,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "home-blood-pressure-monitor-selection-accuracy",
     title: "Choosing a home blood pressure monitor: the accuracy differences that actually matter",
-    seoTitle: "Choosing a home blood pressure monitor",
+    seoTitle: "How to Choose an Accurate Home Blood Pressure Monitor",
     dek: "Not all consumer blood pressure monitors are equally accurate, and the differences that matter most aren't the ones most shoppers check first.",
     date: "2026-07-22",
     readTime: "4 min",
@@ -2755,7 +2755,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "edema-fluid-retention-management-guide",
     title: "Edema and fluid retention: what's actually causing the swelling, and what helps",
-    seoTitle: "Edema and fluid retention",
+    seoTitle: "Edema and Fluid Retention: Causes and What Helps",
     dek: "Swelling in the legs and ankles has several genuinely distinct underlying causes that call for different management. Sorting out which one applies matters more than treating the swelling itself.",
     date: "2026-07-23",
     readTime: "5 min",
@@ -2770,7 +2770,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pfo-patent-foramen-ovale-explained",
     title: "Patent foramen ovale: the common heart finding that's usually not a problem",
-    seoTitle: "Patent foramen ovale",
+    seoTitle: "Patent Foramen Ovale (PFO): Is It a Problem?",
     dek: "A PFO shows up incidentally in roughly a quarter of adults and rarely causes any issue at all. The specific situations where it actually becomes clinically relevant.",
     date: "2026-07-24",
     readTime: "4 min",
@@ -2800,7 +2800,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "anticoagulants-bleeding-risk-monitoring",
     title: "Anticoagulants and bleeding risk: what actually needs monitoring, and how often",
-    seoTitle: "Anticoagulants and bleeding risk",
+    seoTitle: "Blood Thinners and Bleeding Risk: What to Monitor",
     dek: "Not all blood thinners require the same monitoring, and the difference between them is one of the more consequential distinctions for anyone actually taking one.",
     date: "2026-07-26",
     readTime: "5 min",
@@ -2815,7 +2815,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "orthostatic-hypotension-older-adults-guide",
     title: "Orthostatic hypotension: why standing up too fast becomes more dangerous with age",
-    seoTitle: "Orthostatic hypotension",
+    seoTitle: "Orthostatic Hypotension in Older Adults: Why It's Risky",
     dek: "A brief head rush when standing is common at any age. In older adults, it's a specific, well-defined condition with real fall risk, and specific, learnable countermeasures.",
     date: "2026-07-27",
     readTime: "4 min",
@@ -2830,7 +2830,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cardiac-medications-grapefruit-interaction",
     title: "Cardiac medications and grapefruit: the interaction that's real, and the one that isn't",
-    seoTitle: "Cardiac medications and grapefruit",
+    seoTitle: "Grapefruit and Heart Medications: Which Interact?",
     dek: "The grapefruit-and-medication warning gets applied broadly, but the actual mechanism only affects specific drugs metabolized through a specific pathway. Which cardiac medications actually carry this risk.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -2845,7 +2845,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "exercise-stress-test-what-to-expect",
     title: "The exercise stress test: what actually happens, and what the results mean",
-    seoTitle: "The exercise stress test",
+    seoTitle: "Exercise Stress Test: What Happens and What It Shows",
     dek: "A treadmill stress test is a common but often under-explained cardiac diagnostic. What the test is actually looking for, and how to interpret what 'positive' and 'negative' mean in this specific context.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -2860,7 +2860,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ankle-brachial-index-peripheral-artery-disease",
     title: "The ankle-brachial index: a simple test for peripheral artery disease most people haven't heard of",
-    seoTitle: "The ankle-brachial index",
+    seoTitle: "Ankle-Brachial Index: The Simple Test for PAD",
     dek: "Comparing blood pressure at the ankle to blood pressure at the arm sounds too simple to be diagnostically useful. It's actually a well-validated, widely used screening test for a commonly under-diagnosed condition.",
     date: "2026-07-30",
     readTime: "4 min",
@@ -2875,7 +2875,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "smart-pill-dispensers-medication-adherence",
     title: "Smart pill dispensers: do they actually improve medication adherence?",
-    seoTitle: "Smart pill dispensers",
+    seoTitle: "Do Smart Pill Dispensers Improve Medication Adherence?",
     dek: "Automated dispensers with alarms and locked compartments promise to solve missed doses. The evidence on whether they actually change adherence outcomes is more mixed than the marketing suggests.",
     date: "2026-07-21",
     readTime: "4 min",
@@ -2905,7 +2905,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "telehealth-billing-insurance-basics",
     title: "Telehealth billing: what insurance actually covers, and where the surprise costs hide",
-    seoTitle: "Telehealth billing",
+    seoTitle: "Telehealth Billing: What Insurance Covers",
     dek: "Telehealth coverage expanded substantially in recent years, but coverage details still vary meaningfully by visit type, provider, and insurance plan in ways worth understanding before assuming parity with in-person care.",
     date: "2026-07-23",
     readTime: "5 min",
@@ -2920,7 +2920,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ehr-patient-portal-navigation-tips",
     title: "Getting more out of your patient portal: the features most people never use",
-    seoTitle: "Getting more out of your patient portal",
+    seoTitle: "Patient Portal Tips: Features Most People Never Use",
     dek: "Most patients use their portal for appointment scheduling and little else. Several underused features actually do more to improve care coordination than the basics most people stick to.",
     date: "2026-07-24",
     readTime: "4 min",
@@ -2935,7 +2935,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "ai-symptom-checkers-accuracy-limits",
     title: "AI symptom checkers: where they're actually useful, and where they get it wrong",
-    seoTitle: "AI symptom checkers",
+    seoTitle: "AI Symptom Checkers: How Accurate Are They?",
     dek: "Consumer symptom-checker tools have gotten more sophisticated, but independent testing consistently shows specific, predictable failure patterns worth understanding before relying on one.",
     date: "2026-07-25",
     readTime: "5 min",
@@ -2950,7 +2950,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "home-spirometer-devices-self-monitoring-copd",
     title: "Home spirometers: self-monitoring COPD between pulmonologist visits",
-    seoTitle: "Home spirometers",
+    seoTitle: "Home Spirometers for COPD: Monitoring Between Visits",
     dek: "Portable home spirometry devices let COPD patients track lung function trends between office visits. What the numbers actually mean, and the real limitations of home measurement versus clinical spirometry.",
     date: "2026-07-26",
     readTime: "5 min",
@@ -2965,7 +2965,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "blood-pressure-cuff-accuracy-calibration",
     title: "Blood pressure cuff accuracy: why yours might be reading wrong, and how to check",
-    seoTitle: "Blood pressure cuff accuracy",
+    seoTitle: "Is Your Blood Pressure Cuff Accurate? How to Check",
     dek: "A home blood pressure monitor that was accurate when purchased doesn't necessarily stay accurate indefinitely. The specific checks that catch drift before it affects a treatment decision.",
     date: "2026-07-27",
     readTime: "4 min",
@@ -2980,7 +2980,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "smart-scale-body-composition-accuracy",
     title: "Smart scales and body composition: how accurate is the number really",
-    seoTitle: "Smart scales and body composition",
+    seoTitle: "How Accurate Are Smart Scales for Body Fat?",
     dek: "Consumer smart scales estimate body fat percentage using a technology with well-documented accuracy limitations that most users never see disclosed on the box.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -2995,7 +2995,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "medication-interaction-checker-apps-guide",
     title: "Medication interaction checker apps: useful screening tool, not a substitute for a pharmacist",
-    seoTitle: "Medication interaction checker apps",
+    seoTitle: "Drug Interaction Checker Apps: How Far to Trust Them",
     dek: "Free interaction-checker tools flag a real and useful first pass of potential medication conflicts. What they reliably catch, and the specific gaps that still require a pharmacist's judgment.",
     date: "2026-07-29",
     readTime: "4 min",
@@ -3010,7 +3010,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "remote-tele-critical-care-programs-explained",
     title: "Tele-critical care: how remote ICU monitoring actually works",
-    seoTitle: "Tele-critical care",
+    seoTitle: "Tele-critical care: how remote ICU monitoring actually works",
     dek: "Remote monitoring centers now support ICU care in hospitals without round-the-clock, in-person intensivist coverage. How the technology and staffing model actually function together.",
     date: "2026-07-30",
     readTime: "5 min",
@@ -3025,7 +3025,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "respite-care-options-explained",
     title: "Respite care options: the real choices when a caregiver needs a break",
-    seoTitle: "Respite care options",
+    seoTitle: "Respite Care Options: How Caregivers Can Get a Break",
     dek: "Respite care covers more ground than most caregivers realize, from a few hours of in-home help to a short residential stay. What's actually available, and how to figure out which fits.",
     date: "2026-07-21",
     readTime: "5 min",
@@ -3040,7 +3040,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "advance-directives-polst-forms-explained",
     title: "Advance directives and POLST forms: the difference, and why both matter",
-    seoTitle: "Advance directives and POLST forms",
+    seoTitle: "Advance Directive vs. POLST: Why You May Need Both",
     dek: "These two documents get confused for each other constantly, but they serve genuinely different purposes and neither one substitutes for the other.",
     date: "2026-07-22",
     readTime: "5 min",
@@ -3055,7 +3055,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hospice-vs-palliative-care-differences",
     title: "Hospice vs. palliative care: the distinction most people get wrong",
-    seoTitle: "Hospice vs. palliative care",
+    seoTitle: "Hospice vs. Palliative Care: What's the Difference?",
     dek: "Palliative care isn't just hospice under another name, and understanding the actual difference changes when it makes sense to ask about either one.",
     date: "2026-07-23",
     readTime: "5 min",
@@ -3085,7 +3085,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "technology-remote-caregiving-monitoring",
     title: "Technology for remote caregiving: monitoring a parent who lives on their own",
-    seoTitle: "Technology for remote caregiving",
+    seoTitle: "Remote Caregiving Tech: Monitoring a Parent Living Alone",
     dek: "For adult children caregiving from a distance, a specific set of monitoring technologies can meaningfully close the information gap without turning a parent's home into a surveillance environment.",
     date: "2026-07-25",
     readTime: "5 min",
@@ -3100,7 +3100,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "medical-equipment-loan-closets-assistance-programs",
     title: "Medical equipment loan closets: where to find free or low-cost equipment",
-    seoTitle: "Medical equipment loan closets",
+    seoTitle: "Medical Equipment Loan Closets: Free & Low-Cost Gear",
     dek: "Loan closets, run by nonprofits, faith communities, and local health agencies, circulate donated durable medical equipment for free or low cost. Most families never learn they exist until they need them.",
     date: "2026-07-26",
     readTime: "4 min",
@@ -3131,7 +3131,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "finding-caregiver-support-group-guide",
     title: "Finding a caregiver support group: what actually helps, and how to find one that fits",
-    seoTitle: "Finding a caregiver support group",
+    seoTitle: "How to Find a Caregiver Support Group That Fits",
     dek: "Not every support group works for every caregiver. What distinguishes a genuinely useful group from one that leaves a caregiver feeling worse, and where to actually look.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -3146,7 +3146,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hospital-to-home-care-transition-checklist",
     title: "The hospital-to-home transition: a checklist that actually prevents the readmission",
-    seoTitle: "The hospital-to-home transition",
+    seoTitle: "Hospital-to-Home Transition Checklist for Families",
     dek: "A meaningful share of hospital readmissions trace back to gaps in the discharge transition itself, not a genuine medical relapse. The specific checklist items that close those gaps.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -3206,7 +3206,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hospital-oxygen-supply-systems-bulk-vs-cylinder",
     title: "Hospital oxygen supply systems: bulk, cylinder, and concentrator sources compared",
-    seoTitle: "Hospital oxygen supply systems",
+    seoTitle: "Hospital Oxygen Supply: Bulk vs. Cylinder vs. Concentrator",
     dek: "Hospitals rarely rely on a single oxygen source. How bulk liquid oxygen, cylinder backup, and on-site generation systems typically work together, and why redundancy is the whole point of the design.",
     date: "2026-07-23",
     readTime: "5 min",
@@ -3221,7 +3221,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hme-accreditation-medicare-supplier-standards",
     title: "HME accreditation: the Medicare supplier standards that actually gate reimbursement",
-    seoTitle: "HME accreditation",
+    seoTitle: "HME Accreditation and Medicare Supplier Standards",
     dek: "Medicare requires DME suppliers to meet specific accreditation and quality standards before billing privileges are granted at all. What those standards actually cover, and why they matter beyond simple compliance box-checking.",
     date: "2026-07-24",
     readTime: "5 min",
@@ -3236,7 +3236,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "disaster-preparedness-oxygen-supply-facilities",
     title: "Disaster preparedness for oxygen supply: what facilities actually need in place",
-    seoTitle: "Disaster preparedness for oxygen supply",
+    seoTitle: "Oxygen Supply Disaster Planning for Healthcare Facilities",
     dek: "A facility's oxygen supply disaster plan needs to address far more than simply having extra cylinders on hand. What genuine preparedness actually requires.",
     date: "2026-07-25",
     readTime: "5 min",
@@ -3251,7 +3251,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "respiratory-therapist-staffing-models-explained",
     title: "Respiratory therapist staffing models: how facilities actually size the team",
-    seoTitle: "Respiratory therapist staffing models",
+    seoTitle: "Respiratory Therapist Staffing Models Explained",
     dek: "Respiratory therapist staffing ratios vary considerably by unit type and patient acuity, and getting the model wrong shows up directly in patient outcomes, not just in staff workload complaints.",
     date: "2026-07-26",
     readTime: "5 min",
@@ -3266,7 +3266,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "home-medical-equipment-delivery-logistics",
     title: "Home medical equipment delivery: the logistics behind getting a concentrator to your door",
-    seoTitle: "Home medical equipment delivery",
+    seoTitle: "How Home Medical Equipment Delivery Works",
     dek: "Between an order being placed and equipment arriving at home, a specific sequence of verification and logistics steps determines how fast delivery actually happens.",
     date: "2026-07-27",
     readTime: "4 min",
@@ -3281,7 +3281,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "dme-billing-codes-hcpcs-basics",
     title: "DME billing codes: what HCPCS actually determines about your reimbursement",
-    seoTitle: "DME billing codes",
+    seoTitle: "DME Billing Codes: HCPCS Basics Explained",
     dek: "The specific HCPCS code assigned to a piece of equipment determines reimbursement eligibility, documentation requirements, and even whether a rental or purchase model applies. What these codes actually do.",
     date: "2026-07-28",
     readTime: "5 min",
@@ -3296,7 +3296,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "refurbished-ventilator-market-considerations",
     title: "The refurbished ventilator market: what's worth buying, and what due diligence actually looks like",
-    seoTitle: "The refurbished ventilator market",
+    seoTitle: "Buying a Refurbished Ventilator: Due Diligence Guide",
     dek: "A refurbished ventilator can be a legitimate, cost-effective option for the right facility, but the due diligence required is considerably more involved than for simpler refurbished DME categories.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -3341,7 +3341,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "resistance-training-bone-density-aging",
     title: "Resistance training and bone density: why lifting matters more after 50",
-    seoTitle: "Resistance training and bone density",
+    seoTitle: "Strength Training and Bone Density After 50",
     dek: "Bone density loss accelerates with age in a way cardio exercise alone doesn't meaningfully address. The specific mechanical stimulus resistance training provides that bone tissue actually responds to.",
     date: "2026-07-22",
     readTime: "4 min",
@@ -3356,7 +3356,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "gait-speed-longevity-biomarker",
     title: "Walking speed as a longevity biomarker: what your gait actually predicts",
-    seoTitle: "Walking speed as a longevity biomarker",
+    seoTitle: "Walking Speed and Longevity: What Your Gait Predicts",
     dek: "A simple timed walk over a short distance turns out to be one of the more robust, well-validated predictors of mortality risk in older adults — a genuinely surprising amount of prognostic information from a genuinely simple measurement.",
     date: "2026-07-23",
     readTime: "4 min",
@@ -3371,7 +3371,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "chronotype-optimal-sleep-timing",
     title: "Chronotype and sleep timing: why 'early to bed' isn't right for everyone",
-    seoTitle: "Chronotype and sleep timing",
+    seoTitle: "Chronotype: Why Early to Bed Isn't Right for Everyone",
     dek: "Individual chronotype — a largely biological, not purely behavioral, trait — determines natural sleep timing preference, and fighting against it carries real costs that generic sleep hygiene advice tends to ignore.",
     date: "2026-07-24",
     readTime: "4 min",
@@ -3386,7 +3386,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "gut-microbiome-diversity-aging",
     title: "Gut microbiome diversity and aging: what changes, and what actually helps",
-    seoTitle: "Gut microbiome diversity and aging",
+    seoTitle: "Gut Microbiome and Aging: What Changes, What Helps",
     dek: "Gut microbiome diversity tends to decline with age in ways connected to broader health outcomes. What the research on diet and diversity actually supports, separated from the more speculative claims.",
     date: "2026-07-25",
     readTime: "5 min",
@@ -3401,7 +3401,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "telomere-length-testing-limitations",
     title: "Telomere length testing: why the consumer version tells you less than it claims",
-    seoTitle: "Telomere length testing",
+    seoTitle: "Telomere Length Tests: Are They Worth It?",
     dek: "Telomere shortening is a real, well-studied aging marker in research settings. The commercial tests marketed directly to consumers have specific, significant limitations the marketing doesn't emphasize.",
     date: "2026-07-26",
     readTime: "4 min",
@@ -3416,7 +3416,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "caloric-restriction-research-humans",
     title: "Caloric restriction and longevity: what the human research actually shows",
-    seoTitle: "Caloric restriction and longevity",
+    seoTitle: "Caloric Restriction and Longevity: The Human Research",
     dek: "Caloric restriction dramatically extends lifespan in several animal models. Whether that translates meaningfully to humans is a genuinely different, less settled question worth separating from the animal research.",
     date: "2026-07-27",
     readTime: "5 min",
@@ -3431,7 +3431,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cognitive-reserve-brain-health-aging",
     title: "Cognitive reserve: why some brains tolerate age-related change better than others",
-    seoTitle: "Cognitive reserve",
+    seoTitle: "Cognitive Reserve: Why Some Brains Age Better",
     dek: "Two people with similar levels of brain pathology can show very different cognitive symptoms. Cognitive reserve is the concept researchers use to explain that gap, and it's more actionable than it might sound.",
     date: "2026-07-28",
     readTime: "5 min",
@@ -3446,7 +3446,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "hearing-loss-cognitive-decline-link",
     title: "Hearing loss and cognitive decline: the link that's stronger than most people realize",
-    seoTitle: "Hearing loss and cognitive decline",
+    seoTitle: "Hearing Loss and Cognitive Decline: How Strong a Link?",
     dek: "Untreated age-related hearing loss is now understood as one of the more significant modifiable risk factors for dementia identified in recent research. Why the connection is likely more than a simple coincidence.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -3461,7 +3461,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "oral-health-systemic-disease-connection",
     title: "Oral health and systemic disease: the connection between your gums and your heart",
-    seoTitle: "Oral health and systemic disease",
+    seoTitle: "Gum Disease and Heart Health: What's the Connection?",
     dek: "Periodontal disease's association with cardiovascular disease and other systemic conditions is genuinely well-documented. The proposed mechanisms, and what the evidence on treatment actually shows.",
     date: "2026-07-30",
     readTime: "4 min",
@@ -3476,7 +3476,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "prostate-cancer-screening-psa-controversy",
     title: "Prostate cancer screening: the PSA test controversy, explained plainly",
-    seoTitle: "Prostate cancer screening",
+    seoTitle: "PSA Test Controversy: Prostate Screening Explained",
     dek: "Few screening tests have swung as sharply between broad recommendation and broad caution as PSA testing. What the actual controversy is about, and where current guidance has landed.",
     date: "2026-07-21",
     readTime: "5 min",
@@ -3491,7 +3491,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cervical-cancer-screening-hpv-testing",
     title: "Cervical cancer screening: how HPV testing changed the guidelines",
-    seoTitle: "Cervical cancer screening",
+    seoTitle: "HPV Testing and Cervical Cancer Screening Guidelines",
     dek: "Cervical cancer screening intervals have lengthened considerably in recent years, and the reason is a genuine improvement in test accuracy, not a loosening of screening standards.",
     date: "2026-07-22",
     readTime: "5 min",
@@ -3506,7 +3506,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "pancreatic-cancer-screening-high-risk",
     title: "Pancreatic cancer screening: who's actually high-risk enough to qualify",
-    seoTitle: "Pancreatic cancer screening",
+    seoTitle: "Pancreatic Cancer Screening: Who Counts as High Risk",
     dek: "Pancreatic cancer has no routine screening test for the general population, but a specific, well-defined high-risk group does have real screening options worth understanding.",
     date: "2026-07-23",
     readTime: "4 min",
@@ -3521,7 +3521,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cancer-screening-cost-insurance-coverage",
     title: "Cancer screening costs: what insurance actually covers, and where the gaps are",
-    seoTitle: "Cancer screening costs",
+    seoTitle: "Cancer Screening Costs: What Insurance Covers",
     dek: "Insurance coverage for routine cancer screening is broader than many patients realize, but specific gaps around follow-up testing and screening-versus-diagnostic classification catch people off guard.",
     date: "2026-07-24",
     readTime: "5 min",
@@ -3536,7 +3536,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "cancer-screening-guidelines-after-75",
     title: "Cancer screening after 75: when the guidelines actually say to stop",
-    seoTitle: "Cancer screening after 75",
+    seoTitle: "Cancer Screening After 75: When Guidelines Say to Stop",
     dek: "Most cancer screening guidelines include an upper age limit or shift to individualized decision-making after a certain age. The reasoning behind this, and why it isn't about giving up on older patients.",
     date: "2026-07-25",
     readTime: "4 min",
@@ -3551,7 +3551,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "liquid-biopsy-blood-based-cancer-screening",
     title: "Liquid biopsy: what blood-based cancer screening can and can't do yet",
-    seoTitle: "Liquid biopsy",
+    seoTitle: "Liquid Biopsy: What Cancer Blood Tests Can and Can't Do",
     dek: "Blood tests that detect cancer through circulating tumor DNA have generated real excitement, but current multi-cancer detection tests carry specific, significant limitations worth understanding before treating them as a routine screening replacement.",
     date: "2026-07-26",
     readTime: "5 min",
@@ -3581,7 +3581,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "false-positive-screening-anxiety-guide",
     title: "False positives in cancer screening: why they happen, and how to think about the anxiety",
-    seoTitle: "False positives in cancer screening",
+    seoTitle: "False Positives in Cancer Screening: Why They Happen",
     dek: "A false positive screening result is a normal, expected, and statistically inevitable part of any screening program. Understanding why doesn't eliminate the anxiety, but it does put it in accurate context.",
     date: "2026-07-28",
     readTime: "4 min",
@@ -3596,7 +3596,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "brca-genetic-testing-hereditary-cancer-risk",
     title: "BRCA and genetic testing: understanding hereditary cancer risk before you test",
-    seoTitle: "BRCA and genetic testing",
+    seoTitle: "BRCA Genetic Testing: What to Know Before You Test",
     dek: "BRCA mutations carry substantial, well-documented cancer risk implications, but genetic testing raises considerations — for the individual and their family — worth thinking through before testing, not just after results arrive.",
     date: "2026-07-29",
     readTime: "5 min",
@@ -3611,7 +3611,7 @@ export const ARTICLES: Article[] = [
   {
     slug: "colonoscopy-vs-stool-based-screening-tests",
     title: "Colonoscopy vs. stool-based tests: the real tradeoffs in colorectal cancer screening",
-    seoTitle: "Colonoscopy vs. stool-based tests",
+    seoTitle: "Colonoscopy vs. Stool Tests: Which Screening Is Better?",
     dek: "Colonoscopy and stool-based tests both meet guideline screening standards, but they differ meaningfully in what they can actually detect and what happens next. The comparison worth understanding before choosing.",
     date: "2026-07-30",
     readTime: "5 min",

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/hamilton-medical" },
   title: "Hamilton Medical Ventilators",
   description:
-    "The Hamilton Medical lineup CIRRUS carries: G5, C1, C3, C6, S1, T1, MR1, and HF90 — ICU, transport, MRI-conditional, and standalone high-flow ventilators for institutional and clinical buyers.",
+    "Hamilton Medical ventilators: G5, C1, C3, C6, S1, T1, MR1 and HF90. Compare ICU, transport, MRI-conditional and high-flow models for clinical buyers.",
 };
 
 const FAQS: BrandFaq[] = [

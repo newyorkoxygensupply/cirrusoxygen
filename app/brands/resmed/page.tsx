@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/resmed" },
   title: "ResMed CPAP, BiPAP & Masks",
   description:
-    "The full ResMed lineup CIRRUS carries: AirSense 10/11 CPAP, AirCurve/Lumis/Astral/Stellar BiPAP, AirMini travel CPAP, AirFit/AirTouch masks, and the Mobi portable concentrator. Cash-pay, ships within 24 hours.",
+    "ResMed AirSense CPAP, AirCurve BiPAP, AirMini travel CPAP, AirFit masks and Mobi portable oxygen. Self-pay prices, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

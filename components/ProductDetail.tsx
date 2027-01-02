@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { PRODUCTS, compatibleAccessories, formatPrice, productAltText, productHref, productSection, shipsEmpty, type Product } from "@/lib/products";
+import { comparableProducts, compatibleAccessories, formatPrice, productAltText, productHref, productSection, shipsEmpty, type Product } from "@/lib/products";
 import { highlightsFor, pitchFor } from "@/lib/pitch";
 import { productGraphJsonLd } from "@/lib/schema";
 import { useCart } from "@/lib/cart-context";
@@ -52,6 +52,13 @@ function faqForProduct(p: Product): [string, string][] {
     );
   }
 
+  if (p.slug === "resmed-aircurve-10-asv") {
+    faqs.push([
+      `Is the ${p.name} safe for people with heart failure?`,
+      `Not for everyone. Adaptive servo-ventilation is contraindicated for people with symptomatic heart failure and a left ventricular ejection fraction of 45% or less who have moderate to severe, mainly central sleep apnea. Ask your doctor to check your heart function first.`,
+    ]);
+  }
+
   if (p.badge === "Refurbished") {
     faqs.push([
       `What condition is the ${p.name} in?`,
@@ -88,7 +95,7 @@ export function ProductDetail({ product }: { product: Product }) {
   const { addItem } = useCart();
   const [added, setAdded] = useState(false);
 
-  const related = PRODUCTS.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
+  const related = comparableProducts(product);
   const callForPricing = product.price === null;
 
   const section = productSection(product);
@@ -120,7 +127,7 @@ export function ProductDetail({ product }: { product: Product }) {
         <div className="relative flex min-h-[420px] items-center justify-center border-b border-border bg-surface md:border-r md:border-b-0">
           {product.slug === "inogen-rove-6" ? (
             <video
-              src="/videos/inogen-rove-6.mp4"
+              src="/videos/inogen-rove-6-web.mp4"
               poster={product.image ?? undefined}
               autoPlay
               muted

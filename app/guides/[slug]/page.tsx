@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { fitTitle } from "@/lib/metadata";
 import { GUIDES, getGuide, resolveGuideProducts } from "@/lib/guides";
 import { formatPrice, getProduct, productAltText, productHref } from "@/lib/products";
 import { ProductThumb } from "@/components/ProductThumb";
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const g = getGuide(slug);
   if (!g) return {};
   return {
-    title: g.seoTitle ?? g.title,
+    title: fitTitle(g.seoTitle ?? g.title),
     description: g.description ?? g.dek,
     alternates: { canonical: `/guides/${g.slug}` },
   };

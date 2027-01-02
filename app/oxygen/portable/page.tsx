@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProductListing } from "@/components/ProductListing";
+import { PORTABLE_FAQS } from "@/lib/buying-facts";
 import { PulseDoseShowcase } from "@/components/PulseDoseShowcase";
 import { BatteryCellShowcase } from "@/components/BatteryCellShowcase";
 
@@ -66,6 +67,7 @@ export default function Page() {
           ),
         },
       ]}
+      faqs={PORTABLE_FAQS}
     />
   );
 }
