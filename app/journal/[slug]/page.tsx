@@ -5,7 +5,7 @@ import { ARTICLES, SERIES, getArticle, relatedArticles, topicSlug } from "@/lib/
 import { ArticleCover } from "@/components/ArticleCover";
 import { LivePrices, NoiseTable } from "@/components/LivePrices";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
-import { metaDescription } from "@/lib/metadata";
+import { fitTitle, metaDescription } from "@/lib/metadata";
 import { blogPostingJsonLd, breadcrumbJsonLd, howToJsonLd } from "@/lib/schema";
 
 // Genuinely procedural articles only — steps are drawn verbatim from each
@@ -90,7 +90,7 @@ export async function generateMetadata({
   const seoTitle = article.seoTitle ?? article.title;
   const description = article.description ?? metaDescription(article.dek);
   return {
-    title: seoTitle,
+    title: fitTitle(seoTitle),
     description,
     alternates: { canonical: url },
     openGraph: {

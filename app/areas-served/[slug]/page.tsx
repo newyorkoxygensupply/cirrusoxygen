@@ -7,6 +7,7 @@ import { CITY_GUIDES } from "@/lib/city-guides";
 import { CityGuidePage } from "@/components/CityGuidePage";
 import { ProductThumb } from "@/components/ProductThumb";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
+import { fitTitle, metaDescription } from "@/lib/metadata";
 
 // Guides past INDEXED_CITY_COUNT have not had their local facts checked, so those
 // cities keep the general page until they do.
@@ -37,8 +38,8 @@ export async function generateMetadata({
     const lead = end > 0 ? guide.intro.slice(0, end + 1) : guide.intro;
     const ships = `Oxygen and CPAP equipment shipped to ${guide.name ?? city.city} within 24 hours of prescription verification.`;
     return {
-      title: `Oxygen Concentrators & CPAP Shipped to ${guide.name ?? city.city}, ${stateAbbr(city.state)}`,
-      description: lead.length < 120 ? `${ships} ${lead}` : lead,
+      title: fitTitle(`Oxygen Concentrators & CPAP Shipped to ${guide.name ?? city.city}, ${stateAbbr(city.state)}`),
+      description: metaDescription(lead.length < 120 ? `${ships} ${lead}` : lead),
       alternates: { canonical: `/areas-served/${city.slug}` },
       ...(isIndexedCity(city.slug) ? {} : { robots: { index: false, follow: true } }),
     };

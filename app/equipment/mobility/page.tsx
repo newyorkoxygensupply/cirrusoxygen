@@ -5,6 +5,8 @@ import { MobilityGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/equipment/mobility" },
+  // A short request page with no catalog behind it, so it stays out of search.
+  robots: { index: false, follow: true },
   title: "Wheelchairs & Mobility Aids",
   description: "Wheelchairs and mobility aids, sourced through our concierge team.",
 };

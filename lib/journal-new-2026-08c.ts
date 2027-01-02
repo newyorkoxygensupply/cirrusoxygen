@@ -6,7 +6,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "menopause-hormone-therapy-updated-safety-guidance",
     title: "Menopause hormone therapy: how the safety guidance has changed since the original WHI panic",
-    seoTitle: "Menopause hormone therapy",
+    seoTitle: "Is Menopause Hormone Therapy Safe? Updated Guidance",
     dek: "The 2002 Women's Health Initiative results reshaped hormone therapy prescribing for two decades — newer analysis has meaningfully revised that picture.",
     date: "2026-05-04",
     readTime: "5 min",
@@ -48,7 +48,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "iron-deficiency-without-anemia-fatigue-research",
     title: "Iron deficiency without anemia: an underrecognized cause of fatigue the standard blood test can miss",
-    seoTitle: "Iron deficiency without anemia",
+    seoTitle: "Iron Deficiency Without Anemia: A Missed Fatigue Cause",
     dek: "A normal hemoglobin doesn't rule out iron deficiency — a specific additional test is needed, and it's not always ordered by default.",
     date: "2026-05-01",
     readTime: "4 min",
@@ -62,7 +62,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "postpartum-recovery-timeline-fourth-trimester-research",
     title: "The 'fourth trimester': what the postpartum recovery research actually says about timelines",
-    seoTitle: "The 'fourth trimester'",
+    seoTitle: "Postpartum Recovery Timeline: The Fourth Trimester",
     dek: "Physical recovery from childbirth extends well beyond the traditional six-week checkup, and the evidence supports a longer, more structured view.",
     date: "2026-04-30",
     readTime: "5 min",
@@ -76,7 +76,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "picky-eating-versus-arfid-when-to-seek-help",
     title: "Picky eating vs. ARFID: when restrictive eating in children needs professional evaluation",
-    seoTitle: "Picky eating vs. ARFID",
+    seoTitle: "Picky Eating vs. ARFID: When to Seek Help",
     dek: "Most picky eating is developmentally normal — a distinct clinical condition looks different and has specific warning signs.",
     date: "2026-04-29",
     readTime: "4 min",
@@ -90,7 +90,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "screen-time-child-development-research-nuance",
     title: "Screen time and child development: what the research actually supports beyond the headlines",
-    seoTitle: "Screen time and child development",
+    seoTitle: "Screen Time and Child Development: The Research",
     dek: "The relationship between screen exposure and developmental outcomes is more dependent on content and context than blanket time limits suggest.",
     date: "2026-04-28",
     readTime: "5 min",
@@ -118,7 +118,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "fecal-microbiota-transplant-approved-uses-research",
     title: "Fecal microbiota transplant: the one FDA-approved use and the many unapproved ones under study",
-    seoTitle: "Fecal microbiota transplant",
+    seoTitle: "Fecal Microbiota Transplant: Approved vs. Unproven Uses",
     dek: "FMT has a specific, well-established medical application and a much larger, still-experimental research frontier that's easy to conflate.",
     date: "2026-04-26",
     readTime: "4 min",
@@ -132,7 +132,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "long-covid-research-current-understanding-treatment",
     title: "Long COVID research: what's become clearer and what remains genuinely unresolved",
-    seoTitle: "Long COVID research",
+    seoTitle: "Long COVID Research: What We Know and What We Don't",
     dek: "Several years into sustained research funding, some mechanisms and treatment approaches have solidified while others remain actively contested.",
     date: "2026-04-25",
     readTime: "5 min",
@@ -174,7 +174,7 @@ export const NEW_ARTICLES_2026_08C: Article[] = [
   {
     slug: "electronic-health-record-patient-portal-underuse",
     title: "Patient portals are underused for one of their most useful features — here's what most people skip",
-    seoTitle: "Patient portals are underused",
+    seoTitle: "The Patient Portal Feature Most People Skip",
     dek: "Most patients log into a portal only to check test results, missing functions research shows meaningfully improve care coordination.",
     date: "2026-04-22",
     readTime: "4 min",

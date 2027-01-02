@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/caire" },
   title: "Caire Portable & Stationary Oxygen Concentrators",
   description:
-    "The Caire lineup CIRRUS carries: FreeStyle Comfort and Eclipse 5 portable concentrators, stationary units, refurbished options, and rentals. FAA-approved, cash-pay, ships within 24 hours.",
+    "Caire oxygen concentrators: FreeStyle Comfort and Eclipse 5 portables, home units, refurbished options and rentals. Self-pay prices, ships in 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

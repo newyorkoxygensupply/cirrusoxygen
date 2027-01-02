@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/oxygen/guide" },
   title: "Oxygen Concentrators, Explained — The Complete Guide",
   description:
-    "How to choose, buy, and live with an oxygen concentrator: how they work, real costs, sizing against your prescription, portable vs. home, batteries, noise, maintenance, prescriptions, and Medicare — in twelve plain-language chapters.",
+    "How to choose an oxygen concentrator: portable vs. home, sizing to your prescription, real costs, batteries, noise, upkeep, and what Medicare covers.",
 };
 
 // The cluster, in reading order. Each slug must exist in lib/journal.ts —

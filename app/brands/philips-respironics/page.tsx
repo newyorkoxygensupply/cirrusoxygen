@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/philips-respironics" },
   title: "Philips Respironics Oxygen, CPAP & Ventilators",
   description:
-    "Philips Respironics equipment CIRRUS carries: DreamStation CPAP/BiPAP, EverFlo stationary oxygen, SimplyGo portable oxygen (discontinued, still supported), and the Trilogy Evo ventilator. Cash-pay, ships within 24 hours.",
+    "Philips Respironics DreamStation CPAP and BiPAP, EverFlo home oxygen, SimplyGo portables and Trilogy Evo. Self-pay prices, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

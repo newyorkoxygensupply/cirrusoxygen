@@ -5,7 +5,7 @@ import { formatPrice, productHref, type Product } from "@/lib/products";
  * product's own disclosed specs, never a fabricated/normalized value. Rows
  * are the union of spec labels actually present; a blank cell means that
  * spec isn't disclosed for that unit, not that it's absent. */
-export function SpecComparisonTable({ products }: { products: Product[] }) {
+export function SpecComparisonTable({ products, title = "Compare specs side-by-side" }: { products: Product[]; title?: string }) {
   const withSpecs = products.filter((p) => p.specs && p.specs.length > 0);
   if (withSpecs.length < 2) return null;
 
@@ -20,7 +20,7 @@ export function SpecComparisonTable({ products }: { products: Product[] }) {
     <section className="border-t border-border px-8 py-16">
       <div className="mx-auto max-w-[1240px]">
         <h2 className="font-display mb-8 text-[13px] font-semibold tracking-[0.08em] text-muted uppercase">
-          Compare specs side-by-side
+          {title}
         </h2>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[720px] border-collapse text-[13px]">

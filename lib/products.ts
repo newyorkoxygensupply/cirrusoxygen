@@ -320,6 +320,22 @@ export function compatibleAccessories(product: Product): Product[] {
   });
 }
 
+/** Three to compare with: the next two in the category, so every product gets
+ *  linked from others, plus the closest in price. */
+export function comparableProducts(product: Product, count = 3): Product[] {
+  const same = PRODUCTS.filter((p) => p.category === product.category);
+  const at = same.findIndex((p) => p.slug === product.slug);
+  const ring = same.slice(at + 1).concat(same.slice(0, at));
+  const picks = ring.slice(0, count - 1);
+  const rest = ring.slice(count - 1);
+  const price = product.price;
+  const closest =
+    price === null
+      ? rest[0]
+      : rest.filter((p) => p.price !== null).sort((a, b) => Math.abs(a.price! - price) - Math.abs(b.price! - price))[0] ?? rest[0];
+  return closest ? [...picks, closest] : picks;
+}
+
 export function productHref(p: Pick<Product, "category" | "slug">) {
   return href(p);
 }

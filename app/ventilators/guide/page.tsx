@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/ventilators/guide" },
   title: "The Ventilator Procurement Guide — ICU, Transport & MRI",
   description:
-    "How institutional buyers evaluate mechanical ventilators: market segmentation, MRI-conditional labeling, transport specs, authorized channels, fleet standardization, service contracts, and consumables budgeting — in eight chapters.",
+    "How hospitals compare ventilators: ICU, transport and MRI-conditional models, service contracts, fleet standardization, and budgeting consumables.",
 };
 
 // The cluster, in reading order. Each slug must exist in lib/journal.ts —

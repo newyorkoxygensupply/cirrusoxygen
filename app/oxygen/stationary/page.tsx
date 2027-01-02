@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProductListing } from "@/components/ProductListing";
+import { HOME_FAQS } from "@/lib/buying-facts";
 import { ContinuousFlowShowcase } from "@/components/ContinuousFlowShowcase";
 import { PuritySpectrumShowcase } from "@/components/PuritySpectrumShowcase";
 
@@ -66,6 +67,7 @@ export default function Page() {
           ),
         },
       ]}
+      faqs={HOME_FAQS}
     />
   );
 }

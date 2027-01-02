@@ -5,6 +5,8 @@ import { EquipmentGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/equipment" },
+  // A short request page with no catalog behind it, so it stays out of search.
+  robots: { index: false, follow: true },
   title: "Other Equipment",
   description: "Durable medical equipment outside our core focus — kept available, kept secondary.",
 };

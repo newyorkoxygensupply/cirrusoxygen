@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProductListing } from "@/components/ProductListing";
+import { BIPAP_FAQS } from "@/lib/buying-facts";
 import { BiPAPDualPressureShowcase } from "@/components/BiPAPDualPressureShowcase";
 
 export const metadata: Metadata = {
@@ -42,6 +43,7 @@ export default function Page() {
           ),
         },
       ]}
+      faqs={BIPAP_FAQS}
     />
   );
 }

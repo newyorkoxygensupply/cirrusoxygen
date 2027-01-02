@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/sleep/guide" },
   title: "CPAP Machines, Explained — The Complete Guide",
   description:
-    "How to choose, buy, and live with a CPAP machine: how pressure therapy works, CPAP vs. APAP vs. BiPAP, real costs, mask fit, cleaning, travel, prescriptions, and insurance vs. self-pay — in twelve plain-language chapters.",
+    "How to choose and live with a CPAP machine: CPAP vs. APAP vs. BiPAP, real costs, mask fit, cleaning, travel, prescriptions, and paying yourself.",
 };
 
 // The cluster, in reading order. Each slug must exist in lib/journal.ts —

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ProductListing } from "@/components/ProductListing";
+import { CPAP_FAQS } from "@/lib/buying-facts";
 import { PressureTitrationShowcase } from "@/components/PressureTitrationShowcase";
 import { AHITimelineShowcase } from "@/components/AHITimelineShowcase";
 
@@ -65,6 +66,7 @@ export default function Page() {
           ),
         },
       ]}
+      faqs={CPAP_FAQS}
     />
   );
 }

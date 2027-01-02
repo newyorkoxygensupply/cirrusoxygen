@@ -5,6 +5,8 @@ import { BedGraphic } from "@/components/EditorialGraphics";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/equipment/beds" },
+  // A short request page with no catalog behind it, so it stays out of search.
+  robots: { index: false, follow: true },
   title: "Hospital Beds & Bedroom Equipment",
   description: "Hospital beds and bedroom equipment, sourced through our concierge team.",
 };

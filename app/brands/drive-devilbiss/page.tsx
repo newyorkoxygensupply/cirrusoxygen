@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/drive-devilbiss" },
   title: "Drive DeVilbiss Oxygen & CPAP Equipment",
   description:
-    "The Drive DeVilbiss lineup CIRRUS carries: iGo2 portable oxygen, the 525DS stationary concentrator, and the IntelliPAP CPAP/bilevel line, new and refurbished. Cash-pay, ships within 24 hours.",
+    "Drive DeVilbiss iGo2 portable oxygen, 525DS home concentrator and IntelliPAP CPAP, new and refurbished. Self-pay prices, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

@@ -12,6 +12,7 @@ const imageFor = (href: string) => PRODUCTS.find((p) => productHref(p) === href)
 
 export function CategoryHub({
   eyebrow,
+  name,
   title,
   intro,
   subLinks,
@@ -20,6 +21,8 @@ export function CategoryHub({
   pillar,
 }: {
   eyebrow: string;
+  /** What the section sells, in the words people search for. Shown above the selling line. */
+  name: string;
   title: string;
   intro: string;
   subLinks: SubLink[];
@@ -34,8 +37,9 @@ export function CategoryHub({
       <section className="border-b border-border px-8 py-20">
         <div className="mx-auto max-w-[720px] text-center">
           <p className="font-mono text-[11px] tracking-[0.14em] text-accent-warm uppercase">{eyebrow}</p>
-          <h1 className="font-display mt-4 text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">
-            {title}
+          <h1 className="mt-4">
+            <span className="block text-[17px] font-semibold tracking-normal text-muted">{name}</span>{" "}
+            <span className="font-display mt-2 block text-[clamp(30px,4.5vw,48px)] font-semibold text-balance">{title}</span>
           </h1>
           <p className="mx-auto mt-5 max-w-[54ch] text-[15px] leading-relaxed text-muted">
             {intro}

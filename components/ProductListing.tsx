@@ -12,6 +12,8 @@ import { itemListJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 /** Focused pages under each category, linked from the category itself. */
 const NARROW: Record<string, { label: string; href: string }[]> = {
   "/oxygen/portable": [
+    { label: "How to choose, in full", href: "/oxygen/guide" },
+    { label: "Lightest portables", href: "/guides/best-lightweight-portable-oxygen-concentrator-daily-carry" },
     { label: "Continuous flow portables", href: "/oxygen/continuous-flow-portable" },
     { label: "Refurbished units", href: "/oxygen/refurbished" },
     { label: "Rent a concentrator", href: "/rentals/oxygen-concentrators" },
@@ -19,12 +21,15 @@ const NARROW: Record<string, { label: string; href: string }[]> = {
     { label: "What they cost", href: "/journal/portable-oxygen-concentrator-cost-price-ranges" },
   ],
   "/oxygen/stationary": [
+    { label: "How to choose, in full", href: "/oxygen/guide" },
+    { label: "Portable or home?", href: "/journal/portable-vs-home-oxygen-concentrator" },
     { label: "10 liter concentrators", href: "/oxygen/10-liter-concentrators" },
     { label: "Refurbished units", href: "/oxygen/refurbished" },
     { label: "Rent a concentrator", href: "/rentals/oxygen-concentrators" },
     { label: "Best for home use", href: "/guides/best-stationary-oxygen-concentrator-for-home-use" },
   ],
   "/sleep/cpap": [
+    { label: "How to choose, in full", href: "/sleep/guide" },
     { label: "Travel CPAP", href: "/sleep/travel-cpap" },
     { label: "CPAP masks", href: "/sleep/accessories" },
     { label: "Rent a CPAP", href: "/rentals/cpap-bipap" },
@@ -32,6 +37,8 @@ const NARROW: Record<string, { label: string; href: string }[]> = {
     { label: "CPAP without insurance", href: "/journal/cpap-without-insurance-self-pay" },
   ],
   "/sleep/bipap-apap": [
+    { label: "How to choose, in full", href: "/sleep/guide" },
+    { label: "CPAP, APAP or BiPAP?", href: "/journal/cpap-vs-bipap-vs-apap-which-machine" },
     { label: "Rent a BiPAP", href: "/rentals/cpap-bipap" },
     { label: "Best BiPAP for complex sleep apnea", href: "/guides/best-bipap-for-complex-or-central-sleep-apnea" },
   ],

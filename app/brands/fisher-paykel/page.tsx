@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/brands/fisher-paykel" },
   title: "Fisher & Paykel CPAP & Masks",
   description:
-    "The Fisher & Paykel lineup CIRRUS carries: SleepStyle Auto CPAP, the Vitera full face mask, and the Brevida nasal pillow mask, plus SleepStyle rentals. Cash-pay, ships within 24 hours.",
+    "Fisher & Paykel SleepStyle Auto CPAP, Vitera full face mask and Brevida nasal pillow mask, plus SleepStyle rentals. Self-pay, ships within 24 hours.",
 };
 
 const FAQS: BrandFaq[] = [

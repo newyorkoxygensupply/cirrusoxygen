@@ -1,7 +1,8 @@
 import { RelatedLinks } from "@/components/RelatedLinks";
 import { COMPARISONS } from "@/lib/comparisons";
 import { GUIDES } from "@/lib/guides";
-import { CATEGORY_META, PRODUCTS, RENTAL_PURCHASE_EQUIVALENT, productHref, type Product } from "@/lib/products";
+import { SpecComparisonTable } from "@/components/SpecComparisonTable";
+import { CATEGORY_META, PRODUCTS, comparableProducts, RENTAL_PURCHASE_EQUIVALENT, productHref, type Product } from "@/lib/products";
 
 const BRAND_PAGES: Record<string, string> = {
   Inogen: "/brands/inogen",
@@ -44,5 +45,13 @@ export function ProductLinks({ product: p }: { product: Product }) {
   const { label, base } = CATEGORY_META[p.category];
   links.push({ label: `All ${label}`, href: base });
 
-  return <RelatedLinks title="Related pages" links={links} />;
+  // Weekly and monthly rentals share one spec sheet, so a table there would only repeat itself.
+  const rental = p.category === "oxygen-rental" || p.category === "cpap-rental";
+
+  return (
+    <>
+      {!rental && p.specs && <SpecComparisonTable products={[p, ...comparableProducts(p)]} title={`${p.name} vs. similar models`} />}
+      <RelatedLinks title="Related pages" links={links} />
+    </>
+  );
 }

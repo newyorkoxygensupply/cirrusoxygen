@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { COMPARISONS, getComparison, guideForComparison, resolveComparison } from "@/lib/comparisons";
 import { formatPrice, productHref, weightPerBatteryHour } from "@/lib/products";
 import { breadcrumbJsonLd } from "@/lib/schema";
-import { metaDescription } from "@/lib/metadata";
+import { fitTitle, metaDescription } from "@/lib/metadata";
 import { AutoLinkedBody } from "@/components/AutoLinkedBody";
 
 export function generateStaticParams() {
@@ -27,7 +27,7 @@ export async function generateMetadata({
   const { a, b } = resolveComparison(c);
   if (!a || !b) return {};
   return {
-    title: `${c.title}: Specs & Price`,
+    title: fitTitle(`${c.title}: Specs & Price`),
     description: metaDescription(`${c.title}${a.price !== null && b.price !== null ? ` (${formatPrice(a.price)} and ${formatPrice(b.price)})` : ""}: see the differences side by side, and which one suits whom.`),
     alternates: { canonical: `/compare/${c.slug}` },
   };
